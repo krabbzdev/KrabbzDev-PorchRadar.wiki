@@ -1,11 +1,11 @@
-# Aircraft Details Popup
+﻿# Aircraft Details Popup
 
-Click any plane (on the map, in the list, in the banner, in a notification or in a leaderboard) to open its details window. Close it with **×** in the corner, the **Close** button at the bottom, or by clicking outside it. The window scrolls if it's taller than your screen.
+Click any plane (on the map, in the list, in the banner, in a notification or in a leaderboard) to open its details window. Close it with **Ã—** in the corner, the **Close** button at the bottom, or by clicking outside it. The window scrolls if it's taller than your screen.
 
 ## Photo
 
 - A **real photo of that exact plane** from Planespotters.net, with the photographer credited.
-- If there's no photo of that plane, a **stock photo of the aircraft model** from Wikipedia, clearly labelled "Model photo" so you know it's not the actual plane.
+- If there's no photo of that plane (common for private jets, whose owners often have photos withheld), a **stock photo of the aircraft model** from Wikipedia, clearly labelled "Model photo" so you know it's not the actual plane. The app finds the right model from the plane's **type code** (like `C550`, which Wikipedia's list of aircraft type designators maps to the Cessna Citation II), or by searching the model name.
 
 The app checks that a photo really matches (tail numbers get reused, so a registration can belong to a different plane in an old photo). If the maker in the photo's description doesn't match, it's not shown.
 
@@ -13,11 +13,11 @@ The app checks that a photo really matches (tail numbers get reused, so a regist
 
 | Link | Opens |
 |---|---|
-| **FAA Registry ↗** | The official FAA record for US (N-number) planes |
-| **FlightAware ↗** | The flight's page on FlightAware |
-| **Planespotters ↗** | More photos of the plane |
+| **FAA Registry â†—** | The official FAA record for US (N-number) planes |
+| **FlightAware â†—** | The flight's page on FlightAware |
+| **Planespotters â†—** | More photos of the plane |
 | **ADS-B Exchange** | A live map of just this plane, opened inside the app |
-| **🎧 ATC** | Air traffic control for its origin and destination airports (see [Listen to ATC](Listen-to-ATC)) |
+| **ðŸŽ§ ATC** | Air traffic control for its origin and destination airports (see [Listen to ATC](Listen-to-ATC)) |
 | **Share to Facebook** | Shares the flight's FlightAware page on Facebook and copies a ready-made caption to your clipboard to paste in |
 
 ## Tail number and age
@@ -26,7 +26,7 @@ The registration (tail number) in big letters, with an **age badge** worked out 
 
 ## Right now
 
-Live stats that keep updating while the window is open: **altitude** (with ↑ climbing / ↓ descending), **speed** in mph, **distance and direction** from home, **heading** (in degrees and compass direction), **climb rate** in feet per minute, and **squawk** code.
+Live stats that keep updating while the window is open: **altitude** (with â†‘ climbing / â†“ descending), **speed** in mph, **distance and direction** from home, **heading** (in degrees and compass direction), **climb rate** in feet per minute, and **squawk** code.
 
 Below that are the aircraft's identity details: manufacturer, model, year built, ICAO hex and type code (plus serial number, seats and engines when the FAA data is loaded).
 
@@ -51,7 +51,7 @@ The first time it reads the zip and builds a fast lookup file (`faa-index.json`)
 
 The caption it copies looks like:
 
-> ✈ Overhead now: Boeing 737-800 (SWA4489 / N8642E) · Southwest Airlines, Tampa → Denver. Tracked with Krabbz9999 - FlightTracker 🛩️ flighttracker.loves3d.com
+> âœˆ Overhead now: Boeing 737-800 (SWA4489 / N8642E) Â· Southwest Airlines, Tampa â†’ Denver. Tracked with Krabbz9999 - FlightTracker ðŸ›©ï¸ flighttracker.loves3d.com
 
 ("Overhead now" when the plane is within a mile, otherwise "Flying near home".)
 

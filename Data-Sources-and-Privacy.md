@@ -1,4 +1,4 @@
-# Data Sources and Privacy
+﻿# Data Sources and Privacy
 
 ## Where the data comes from
 
@@ -8,7 +8,7 @@ Everything comes from free, public sources. No account or API key is needed.
 |---|---|---|
 | Live aircraft positions | [adsb.fi](https://adsb.fi) open data | A community network of volunteer ADS-B receivers. Free for personal, non-commercial use. The app asks at most once every 5 seconds. |
 | Aircraft photos | [Planespotters.net](https://www.planespotters.net) | Photographer credited on every photo |
-| Stock model photos | [Wikipedia](https://www.wikipedia.org) | Used when there's no photo of the actual plane |
+| Stock model photos | [Wikipedia](https://www.wikipedia.org) | Used when there's no photo of the actual plane. Found by the plane's type code using Wikipedia's *List of aircraft type designators*, or by searching the model name |
 | Aircraft and owner info, routes | [adsbdb](https://www.adsbdb.com), [adsb.lol](https://adsb.lol) route data | |
 | Full US owner records | FAA Releasable Aircraft database | Optional, you download it yourself (see [Aircraft Details Popup](Aircraft-Details-Popup#turning-on-full-faa-data-optional)) |
 | Airports | [OurAirports](https://ourairports.com) | Public domain, downloaded once and cached |
@@ -39,6 +39,7 @@ Everything is on **your PC**, in the **same folder as the .exe**:
 | `settings.json` | Home, home pin name, office, FlightAware username, photo contact, auto-update setting |
 | `daily-log.json` | Today's log and past days' totals |
 | `airports-cache.json` | The airport list (rebuilt automatically if deleted) |
+| `aircraft-types-cache.json` | Which Wikipedia article matches each aircraft type code, for stock photos (refreshed weekly) |
 | `faa-index.json` | The FAA owner lookup, only if you added the FAA zip |
 | `Krabbz9999-FlightTracker-Tray.exe` | The tray icon helper (unpacked by the app) |
 | `Krabbz9999-FlightTracker.exe.old` | The previous version, briefly, after an update (safe to delete) |
