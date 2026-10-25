@@ -1,0 +1,101 @@
+# The Map
+
+The map shows the sky around your home on a dark street map. It refreshes every **2 seconds**.
+
+## Planes
+
+Each aircraft is a small plane icon **pointing the way it's flying**.
+
+### Colour = altitude
+
+The colour shows how high it is, from warm to cool:
+
+| Colour | Altitude |
+|---|---|
+| Orange / yellow | Low (near the ground) |
+| Green | Around 10,000 to 15,000 ft |
+| Blue | Around 25,000 ft |
+| Purple | 35,000 ft and above (airliner cruising height) |
+| Grey | On the ground, or outside your radius |
+
+### Labels and trails
+
+- Planes inside your radius show their **callsign** (or tail number) next to them.
+- A thin **trail** behind each plane shows where it has flown since it came into range.
+
+### Airline logos
+
+Airline flights show a small **airline logo** just left of the plane. The airline comes from the first three letters of the callsign: `AAL1373` is American Airlines, `SWA4489` is Southwest, `DAL...` is Delta. Private planes (whose callsign is their tail number), military and airlines missing from the logo set don't show one.
+
+### Hover card
+
+**Hover** the mouse over any plane to see a card with:
+
+- photo
+- callsign, tail number, and airline (or owner)
+- aircraft model
+- route (marked "likely" if it's a guess from the flight path)
+- altitude (with ↑ climbing / ↓ descending), speed in mph
+- distance and direction from home
+- status (military, interesting, emergency)
+
+The card stays live while it's open. **Click** the plane to open the full [Aircraft Details Popup](Aircraft-Details-Popup).
+
+### Special aircraft
+
+| Look | Meaning |
+|---|---|
+| Pulsing **green** halo, `MIL` | Military |
+| Pulsing **purple** halo, `★` | "Interesting" (government, celebrity, unusual aircraft, as flagged in the public database) |
+| Pulsing **red** halo, `SOS` | Emergency: squawking 7500 (hijack), 7600 (radio failure) or 7700 (general emergency) |
+
+Special aircraft stay visible and in colour **even outside your radius**.
+
+## Circles around home
+
+| Circle | Meaning |
+|---|---|
+| **Solid blue circle** with a "20 mi" label | Your **Tracker Radius** |
+| Faint **dashed blue rings** | Distance rings (every 1, 2 or 5 miles depending on the radius) |
+| **Red dashed circle** labelled "Overhead 1 mi" | The **overhead zone**: planes inside it trigger the [overhead alerts](Overhead-Alerts) |
+
+## Places (POIs)
+
+- **🏠 Home pin**: your home, labelled "Our Home" by default. Rename it in [Settings](Settings). Click it to change your home location.
+- **🏢 Office pin** (optional): a second place you add in Settings. Hover it to see how far it is from home.
+- **Airports** (toggle with **Airports**): click one for its name, city, elevation, distance from home and a **🎧 Listen to ATC** link.
+
+  | Marker | Type |
+  |---|---|
+  | Large amber square | Major airport (like TPA) |
+  | Medium yellow square | Regional airport |
+  | Small grey square | Small airfield |
+  | Blue square | Seaplane base |
+  | Purple **H** | Heliport (mostly hospital pads), appears once you zoom in |
+
+  Names of smaller fields appear as you zoom in.
+
+## Weather radar
+
+Tick **🌧 Weather** to show live **rain radar** over the map:
+
+- It's the US National Weather Service **NEXRAD** radar, provided by Iowa State University's Iowa Environmental Mesonet.
+- It refreshes every **5 minutes**.
+- It's semi-transparent so you can still see planes and streets.
+- It covers the **United States only**. Elsewhere it's blank.
+- When there's no rain nearby, nothing shows. That's normal.
+
+## Zoom
+
+- Use the **+** and **−** buttons. The **mouse wheel doesn't zoom** the map on purpose, so scrolling the page never zooms it by accident.
+- The **percentage** beside the buttons shows the zoom level:
+  - **100%** = your whole Tracker Radius fits on screen
+  - each **+** doubles it (200%, 400%, 800%), each **−** halves it (50%, 25%)
+- The map opens at **400%**, centred on home.
+- **Click the percentage** to jump back to 400% on home.
+
+## Map credits
+
+Map tiles: Esri World Dark Gray. Map library: Leaflet. Shown in the bottom-right corner of the map.
+
+Next: [Overhead Alerts](Overhead-Alerts)

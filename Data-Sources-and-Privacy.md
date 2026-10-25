@@ -1,0 +1,53 @@
+# Data Sources and Privacy
+
+## Where the data comes from
+
+Everything comes from free, public sources. No account or API key is needed.
+
+| What | Source | Notes |
+|---|---|---|
+| Live aircraft positions | [adsb.fi](https://adsb.fi) open data | A community network of volunteer ADS-B receivers. Free for personal, non-commercial use. The app asks at most once every 5 seconds. |
+| Aircraft photos | [Planespotters.net](https://www.planespotters.net) | Photographer credited on every photo |
+| Stock model photos | [Wikipedia](https://www.wikipedia.org) | Used when there's no photo of the actual plane |
+| Aircraft and owner info, routes | [adsbdb](https://www.adsbdb.com), [adsb.lol](https://adsb.lol) route data | |
+| Full US owner records | FAA Releasable Aircraft database | Optional, you download it yourself (see [Aircraft Details Popup](Aircraft-Details-Popup#turning-on-full-faa-data-optional)) |
+| Airports | [OurAirports](https://ourairports.com) | Public domain, downloaded once and cached |
+| Address search | [OpenStreetMap Nominatim](https://nominatim.org) | Only when you click **Find** |
+| Feeder stats | [FlightAware](https://www.flightaware.com) public stats page | Only if you enter a username |
+| Weather radar | NWS NEXRAD via [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu) | US only |
+| Airline logos | [sexym0nk3y/airline-logos](https://github.com/sexym0nk3y/airline-logos) via jsDelivr | Logos are trademarks of their airlines |
+| Map | Esri World Dark Gray tiles, [Leaflet](https://leafletjs.com) | |
+| ATC audio | [LiveATC.net](https://www.liveatc.net) | Opens on their site |
+| Plane viewer | [ADS-B Exchange](https://globe.adsbexchange.com) | Only when you open it |
+
+## What leaves your PC
+
+- Your **home coordinates** go to **adsb.fi**, so it can return the planes around you. (That's how any flight tracker works.)
+- **Aircraft identifiers** (tail numbers, callsigns, ICAO codes) go to Planespotters, adsbdb, adsb.lol and Wikipedia to look up photos, owners and routes.
+- Your **address** goes to OpenStreetMap only when you click **Find**.
+- Your **FlightAware username** goes to FlightAware only if you entered one.
+- Map and radar tiles, logos and photos are loaded from their providers like any web page.
+
+Nothing is sent to the app's author, and there's no tracking, analytics or account.
+
+## Where your data is stored
+
+Everything is on **your PC**, in the **same folder as the .exe**:
+
+| File | Holds |
+|---|---|
+| `settings.json` | Home, home pin name, office, FlightAware username, photo contact, auto-update setting |
+| `daily-log.json` | Today's log and past days' totals |
+| `airports-cache.json` | The airport list (rebuilt automatically if deleted) |
+| `faa-index.json` | The FAA owner lookup, only if you added the FAA zip |
+| `Krabbz9999-FlightTracker-Tray.exe` | The tray icon helper (unpacked by the app) |
+| `Krabbz9999-FlightTracker.exe.old` | The previous version, briefly, after an update (safe to delete) |
+| `settings.json.bad` | Only if settings ever got damaged: a copy of the unreadable file |
+
+Your **browser** also stores its own preferences (checkboxes, radius, UI scale, voice and so on) in its local storage.
+
+Photos, routes and live positions are **not saved to disk**: they're kept in memory while the app runs.
+
+### Moving or backing up
+
+Copy the .exe together with `settings.json` and `daily-log.json`. The cache files rebuild themselves (except `faa-index.json`, which needs the FAA zip again).

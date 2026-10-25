@@ -1,0 +1,132 @@
+# How It Works
+
+This page explains how the app is built, in plain language. If you're new to code (like I was when I started this), read it top to bottom; each section builds on the last.
+
+## The big picture
+
+The app is two programs that talk to each other, packed into one file:
+
+1. **The server** (`server.js`): runs on your PC, fetches flight data from the internet, keeps the log, and serves the web page.
+2. **The web page** (`index.html`): runs in your browser, draws the map, list and alerts.
+
+```mermaid
+flowchart LR
+  subgraph Internet
+    A[adsb.fi<br/>live planes]
+    P[Planespotters / adsbdb /<br/>adsb.lol / Wikipedia]
+    G[GitHub Releases<br/>updates]
+  end
+  subgraph "Your PC - Krabbz9999-FlightTracker.exe"
+    S[server.js<br/>Node.js]
+    F[(settings.json<br/>daily-log.json)]
+    T[Tray icon helper]
+  end
+  B[Your browser<br/>index.html]
+  A -->|every 5 s| S
+  P -->|photos, routes, owners| S
+  G -->|new versions| S
+  S <--> F
+  B <-->|every 2 s: /api/aircraft| S
+  T -->|Open / Quit| S
+```
+
+Why a server *and* a page? Browsers block web pages from freely fetching data from other websites (a security rule called CORS), and a page can't save files or keep running when it's closed. The server does those jobs; the page does the drawing.
+
+## The server: `server.js`
+
+Written in **JavaScript** and run by **Node.js** (a program that runs JavaScript outside a browser). It uses **no extra libraries**, only what comes with Node, which keeps it small and simple.
+
+What it does:
+
+- **Fetches live aircraft** from adsb.fi for a 40-nautical-mile area around home. It checks every 2 seconds but only actually asks adsb.fi at most once every 5 seconds, to stay well within adsb.fi's limits.
+- **Remembers each plane**: when it was first seen, where it first appeared, and its flight path (a point every ~20 seconds).
+- **Keeps the daily log** of every aircraft and their personal bests, saved to `daily-log.json` every minute.
+- **Looks up details** for a plane when asked: photo, owner, route, stock photo.
+- **Reads the FAA registry** if you've added the zip (it includes its own small zip reader).
+- **Serves the web page** and a set of **API endpoints** (URLs the page calls to get data).
+- **Checks GitHub for updates** and installs them.
+- **Starts the tray icon.**
+
+### The API endpoints
+
+An API endpoint is just a URL that returns data instead of a web page. The page calls these:
+
+| Endpoint | Returns |
+|---|---|
+| `/api/aircraft` | Every aircraft nearby, with position, altitude, speed and more |
+| `/api/lookup/<hex>` | Photo, owner and route for one aircraft |
+| `/api/track/<hex>` | One aircraft's flight path since first seen |
+| `/api/log` | Today's log and leaderboards |
+| `/api/registry/<tail>` | FAA record for a US tail number |
+| `/api/airports` | Airports near home |
+| `/api/fastats` | FlightAware feeder stats |
+| `/api/settings` | Read or save settings |
+| `/api/geocode` | Turn an address into coordinates |
+| `/api/version`, `/api/update` | Version info; check for and install updates |
+| `/api/quit` | Stop the app (only accepted from the tray icon on the same PC) |
+
+Try one: with the app running, open http://localhost:8090/api/aircraft in your browser to see the raw data.
+
+## The web page: `index.html`
+
+One file containing three languages:
+
+- **HTML**: the structure (top bar, list, panels, dialogs)
+- **CSS**: the look (colours, layout, dark theme)
+- **JavaScript**: the behaviour
+
+It uses **Leaflet**, a popular free library for interactive maps.
+
+Every **2 seconds** the page asks the server for `/api/aircraft`, then for each plane it:
+
+1. works out the **distance and direction from home** (with the *haversine formula*, the standard way to measure distance on a sphere),
+2. decides if it's inside your **Tracker Radius** or the **1-mile overhead zone**,
+3. moves its icon on the map, colours it by altitude and updates its card in the list,
+4. triggers the **overhead alerts** if needed.
+
+Things like photos and routes are fetched once per plane (`/api/lookup`) and remembered.
+
+The predicted path and "closest point" in the takeover come from projecting the plane forward in a straight line using its speed and heading, and finding where that line passes nearest your home.
+
+## One file to run: the single executable
+
+Normally you'd need Node.js installed to run `server.js`. To avoid that, the app uses a Node.js feature called **Single Executable Applications (SEA)**: a copy of `node.exe` with the app's files baked inside it. So `Krabbz9999-FlightTracker.exe` contains:
+
+- Node.js itself
+- `server.js`
+- `index.html` and `version.json`
+- the tray icon helper
+
+That's why the .exe is about 90 MB: most of it is Node.js.
+
+## The tray icon helper
+
+Node.js can't put an icon in the Windows system tray, so there's a tiny separate program for it, `tray/Tray.cs`, written in **C#** (a Microsoft language). It's about 100 lines and compiles to a 7.5 KB file.
+
+When the app starts, it unpacks the helper next to itself and runs it, telling it the port and the app's process number. The helper:
+
+- shows the ✈ icon (drawn by code, so there's no image file to ship)
+- opens the dashboard on click
+- on **Quit**, asks the app to save and stop (`/api/quit`)
+- watches the app and removes itself when the app stops
+
+## Self-updating
+
+See [Updates and Releases](Updates-and-Releases) for the full story. In short: the app asks GitHub "what's the latest release?", downloads the new .exe if it's newer, checks it isn't corrupted, swaps it in and restarts.
+
+## Files in the project
+
+| File / folder | What it is |
+|---|---|
+| `server.js` | The server (back end) |
+| `index.html` | The dashboard page (front end) |
+| `version.json` | Version and build number |
+| `tray/Tray.cs` | The tray icon helper (C#) |
+| `sea-config.json` | Tells Node which files to bake into the .exe |
+| `build-exe.cmd` | Builds the .exe on your PC, for testing |
+| `release.cmd` | Publishes a new version |
+| `.github/workflows/release.yml` | The GitHub Actions recipe that builds and publishes releases |
+| `docs/` | The website, flighttracker.loves3d.com |
+| `README.md` | The project's front page on GitHub |
+
+Next: [Updates and Releases](Updates-and-Releases)

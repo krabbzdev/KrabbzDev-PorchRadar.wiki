@@ -1,0 +1,71 @@
+# Troubleshooting and FAQ
+
+## Problems
+
+**Windows says "Windows protected your PC".**
+The app isn't code-signed yet. Click **More info** → **Run anyway**. Signing is in progress (see [Updates and Releases](Updates-and-Releases#code-signing)).
+
+**No planes appear.**
+- Make sure your **home** is set (⚙ Settings).
+- Check the top bar says **Live via adsb.fi**. If it shows an error, adsb.fi may be busy or your internet is down; it retries by itself.
+- Try a bigger **Tracker Radius**, or tick **Show outside radius**.
+- At night or in quiet areas there may simply be few planes.
+
+**I don't hear the alert.**
+- Click anywhere on the page once: browsers block sound until you interact with the page.
+- Check **🔔 Sound** is ticked and your PC volume is up.
+- Each plane is only announced once per visit (see [Overhead Alerts](Overhead-Alerts#once-per-visit-no-repeats)).
+- Press **▶ Test** in Settings → Overhead voice.
+
+**The voice doesn't sound like TikTok.**
+The real TikTok voice isn't available to other apps. "TikTok style" uses the most upbeat voice on your PC. Open the dashboard in **Microsoft Edge** for more natural voices.
+
+**A plane has no photo, or shows "Model photo".**
+Not every plane has been photographed and uploaded to Planespotters. The app then shows a stock photo of the model. Some rare models have no stock photo either.
+
+**The weather overlay shows nothing.**
+There's probably no rain nearby. It also only covers the United States.
+
+**The owner is missing or vague.**
+Add the FAA database for full US owner records: see [Aircraft Details Popup](Aircraft-Details-Popup#turning-on-full-faa-data-optional). Planes registered outside the US aren't in the FAA data.
+
+**"Already running - opening it in your browser."**
+You double-clicked it while it was already running. That's fine: it just opens the existing dashboard.
+
+**The update didn't install.**
+Open ⚙ Settings → Updates to see any error, then click **Check for updates** / **Install now**. Make sure the folder the .exe is in isn't read-only (for example, not inside `Program Files`).
+
+**My settings disappeared.**
+If `settings.json` ever gets damaged, the app keeps a copy as `settings.json.bad` and starts fresh, rather than overwriting it. Set your home again, or ask for help recovering the old file.
+
+**There's a `.exe.old` file.**
+That's the previous version left over from an update. It's safe to delete.
+
+**The page looks too small or too big.**
+⚙ Settings → Display → **UI scale**.
+
+## FAQ
+
+**Do I need my own ADS-B receiver?**
+No. The app uses free public data from adsb.fi, collected by volunteers' receivers. (If you do have one feeding FlightAware, add your username to see its stats.)
+
+**Does my PC need to stay on?**
+Yes, the app runs on your PC. Other devices on your network can view it while it's running.
+
+**Can I use it outside the US?**
+Yes. Planes, photos, routes, airports and ATC work worldwide. The weather radar and FAA owner data are US only.
+
+**How far can it see?**
+It fetches planes within about 46 miles of home and lets you choose a Tracker Radius of up to 25 miles.
+
+**Is it free?**
+Yes, free and open source (MIT License).
+
+**Does it collect any data about me?**
+No. See [Data Sources and Privacy](Data-Sources-and-Privacy).
+
+**How do I stop it?**
+Right-click the ✈ tray icon → **Quit**, or close the black console window.
+
+**How do I uninstall it?**
+Quit it, then delete the .exe and the files next to it (see [where your data is stored](Data-Sources-and-Privacy#where-your-data-is-stored)). It doesn't install anything elsewhere.

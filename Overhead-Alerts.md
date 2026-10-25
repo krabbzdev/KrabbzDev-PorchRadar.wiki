@@ -1,0 +1,51 @@
+# Overhead Alerts
+
+The headline feature: when a plane flies **within 1 mile of home** (inside the red dashed circle on the map), the app lets you know three ways.
+
+## 1. Scrolling banner
+
+A red-and-orange banner scrolls across the top of the page with the plane's details: callsign, model, airline, route, altitude, speed and distance. If several planes are within a mile, they all scroll by. Click one to open its [details popup](Aircraft-Details-Popup).
+
+## 2. Full-screen takeover
+
+(Turn on/off with **Overhead takeover** in the top bar.)
+
+The whole screen switches to a close-up of the plane:
+
+- **Big map** zoomed in on home and the plane
+- **Flight path**: a solid line where it has been, and a **dashed line** where it's heading for the next 2 minutes
+- **Closest point**: where it will pass nearest to your home, labelled with the distance ("Closest: 0.42 mi")
+- **Details**: photo, model, airline, **from and to** airports, altitude, speed, distance
+- The red 1-mile circle and your home pin
+
+It closes by itself a few seconds after the plane leaves the zone (it stays up at least 20 seconds, since a jet crosses the 1-mile circle in about that long). Close it sooner with **× Close**.
+
+If several planes are inside the zone, the closest one is shown.
+
+## 3. Chime and announcement
+
+(Turn on/off with **🔔 Sound**.)
+
+A three-note "ding-dong-ding" **chime**, then a voice says something like:
+
+> "Overhead now! Airbus A321, going to Fort Lauderdale, at 543 miles per hour."
+
+- **Model**: always said.
+- **Destination**: said when the route is known. The app waits up to about 6 extra seconds for the route lookup so it can include it. Private flights usually don't have a published route, so they skip it.
+- **Speed**: the current ground speed in mph.
+
+Choose the voice in [Settings](Settings#overhead-voice). The default **"TikTok style (upbeat)"** picks a bright natural voice on your PC and speeds it up a little. (The real TikTok voice belongs to TikTok and isn't available to other apps.)
+
+### "Sound is blocked"
+
+Web browsers don't let a page play sound until you've clicked or typed on it at least once. If an alert comes in before that, you'll see a **"🔇 Sound is blocked"** note. Just click anywhere on the page once.
+
+## Once per visit, no repeats
+
+Each plane is announced **once**. It won't trigger the takeover or announcement again until it has been **outside your Tracker Radius for 2 minutes** (so a helicopter circling nearby doesn't keep setting it off). The browser remembers this even if the page reloads (for example after an update).
+
+## How it works (for the curious)
+
+Every 2 seconds the page gets every aircraft's position, works out its **distance from home** using the haversine formula (the standard way to measure distance on a globe), and checks whether any are under 1 mile. For the takeover's predicted path and closest point, it projects the plane forward in a straight line from its current speed and heading. See [How It Works](How-It-Works).
+
+Next: [Aircraft Details Popup](Aircraft-Details-Popup)

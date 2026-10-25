@@ -1,0 +1,60 @@
+# Aircraft Details Popup
+
+Click any plane (on the map, in the list, in the banner, in a notification or in a leaderboard) to open its details window. Close it with **×** in the corner, the **Close** button at the bottom, or by clicking outside it. The window scrolls if it's taller than your screen.
+
+## Photo
+
+- A **real photo of that exact plane** from Planespotters.net, with the photographer credited.
+- If there's no photo of that plane, a **stock photo of the aircraft model** from Wikipedia, clearly labelled "Model photo" so you know it's not the actual plane.
+
+The app checks that a photo really matches (tail numbers get reused, so a registration can belong to a different plane in an old photo). If the maker in the photo's description doesn't match, it's not shown.
+
+## Links (just under the photo)
+
+| Link | Opens |
+|---|---|
+| **FAA Registry ↗** | The official FAA record for US (N-number) planes |
+| **FlightAware ↗** | The flight's page on FlightAware |
+| **Planespotters ↗** | More photos of the plane |
+| **ADS-B Exchange** | A live map of just this plane, opened inside the app |
+| **🎧 ATC** | Air traffic control for its origin and destination airports (see [Listen to ATC](Listen-to-ATC)) |
+| **Share to Facebook** | Shares the flight's FlightAware page on Facebook and copies a ready-made caption to your clipboard to paste in |
+
+## Tail number and age
+
+The registration (tail number) in big letters, with an **age badge** worked out from the year it was built: "Brand new", "1 year old", "12 years old".
+
+## Right now
+
+Live stats that keep updating while the window is open: **altitude** (with ↑ climbing / ↓ descending), **speed** in mph, **distance and direction** from home, **heading** (in degrees and compass direction), **climb rate** in feet per minute, and **squawk** code.
+
+Below that are the aircraft's identity details: manufacturer, model, year built, ICAO hex and type code (plus serial number, seats and engines when the FAA data is loaded).
+
+## Flight path
+
+A small map of everywhere the plane has flown **since the app first heard it**, updating every 5 seconds. Hover the start dot to see when it was first seen and at what altitude.
+
+## Owner and registration
+
+- By default, owner details come from the live feed and the adsbdb database.
+- For **US planes** you can get the full official FAA record: owner name, type of owner (individual, LLC, corporation...), city and state, co-owners, serial number, year built, engine, and registration dates.
+
+### Turning on full FAA data (optional)
+
+1. Download **ReleasableAircraft.zip** from the FAA: https://registry.faa.gov/database/ReleasableAircraft.zip (about 60 MB).
+2. Put it in the **same folder** as Krabbz9999-FlightTracker.exe.
+3. Restart the app.
+
+The first time it reads the zip and builds a fast lookup file (`faa-index.json`). To refresh the data later, download a newer zip and drop it in; the app notices it's newer and rebuilds. For privacy, **street addresses are never shown**, only city and state.
+
+## Share to Facebook
+
+The caption it copies looks like:
+
+> ✈ Overhead now: Boeing 737-800 (SWA4489 / N8642E) · Southwest Airlines, Tampa → Denver. Tracked with Krabbz9999 - FlightTracker 🛩️ flighttracker.loves3d.com
+
+("Overhead now" when the plane is within a mile, otherwise "Flying near home".)
+
+Facebook doesn't let apps fill in your post text, so paste it in yourself.
+
+Next: [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats)

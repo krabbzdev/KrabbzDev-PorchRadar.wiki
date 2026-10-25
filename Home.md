@@ -1,1 +1,54 @@
-Welcome to the krabbz9999-flighttracker wiki!
+# Krabbz9999 - FlightTracker
+
+**See every plane flying over your home, live, with photos, routes and alerts when one passes right overhead.**
+
+Krabbz9999 - FlightTracker is a free Windows app. Double-click it, tell it where you live, and it opens a live dashboard in your web browser: a map of the sky around your home, a list of every aircraft nearby, and a full-screen alert (with a chime and a spoken announcement) whenever a plane flies within a mile of you.
+
+![Dashboard](https://flighttracker.loves3d.com/dashboard.png)
+
+- **Website and download:** https://flighttracker.loves3d.com
+- **Latest release:** https://github.com/showtechclove1/krabbz9999-flighttracker/releases/latest
+- **Source code:** https://github.com/showtechclove1/krabbz9999-flighttracker
+
+---
+
+## About this project
+
+This is my first code project. It started as a small dashboard for my own ADS-B receiver (a little radio that picks up the signals planes broadcast) and grew into a full app that anyone can run using free public flight data, no receiver needed.
+
+This wiki explains every feature, what it does, and how it works under the hood, written so it makes sense even if you've never coded.
+
+## Where to start
+
+| If you want to... | Read |
+|---|---|
+| Install it and get going | [Getting Started](Getting-Started) |
+| Learn what everything on the screen is | [Dashboard Tour](Dashboard-Tour) |
+| Understand the map (colours, rings, logos, weather) | [The Map](The-Map) |
+| Know how overhead alerts work | [Overhead Alerts](Overhead-Alerts) |
+| See what's in a plane's details window | [Aircraft Details Popup](Aircraft-Details-Popup) |
+| Read the daily leaderboards and feeder stats | [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats) |
+| Listen to air traffic control | [Listen to ATC](Listen-to-ATC) |
+| Change settings | [Settings](Settings) |
+| Know where the data comes from and where it's stored | [Data Sources and Privacy](Data-Sources-and-Privacy) |
+| Learn how the code works | [How It Works](How-It-Works) |
+| Understand updates and releases | [Updates and Releases](Updates-and-Releases) |
+| Build or change the code yourself | [Building from Source](Building-from-Source) |
+| Fix a problem | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) |
+| Look up a term (ADS-B, squawk, ICAO...) | [Glossary](Glossary) |
+
+## Feature list at a glance
+
+- **Live map** of aircraft around your home, coloured by altitude, with airline logos and hover cards
+- **Aircraft list** beside the map, closest first, with photos, model, owner, route and live stats
+- **Tracker Radius** you choose (1 to 25 miles, 20 by default)
+- **Overhead alerts** within 1 mile: scrolling banner, full-screen takeover with the flight path, chime and spoken announcement
+- **Special aircraft** highlighting: military, "interesting" and emergency squawks
+- **Aircraft details popup**: photo, age, live stats, flight path, owner, FAA registry data, ADS-B Exchange viewer, Share to Facebook
+- **Today's log** with leaderboards (closest, lowest, fastest, highest, airlines, aircraft types)
+- **FlightAware feeder stats** for your own ADS-B feeder
+- **Listen to ATC** for nearby airports through LiveATC.net
+- **Weather radar** overlay (US)
+- **Airports**, your **home** and an optional **office** on the map
+- **Settings**: home, office, accounts, UI scale, announcement voice, updates
+- **System tray icon**, **self-updating** from GitHub Releases
