@@ -1,4 +1,4 @@
-﻿# Data Sources and Privacy
+# Data Sources and Privacy
 
 ## Where the data comes from
 
