@@ -4,7 +4,7 @@ The map shows the sky around your home on a dark street map. It refreshes every 
 
 ## Planes
 
-Each aircraft is a small plane icon **pointing the way it's flying**.
+Each aircraft is a small icon **pointing the way it's flying**: a plane, or a **helicopter** (rotor blades crossed over the body, with a tail boom). Helicopters are recognised from the aircraft category they broadcast, or from their type.
 
 ### Colour = altitude
 

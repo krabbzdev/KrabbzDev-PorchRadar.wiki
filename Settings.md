@@ -37,10 +37,13 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 ## Alerts
 
-- **Announcement voice**: the voice that says "Overhead now!" when a plane passes within a mile. Press **▶ Test** to hear it.
-  - **TikTok style (upbeat)** (default) picks the most upbeat, natural English voice on your PC, slightly higher and faster.
-  - **Browser default** uses your browser's normal voice, or pick any installed voice.
-  - **Microsoft Edge** has the most natural-sounding voices (Jenny, Aria, Ava), so it usually sounds best there.
+- **Voice type**: what kind of voice announces planes overhead.
+  - **Built-in voices**: instant, nothing to download. "TikTok style (upbeat)" (default) picks the most upbeat voice on your PC. Microsoft Edge has the most natural-sounding ones (Jenny, Aria, Ava).
+  - **Kokoro**: the most natural. Downloads once (about 300 MB on PCs with a graphics card, 90 MB without).
+  - **Piper**: natural. Each voice downloads once (about 60 MB).
+  - **eSpeak NG**: the classic robot voice. Tiny and instant.
+- **Voice**: pick one of that type's voices, then press **▶ Test** to hear it. The first test of Kokoro or Piper can take a minute while it downloads; a message shows the progress, then "✓ Ready".
+- See [Overhead Alerts](Overhead-Alerts#3-chime-and-announcement) for how each one performs.
 - To turn the alerts themselves **on or off**, use **Overhead Plane Alert** and **🔔 Sound** in the top bar.
 
 ## Display

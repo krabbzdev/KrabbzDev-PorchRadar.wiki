@@ -34,7 +34,18 @@ A three-note "ding-dong-ding" **chime**, then a voice says something like:
 - **Destination**: said when the route is known. The app waits up to about 6 extra seconds for the route lookup so it can include it. Private flights usually don't have a published route, so they skip it.
 - **Speed**: the current ground speed in mph.
 
-Choose the voice in [Settings](Settings#overhead-voice). The default **"TikTok style (upbeat)"** picks a bright natural voice on your PC and speeds it up a little. (The real TikTok voice belongs to TikTok and isn't available to other apps.)
+Choose the voice in [Settings → Alerts](Settings#alerts). There are four kinds:
+
+| Voice type | Sounds | Speed | Download |
+|---|---|---|---|
+| **Built-in** (default: "TikTok style (upbeat)") | Your PC's own voices, made a little brighter and faster | Instant | None |
+| **Kokoro** | The most natural, with lively voices like Heart, Bella and Nova | About ½ second with a graphics card; 10 to 15 seconds without | About 300 MB with a graphics card, 90 MB without, once |
+| **Piper** | Natural, a little calmer | 1 to 2 seconds | About 60 MB per voice, once |
+| **eSpeak NG** | Classic robot computer voice | Instant | Tiny |
+
+Kokoro, Piper and eSpeak NG run **entirely inside your browser**: their files download once and are kept, and the words being spoken never leave your PC. Because Kokoro can be slow on PCs without a graphics card, the app **prepares the announcement in advance** for any plane it predicts will pass within a mile, so it plays the moment the plane arrives. If a voice can't load (for example, you're offline), the built-in voice is used instead.
+
+(The real TikTok voice belongs to TikTok and isn't available to other apps.)
 
 ### "Sound is blocked"
 

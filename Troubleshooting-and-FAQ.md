@@ -18,7 +18,10 @@ The app isn't code-signed (that needs a paid certificate). Click **More info** �
 - Press **▶ Test** in Settings → Overhead voice.
 
 **The voice doesn't sound like TikTok.**
-The real TikTok voice isn't available to other apps. "TikTok style" uses the most upbeat voice on your PC. Open the dashboard in **Microsoft Edge** for more natural voices.
+The real TikTok voice isn't available to other apps. For the most natural, lively voice, pick **Kokoro** in ⚙ Settings → Alerts (try Heart, Bella or Nova). Or, with the built-in voices, open the dashboard in **Microsoft Edge**.
+
+**A new voice (Kokoro or Piper) is slow the first time.**
+It's downloading the voice once (up to a few hundred MB for Kokoro). After that it's kept by your browser. If a voice can't load, the built-in voice is used automatically.
 
 **A plane has no photo, or shows "Model photo".**
 Not every plane has been photographed and uploaded to Planespotters. The app then shows a stock photo of the model. Some rare models have no stock photo either.
