@@ -41,7 +41,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
   - **TikTok style (upbeat)** (default) picks the most upbeat, natural English voice on your PC, slightly higher and faster.
   - **Browser default** uses your browser's normal voice, or pick any installed voice.
   - **Microsoft Edge** has the most natural-sounding voices (Jenny, Aria, Ava), so it usually sounds best there.
-- To turn the alerts themselves **on or off**, use **Overhead takeover** and **🔔 Sound** in the top bar.
+- To turn the alerts themselves **on or off**, use **Overhead Plane Alert** and **🔔 Sound** in the top bar.
 
 ## Display
 

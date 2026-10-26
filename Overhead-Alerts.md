@@ -8,7 +8,7 @@ A red-and-orange banner scrolls across the top of the page with the plane's deta
 
 ## 2. Full-screen takeover
 
-(Turn on/off with **Overhead takeover** in the top bar.)
+(Turn on/off with **Overhead Plane Alert** in the top bar.)
 
 The whole screen switches to a close-up of the plane:
 

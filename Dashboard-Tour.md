@@ -12,7 +12,7 @@ A walk through everything on the screen, top to bottom.
 | **Show outside radius** | Off by default. Turn on to also show planes beyond your radius, greyed out. |
 | **Show Airports** | Show or hide airport markers on the map. |
 | **🌧 Show Weather** | Show or hide the rain radar overlay. |
-| **Overhead takeover** | Turn the full-screen overhead alert on or off. |
+| **Overhead Plane Alert** | Turn the full-screen overhead alert on or off. |
 | **🔔 Sound** | Turn the chime and spoken announcement on or off. |
 | **⚙ Settings** | Open all [settings](Settings). |
 
