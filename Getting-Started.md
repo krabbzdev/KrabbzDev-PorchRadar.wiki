@@ -27,14 +27,13 @@ A small black console window opens (that's the app running), and your web browse
 
 ## 3. Tell it where home is
 
-The very first time, a **"Welcome! Where's home?"** window appears. You can:
+The very first time, a **"👋 Welcome! Where's home?"** window appears.
 
-- type your **street address** and click **Find**, or
-- type **latitude and longitude**, or
-- click **Use my location**, or
-- click **Click on map** and click your house.
+1. Type your **ZIP code** (like `33606`) or your **street address**, and press **Enter**.
+2. If several places match, click the right one in the list.
+3. Click **Save**.
 
-Optionally add an **Office** (or any second place) and your **FlightAware username** if you run an ADS-B feeder. Then click **Save**.
+A ZIP code is quickest, but your street address is more accurate, and that matters for the 1-mile overhead alerts. There are also other ways (your current location, picking a spot on the map, or exact coordinates) under **Other ways to set your home**. See [Settings](Settings#location).
 
 This only happens once. You can change it later with **🏠 Home** or **⚙ Settings**.
 

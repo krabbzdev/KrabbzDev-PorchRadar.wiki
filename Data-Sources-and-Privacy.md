@@ -12,7 +12,8 @@ Everything comes from free, public sources. No account or API key is needed.
 | Aircraft and owner info, routes | [adsbdb](https://www.adsbdb.com), [adsb.lol](https://adsb.lol) route data | |
 | Full US owner records | FAA Releasable Aircraft database | Optional, you download it yourself (see [Aircraft Details Popup](Aircraft-Details-Popup#turning-on-full-faa-data-optional)) |
 | Airports | [OurAirports](https://ourairports.com) | Public domain, downloaded once and cached |
-| Address search | [OpenStreetMap Nominatim](https://nominatim.org) | Only when you click **Find** |
+| ZIP code search | [Zippopotam.us](https://www.zippopotam.us) | Only when you search a ZIP code in Settings |
+| Address search | [OpenStreetMap Nominatim](https://nominatim.org) | Only when you search an address in Settings |
 | Feeder stats | [FlightAware](https://www.flightaware.com) public stats page | Only if you enter a username |
 | Weather radar | NWS NEXRAD via [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu) | US only |
 | Airline logos | [sexym0nk3y/airline-logos](https://github.com/sexym0nk3y/airline-logos) via jsDelivr | Logos are trademarks of their airlines |
@@ -24,7 +25,7 @@ Everything comes from free, public sources. No account or API key is needed.
 
 - Your **home coordinates** go to **adsb.fi**, so it can return the planes around you. (That's how any flight tracker works.)
 - **Aircraft identifiers** (tail numbers, callsigns, ICAO codes) go to Planespotters, adsbdb, adsb.lol and Wikipedia to look up photos, owners and routes.
-- Your **address** goes to OpenStreetMap only when you click **Find**.
+- A **ZIP code or address** you search for in Settings goes to Zippopotam.us or OpenStreetMap, only when you click **Search**.
 - Your **FlightAware username** goes to FlightAware only if you entered one.
 - Map and radar tiles, logos and photos are loaded from their providers like any web page.
 
