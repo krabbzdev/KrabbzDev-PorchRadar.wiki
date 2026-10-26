@@ -21,7 +21,7 @@ Put it in a folder you'll keep it in (for example `Documents\FlightTracker`). Th
 
 Double-click the .exe.
 
-> **"Windows protected your PC"?** The app isn't code-signed yet, so Windows SmartScreen may warn you the first time. Click **More info** then **Run anyway**. (Free code signing through SignPath is being set up; see [Updates and Releases](Updates-and-Releases#code-signing).)
+> **"Windows protected your PC"?** The app isn't code-signed, so Windows SmartScreen may warn you the first time. Click **More info** then **Run anyway**. (See [why Windows shows a warning](Updates-and-Releases#why-windows-shows-a-warning).)
 
 A small black console window opens (that's the app running), and your web browser opens the dashboard at **http://localhost:8090**. A ✈ icon also appears in your Windows system tray, next to the clock.
 
@@ -35,7 +35,7 @@ The very first time, a **"👋 Welcome! Where's home?"** window appears.
 
 A ZIP code is quickest, but your street address is more accurate, and that matters for the 1-mile overhead alerts. There are also other ways (your current location, picking a spot on the map, or exact coordinates) under **Other ways to set your home**. See [Settings](Settings#location).
 
-This only happens once. You can change it later with **🏠 Home** or **⚙ Settings**.
+This only happens once. You can change it later in **⚙ Settings**.
 
 ## 4. Watch the sky
 

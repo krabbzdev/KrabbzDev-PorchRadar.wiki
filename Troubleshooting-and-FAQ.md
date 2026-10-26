@@ -3,7 +3,7 @@
 ## Problems
 
 **Windows says "Windows protected your PC".**
-The app isn't code-signed yet. Click **More info** → **Run anyway**. Signing is in progress (see [Updates and Releases](Updates-and-Releases#code-signing)).
+The app isn't code-signed (that needs a paid certificate). Click **More info** → **Run anyway**. The full source code is public on GitHub, and every release is built there from that code (see [Updates and Releases](Updates-and-Releases#why-windows-shows-a-warning)).
 
 **No planes appear.**
 - Make sure your **home** is set (⚙ Settings).

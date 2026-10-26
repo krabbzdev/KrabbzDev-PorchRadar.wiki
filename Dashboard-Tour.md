@@ -10,11 +10,10 @@ A walk through everything on the screen, top to bottom.
 | **● Live via adsb.fi · time** | Shows the data is live and when it last updated. adsb.fi is the free public data source (see [Data Sources and Privacy](Data-Sources-and-Privacy)). |
 | **Tracker Radius** slider | How far from home to track, 1 to 25 miles (20 by default). Planes inside it get listed, coloured, labelled and logged. |
 | **Show outside radius** | Off by default. Turn on to also show planes beyond your radius, greyed out. |
-| **Airports** | Show or hide airport markers on the map. |
-| **🌧 Weather** | Show or hide the rain radar overlay. |
+| **Show Airports** | Show or hide airport markers on the map. |
+| **🌧 Show Weather** | Show or hide the rain radar overlay. |
 | **Overhead takeover** | Turn the full-screen overhead alert on or off. |
 | **🔔 Sound** | Turn the chime and spoken announcement on or off. |
-| **🏠 Home** | Open the home location settings. |
 | **⚙ Settings** | Open all [settings](Settings). |
 
 All the checkboxes except **Show outside radius** start **on**. Your choices are remembered by each browser.

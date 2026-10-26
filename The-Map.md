@@ -63,7 +63,7 @@ Special aircraft stay visible and in colour **even outside your radius**.
 
 - **🏠 Home pin**: your home, labelled "Our Home" by default. Rename it in [Settings](Settings). Click it to change your home location.
 - **🏢 Office pin** (optional): a second place you add in Settings. Hover it to see how far it is from home.
-- **Airports** (toggle with **Airports**): click one for its name, city, elevation, distance from home and a **🎧 Listen to ATC** link.
+- **Airports** (toggle with **Show Airports**): click one for its name, city, elevation, distance from home and a **🎧 Listen to ATC** link.
 
   | Marker | Type |
   |---|---|
@@ -77,7 +77,7 @@ Special aircraft stay visible and in colour **even outside your radius**.
 
 ## Weather radar
 
-Tick **🌧 Weather** to show live **rain radar** over the map:
+Tick **🌧 Show Weather** to show live **rain radar** over the map:
 
 - It's the US National Weather Service **NEXRAD** radar, provided by Iowa State University's Iowa Environmental Mesonet.
 - It refreshes every **5 minutes**.

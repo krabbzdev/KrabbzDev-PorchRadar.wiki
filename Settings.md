@@ -1,6 +1,6 @@
 # Settings
 
-Open with **⚙ Settings** in the top bar (or **🏠 Home** to jump straight to your home location). Settings has four tabs. Make your changes, then click **Save** at the bottom (or **Cancel** / **✕** to close without saving).
+Open with **⚙ Settings** in the top bar (or click your home pin on the map). Settings has four tabs. Make your changes, then click **Save** at the bottom (or **Cancel** / **✕** to close without saving).
 
 | Tab | What's in it |
 |---|---|

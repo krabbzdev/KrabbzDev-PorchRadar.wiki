@@ -44,18 +44,15 @@ This is the maintainer's side: what happens when I publish a new version.
 3. The tag starts **GitHub Actions** (GitHub's free build computers), which follows `.github/workflows/release.yml` to:
    - compile the tray helper,
    - bundle everything into the single .exe,
-   - sign it (once code signing is set up),
    - publish it as a new **GitHub Release** with the notes.
 4. Within about a minute, running copies everywhere see the new release and update.
 
 Because the .exe is built by GitHub from the public code, anyone can check that the download matches the source.
 
-## Code signing
+## Why Windows shows a warning
 
-Code signing puts a verified publisher name on the .exe so Windows SmartScreen stops warning people. It's being set up through the **SignPath Foundation**, which signs open-source projects for free.
+Windows SmartScreen warns about programs that aren't **code-signed** (signed with a paid certificate that names the publisher). This app isn't signed, so the first time you run it, Windows may show "Windows protected your PC". Click **More info** → **Run anyway**.
 
-- Until it's approved, releases are unsigned and Windows may show "Windows protected your PC" (click **More info** → **Run anyway**).
-- The release workflow is already prepared: once the SignPath details are added to the GitHub repository settings, every release is signed automatically.
-- Code signing policy: builds are made only by GitHub Actions from this repository; the author and approver is @showtechclove1.
+Every release is built by GitHub Actions from the public source code in this repository, never on a personal computer, so anyone can check exactly what it does.
 
 Next: [Building from Source](Building-from-Source)
