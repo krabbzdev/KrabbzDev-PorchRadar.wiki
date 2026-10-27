@@ -11,6 +11,7 @@
 - [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats)
 - [Listen to ATC](Listen-to-ATC)
 - [Ship Tracking](Ship-Tracking)
+- [Exploring and Jump To](Exploring-and-Jump-To)
 - [Settings](Settings)
 
 **Background**

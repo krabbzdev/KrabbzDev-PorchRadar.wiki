@@ -75,6 +75,10 @@ Special aircraft stay visible and in colour **even outside your radius**.
 
   Names of smaller fields appear as you zoom in.
 
+## Exploring and Jump to
+
+Scroll the map more than 30 miles from home and it shows the live planes (and ships) wherever you're looking. The **Jump to** box at the top right takes you to a place, airport code or ship by name. See [Exploring and Jump To](Exploring-and-Jump-To).
+
 ## Ships
 
 With [ship tracking](Ship-Tracking) set up, cruise ships (big, white, named) and other boats (small, coloured by type) appear on the map too. Hover or click one for details. Toggle them with **🚢 Show Ships**.

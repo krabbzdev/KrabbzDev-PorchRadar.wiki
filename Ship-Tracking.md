@@ -32,13 +32,16 @@ Or click **🚢 Set up ship tracking** in the **Cruise ships** panel, which open
 
 Ships point the way they're heading. Bigger ships (over 100 m) are drawn a bit bigger.
 
+- **Cruise ships** also show their **cruise line's logo** beside the ship (Carnival, Royal Caribbean, Celebrity, Norwegian, MSC, Disney, Princess, Holland America, Viking, Virgin Voyages and more), and in the panel and card.
 - **Hover** a ship for its name, type, status, destination, arrival time, size and distance from home.
-- **Click** a ship for the same card with links to **VesselFinder** and **MarineTraffic** (photos and history).
+- **Click** a ship for its full card: course, size, draught (how deep it sits in the water), **flag** (country of registration, from its radio ID), IMO number, call sign and MMSI, with links to **VesselFinder** and **MarineTraffic**.
+- For **cruise ships**, the card also shows a **photo of the actual ship and a short description** from its Wikipedia article (class, builder, when it entered service), with a link to the full article.
+- To **find a particular ship** anywhere, type its name in **Jump to**: see [Cruise Finder](Exploring-and-Jump-To#cruise-finder).
 - Turn ships on or off with **🚢 Show Ships** in the top bar.
 
 ### What counts as a cruise ship
 
-A passenger ship at least 150 m (about 500 ft) long, or a passenger ship from a known cruise line (Carnival, Royal Caribbean, Celebrity, Norwegian, MSC, Disney, Princess, Holland America, Viking, Margaritaville and others).
+A passenger ship at least 150 m (about 500 ft) long, or a ship named like a known cruise line's (Carnival, Royal Caribbean, Celebrity, Norwegian, MSC, Disney, Princess, Holland America, Viking, Margaritaville and others). Names that other ships share too (for example MSC, which also runs cargo ships, or "Vista") only count once the ship reports that it's a passenger ship.
 
 ## Cruise ships panel
 

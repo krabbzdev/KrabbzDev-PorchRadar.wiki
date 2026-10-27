@@ -30,6 +30,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 | Read the daily leaderboards and feeder stats | [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats) |
 | Listen to air traffic control | [Listen to ATC](Listen-to-ATC) |
 | Track cruise ships and boats | [Ship Tracking](Ship-Tracking) |
+| Look anywhere in the world, or find a ship by name | [Exploring and Jump To](Exploring-and-Jump-To) |
 | Change settings | [Settings](Settings) |
 | Know where the data comes from and where it's stored | [Data Sources and Privacy](Data-Sources-and-Privacy) |
 | Learn how the code works | [How It Works](How-It-Works) |
@@ -50,7 +51,9 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **FlightAware feeder stats** for your own ADS-B feeder
 - **Listen to ATC** for nearby airports through LiveATC.net
 - **Weather radar** overlay (US)
-- **Cruise ships and boats**, live (free, with your own AISStream.io key)
+- **Cruise ships and boats**, live (free, with your own AISStream.io key), with cruise line logos and ship details
+- **Explore anywhere**: scroll the map or use **Jump to** (places, airport codes) to see live traffic worldwide
+- **Cruise Finder**: type a ship's name to find it live
 - **Airports**, your **home** and an optional **office** on the map
 - **Settings**: home, office, accounts, UI scale, announcement voice, updates
 - **System tray icon**, **self-updating** from GitHub Releases
