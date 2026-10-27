@@ -25,4 +25,4 @@
 - [Building from Source](Building-from-Source)
 
 ---
-[⬇ Download](https://github.com/showtechclove1/krabbz9999-flighttracker/releases/latest) · [Website](https://flighttracker.loves3d.com)
+[⬇ Download](https://github.com/krabbzdev/krabbz9999-flighttracker/releases/latest) · [Website](https://flighttracker.loves3d.com)

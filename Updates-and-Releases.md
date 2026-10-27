@@ -29,7 +29,7 @@ sequenceDiagram
 - Windows won't let a running program overwrite itself, but it does allow **renaming** it. So the app renames itself to `.old`, saves the new version under the real name, starts it and exits. The `.old` file is cleaned up on a later start.
 - Any open dashboard checks the build number every minute. When it changes, the page **reloads itself** (but never in the middle of an overhead takeover).
 
-Your settings and log aren't touched by updates.
+Your settings and log aren't touched by updates. The **installer** is what people download; the plain **.exe** in each release is what installed copies update themselves from (it also runs on its own from any folder).
 
 ## How a release is made
 
@@ -44,6 +44,7 @@ This is the maintainer's side: what happens when I publish a new version.
 3. The tag starts **GitHub Actions** (GitHub's free build computers), which follows `.github/workflows/release.yml` to:
    - compile the tray helper,
    - bundle everything into the single .exe,
+   - build the installer (**Krabbz9999-FlightTracker-Setup.exe**) with [Inno Setup](https://jrsoftware.org/isinfo.php),
    - publish it as a new **GitHub Release** with the notes.
 4. Within about a minute, running copies everywhere see the new release and update.
 

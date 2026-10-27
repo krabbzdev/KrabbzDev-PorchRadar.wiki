@@ -123,6 +123,7 @@ See [Updates and Releases](Updates-and-Releases) for the full story. In short: t
 | `version.json` | Version and build number |
 | `tray/Tray.cs` | The tray icon helper (C#) |
 | `sea-config.json` | Tells Node which files to bake into the .exe |
+| `installer/FlightTracker.iss` | The installer recipe (Inno Setup): no admin, installs to C:\Users\Public\Apps |
 | `build-exe.cmd` | Builds the .exe on your PC, for testing |
 | `release.cmd` | Publishes a new version |
 | `.github/workflows/release.yml` | The GitHub Actions recipe that builds and publishes releases |

@@ -41,7 +41,7 @@ Nothing is sent to the app's author, and there's no tracking, analytics or accou
 
 ## Where your data is stored
 
-Everything is on **your PC**, in the **same folder as the .exe**:
+Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\Krabbz9999-FlightTracker` when installed with the installer):
 
 | File | Holds |
 |---|---|

@@ -53,7 +53,7 @@ That's the previous version left over from an update. It's safe to delete.
 No. The app uses free public data from adsb.fi, collected by volunteers' receivers. (If you do have one feeding FlightAware, add your username to see its stats.)
 
 **Does my PC need to stay on?**
-Yes, the app runs on your PC. Other devices on your network can view it while it's running.
+Yes, the app runs on your PC, and the dashboard opens in a browser on that same PC.
 
 **Can I use it outside the US?**
 Yes. Planes, photos, routes, airports and ATC work worldwide. The weather radar and FAA owner data are US only.
@@ -71,4 +71,7 @@ No. See [Data Sources and Privacy](Data-Sources-and-Privacy).
 Right-click the ✈ tray icon → **Quit**, or close the black console window.
 
 **How do I uninstall it?**
-Quit it, then delete the .exe and the files next to it (see [where your data is stored](Data-Sources-and-Privacy#where-your-data-is-stored)). It doesn't install anything elsewhere.
+Windows **Settings → Apps → Installed apps → Krabbz9999 - FlightTracker → Uninstall** (no admin needed). It stops the app, removes it and its shortcuts, and leaves your settings, log and cruise sightings in `C:\Users\Public\Apps\Krabbz9999-FlightTracker` in case you reinstall. Delete that folder to remove them too.
+
+**Do I need admin rights?**
+No. The installer installs just for you, into the shared Public folder, and the app updates itself there.

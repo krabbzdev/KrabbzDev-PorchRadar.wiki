@@ -14,7 +14,7 @@ The C# compiler for the tray helper comes with Windows already (part of .NET Fra
 ## Get the code
 
 ```bash
-git clone https://github.com/showtechclove1/krabbz9999-flighttracker.git
+git clone https://github.com/krabbzdev/krabbz9999-flighttracker.git
 cd krabbz9999-flighttracker
 ```
 
@@ -48,7 +48,7 @@ This:
 2. bundles `server.js`, `index.html`, `version.json` and the tray helper into a blob (using `sea-config.json`),
 3. copies your `node.exe` and injects the blob into it with the `postject` tool,
 
-giving you `Krabbz9999-FlightTracker.exe` in the project folder. A locally built .exe is just for testing; official releases are built by GitHub.
+giving you `Krabbz9999-FlightTracker.exe` in the project folder. If [Inno Setup 6](https://jrsoftware.org/isinfo.php) is installed, it also builds the installer (`dist\Krabbz9999-FlightTracker-Setup.exe`) from `installer\FlightTracker.iss`. Local builds are just for testing; official releases are built by GitHub.
 
 ## Publish a release
 
