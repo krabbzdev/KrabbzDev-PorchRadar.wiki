@@ -32,7 +32,7 @@ Everything comes from free, public sources. No account or API key is needed.
 - **Aircraft identifiers** (tail numbers, callsigns, ICAO codes) go to Planespotters, adsbdb, adsb.lol and Wikipedia to look up photos, owners and routes.
 - A **ZIP code or address** you search for in Settings goes to Zippopotam.us or OpenStreetMap, only when you click **Search**.
 - Your **FlightAware username** goes to FlightAware only if you entered one.
-- If you add a ship tracking key, **AISStream.io** receives your key and the **area around your home** (about 40 miles), so it can send the ships there. While you're exploring, it also receives the area you're looking at, and the Cruise Finder asks it for the one ship you searched for.
+- If you add a ship tracking key, **AISStream.io** receives your key and the **area around your home** (about 40 miles), so it can send the ships there. While you're exploring, it also receives the area you're looking at, and the cruise watch asks it for the cruise fleet's radio IDs worldwide.
 - **Jump to** searches go to OpenStreetMap (places) or Wikipedia (ship names), only when you search.
 - Map and radar tiles, logos and photos are loaded from their providers like any web page.
 - If you choose a Kokoro, Piper or eSpeak NG voice, its files are downloaded once from jsDelivr and Hugging Face. The **words being spoken are made on your PC** and never sent anywhere.
@@ -48,6 +48,8 @@ Everything is on **your PC**, in the **same folder as the .exe**:
 | `settings.json` | Home, home pin name, office, FlightAware username, photo contact, auto-update setting |
 | `daily-log.json` | Today's log and past days' totals |
 | `airports-cache.json` | The airport list (rebuilt automatically if deleted) |
+| `cruise-fleet.json` | The cruise lines' ships and their radio IDs (built from Wikipedia, refreshed weekly) |
+| `cruise-last-seen.json` | Where each watched cruise ship was last heard, and when |
 | `aircraft-types-cache.json` | Which Wikipedia article matches each aircraft type code, for stock photos (refreshed weekly) |
 | `faa-index.json` | The FAA owner lookup, only if you added the FAA zip |
 | `Krabbz9999-FlightTracker-Tray.exe` | The tray icon helper (unpacked by the app) |

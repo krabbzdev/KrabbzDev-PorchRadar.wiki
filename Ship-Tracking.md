@@ -39,6 +39,15 @@ Ships point the way they're heading. Bigger ships (over 100 m) are drawn a bit b
 - To **find a particular ship** anywhere, type its name in **Jump to**: see [Cruise Finder](Exploring-and-Jump-To#cruise-finder).
 - Turn ships on or off with **🚢 Show Ships** in the top bar.
 
+## Choosing cruise lines
+
+In **⚙ Settings → More → 🚢 Ship tracking**, tick the cruise lines you care about (all are ticked to start; **Select all** / **Clear all** help). It decides:
+
+- which lines' ships the app watches worldwide and remembers (see [the cruise watch](Exploring-and-Jump-To#the-cruise-watch)), and
+- which cruise ships the **Cruise ships** panel lists.
+
+Other ships near you still appear on the map whatever you choose.
+
 ### What counts as a cruise ship
 
 A passenger ship at least 150 m (about 500 ft) long, or a ship named like a known cruise line's (Carnival, Royal Caribbean, Celebrity, Norwegian, MSC, Disney, Princess, Holland America, Viking, Margaritaville and others). Names that other ships share too (for example MSC, which also runs cargo ships, or "Vista") only count once the ship reports that it's a passenger ship.
