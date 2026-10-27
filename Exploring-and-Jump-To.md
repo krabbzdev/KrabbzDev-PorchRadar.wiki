@@ -63,4 +63,4 @@ Needs [ship tracking](Ship-Tracking) set up (a free AISStream key).
 - **Places:** Jump to searches OpenStreetMap worldwide, and the app's own airport list for codes.
 - **Cruise Finder and watch:** a second AISStream connection follows the cruise fleet (up to 200 ships) worldwide. Your free key allows 3 connections at once, so you can run the app on one PC with room to spare.
 
-All of this runs only while you're exploring or searching, and none of it changes the home view.
+Exploring and searching run only while you use them. The cruise watch runs all the time in the background (it's one connection and uses very little). None of it changes the home view.
