@@ -75,6 +75,10 @@ Special aircraft stay visible and in colour **even outside your radius**.
 
   Names of smaller fields appear as you zoom in.
 
+## Ships
+
+With [ship tracking](Ship-Tracking) set up, cruise ships (big, white, named) and other boats (small, coloured by type) appear on the map too. Hover or click one for details. Toggle them with **🚢 Show Ships**.
+
 ## Weather radar
 
 Tick **🌧 Show Weather** to show live **rain radar** over the map:

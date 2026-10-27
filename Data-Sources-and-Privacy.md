@@ -16,6 +16,7 @@ Everything comes from free, public sources. No account or API key is needed.
 | Address search | [OpenStreetMap Nominatim](https://nominatim.org) | Only when you search an address in Settings |
 | Feeder stats | [FlightAware](https://www.flightaware.com) public stats page | Only if you enter a username |
 | Weather radar | NWS NEXRAD via [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu) | US only |
+| Ships | [AISStream.io](https://aisstream.io) live AIS data | Optional, with your own free key. See [Ship Tracking](Ship-Tracking) |
 | Announcement voices | [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), [Piper](https://github.com/rhasspy/piper) voices (public domain / CC0), [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL) | Optional. Downloaded once from jsDelivr and Hugging Face when you pick one; they run in your browser |
 | Airline logos | [sexym0nk3y/airline-logos](https://github.com/sexym0nk3y/airline-logos) via jsDelivr | Logos are trademarks of their airlines |
 | Map | Esri World Dark Gray tiles, [Leaflet](https://leafletjs.com) | |
@@ -28,6 +29,7 @@ Everything comes from free, public sources. No account or API key is needed.
 - **Aircraft identifiers** (tail numbers, callsigns, ICAO codes) go to Planespotters, adsbdb, adsb.lol and Wikipedia to look up photos, owners and routes.
 - A **ZIP code or address** you search for in Settings goes to Zippopotam.us or OpenStreetMap, only when you click **Search**.
 - Your **FlightAware username** goes to FlightAware only if you entered one.
+- If you add a ship tracking key, **AISStream.io** receives your key and the **area around your home** (about 40 miles), so it can send the ships there.
 - Map and radar tiles, logos and photos are loaded from their providers like any web page.
 - If you choose a Kokoro, Piper or eSpeak NG voice, its files are downloaded once from jsDelivr and Hugging Face. The **words being spoken are made on your PC** and never sent anywhere.
 

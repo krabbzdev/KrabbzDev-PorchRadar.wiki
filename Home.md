@@ -29,6 +29,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 | See what's in a plane's details window | [Aircraft Details Popup](Aircraft-Details-Popup) |
 | Read the daily leaderboards and feeder stats | [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats) |
 | Listen to air traffic control | [Listen to ATC](Listen-to-ATC) |
+| Track cruise ships and boats | [Ship Tracking](Ship-Tracking) |
 | Change settings | [Settings](Settings) |
 | Know where the data comes from and where it's stored | [Data Sources and Privacy](Data-Sources-and-Privacy) |
 | Learn how the code works | [How It Works](How-It-Works) |
@@ -49,6 +50,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **FlightAware feeder stats** for your own ADS-B feeder
 - **Listen to ATC** for nearby airports through LiveATC.net
 - **Weather radar** overlay (US)
+- **Cruise ships and boats**, live (free, with your own AISStream.io key)
 - **Airports**, your **home** and an optional **office** on the map
 - **Settings**: home, office, accounts, UI scale, announcement voice, updates
 - **System tray icon**, **self-updating** from GitHub Releases

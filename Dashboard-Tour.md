@@ -12,6 +12,7 @@ A walk through everything on the screen, top to bottom.
 | **Show outside radius** | Off by default. Turn on to also show planes beyond your radius, greyed out. |
 | **Show Airports** | Show or hide airport markers on the map. |
 | **🌧 Show Weather** | Show or hide the rain radar overlay. |
+| **🚢 Show Ships** | Show or hide ships and boats (once [ship tracking](Ship-Tracking) is set up). |
 | **Overhead Plane Alert** | Turn the full-screen overhead alert on or off. |
 | **🔔 Sound** | Turn the chime and spoken announcement on or off. |
 | **⚙ Settings** | Open all [settings](Settings). |
@@ -55,6 +56,7 @@ The big map in the middle. Everything about it is on [The Map](The-Map).
 - **FlightAware feeder stats**: a collapsible panel with your ADS-B feeder's stats from FlightAware.
 - **Today's log**: today's count, busiest hour, a by-hour chart and leaderboards.
 - **🎧 Listen to ATC**: pick a nearby airport and listen to its air traffic control.
+- **🚢 Cruise ships**: cruise ships within about 40 miles, nearest first (see [Ship Tracking](Ship-Tracking)).
 
 See [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats) and [Listen to ATC](Listen-to-ATC).
 

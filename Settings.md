@@ -7,7 +7,7 @@ Open with **⚙ Settings** in the top bar (or click your home pin on the map). S
 | 📍 **Location** | Your home, and an optional second place such as work |
 | 🔔 **Alerts** | The voice that announces planes overhead |
 | 🖥 **Display** | Make everything bigger or smaller |
-| ⚙ **More** | Updates, and your FlightAware feeder (optional) |
+| ⚙ **More** | Updates, ship tracking and your FlightAware feeder (all but updates optional) |
 
 ## Location
 
@@ -53,6 +53,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 ## More
 
 - **Updates**: shows your version, **Install updates automatically** (on by default), and **Check for updates** / **Install now** buttons. See [Updates and Releases](Updates-and-Releases).
+- **🚢 Ship tracking** (optional, free): paste your AISStream.io API key to see cruise ships and boats. The steps to get a key are right there, and on the [Ship Tracking](Ship-Tracking) page. The box shows whether it's connected and how many ships are in range. **Remove** then **Save** turns it off.
 - **FlightAware feeder** (optional): only if you run your own ADS-B receiver that feeds FlightAware. Enter your username to see its stats in the [right-hand panel](Todays-Log-and-Feeder-Stats#flightaware-feeder-stats).
   - **Advanced: photo lookup contact**: Planespotters.net asks each app for a contact email or web page. Leave the default unless you have a reason to change it. If you clear it, your FlightAware page is used instead; with neither, planes show stock model photos.
 
@@ -60,7 +61,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 | Setting | Stored |
 |---|---|
-| Home, home pin name, second place, FlightAware username, photo contact, auto-update | In the app (`settings.json`), the same for every browser viewing it |
+| Home, home pin name, second place, FlightAware username, photo contact, ship tracking key, auto-update | In the app (`settings.json`), the same for every browser viewing it |
 | Tracker Radius, all top-bar checkboxes, display size, voice, ATC pick, "already announced" planes | In each browser |
 
 ## First run

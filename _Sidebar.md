@@ -10,6 +10,7 @@
 - [Aircraft Details Popup](Aircraft-Details-Popup)
 - [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats)
 - [Listen to ATC](Listen-to-ATC)
+- [Ship Tracking](Ship-Tracking)
 - [Settings](Settings)
 
 **Background**
