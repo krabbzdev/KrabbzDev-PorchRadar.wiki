@@ -20,6 +20,12 @@ The app isn't code-signed (that needs a paid certificate). Click **More info** �
 **The voice doesn't sound like TikTok.**
 The real TikTok voice isn't available to other apps. The app uses the most upbeat voice your PC has; open the dashboard in **Microsoft Edge** for the most natural-sounding ones.
 
+**The chime plays but the voice doesn't.**
+Some online voices (Chrome's "Google US English", for example) occasionally stay silent without any error. Since build 50 the app notices when speech hasn't started within 3 seconds and says it again with a voice built into Windows (like Zira). If you still hear nothing, check Windows has an English voice installed: **Windows Settings → Time & language → Speech → Manage voices**.
+
+**Why is sound off until I click the page?**
+It's a rule of every modern browser (Chrome, Edge, Firefox): a web page can't make any sound, chime or voice, until you've clicked or typed on it, so websites can't blast audio at you. The dashboard is a web page, so it has to follow it too. The rule resets each time the page reloads, including after an automatic update. One click anywhere (or on the bar) is enough until the next reload.
+
 **Where did Kokoro, Piper and eSpeak NG go?**
 They were removed in build 48 to go back to the one upbeat voice. You can still change what it says in ⚙ Settings → Alerts.
 

@@ -4,7 +4,7 @@ The map shows the sky around your home on a dark street map. It refreshes every 
 
 ## Legend
 
-Click **🗺 Legend** at the bottom left of the map for a key to everything below: the altitude colours, helicopters, special aircraft, the circles, airport types and ship types. It stays open or closed the way you left it.
+The **altitude colour bar** (0 to 40,000 ft) always shows at the bottom left of the map. Click **▸ Full legend** under it for a key to everything else: helicopters, special aircraft, the circles, airport types and ship types. Click **▾ Show less** to fold it away again; it stays the way you left it.
 
 ## Planes
 
@@ -120,8 +120,8 @@ Tick **🌧 Show Weather** to show live **rain radar** over the map:
 - The **percentage** beside the buttons shows the zoom level:
   - **100%** = your whole Tracker Radius fits on screen
   - each **+** doubles it (200%, 400%, 800%), each **−** halves it (50%, 25%)
-- The map opens at **200%**, centred on home.
-- **Click the percentage** to jump back to 200% on home.
+- The map opens at **100%**, centred on home, showing your whole Tracker Radius.
+- **Click the percentage** to jump back to 100% on home.
 
 ## Map credits
 
