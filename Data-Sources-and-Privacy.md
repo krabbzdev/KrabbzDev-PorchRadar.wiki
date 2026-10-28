@@ -8,6 +8,7 @@ Everything comes from free, public sources. No account or API key is needed.
 |---|---|---|
 | Live aircraft positions | [adsb.fi](https://adsb.fi) open data | A community network of volunteer ADS-B receivers. Free for personal, non-commercial use. The app asks at most once every 5 seconds. |
 | Aircraft photos | [Planespotters.net](https://www.planespotters.net) | Photographer credited on every photo |
+| More aircraft photos | [Airport-Data.com](https://airport-data.com) photo API | Used when Planespotters has no photo; photographer credited |
 | Stock model photos | [Wikipedia](https://www.wikipedia.org) | Used when there's no photo of the actual plane. Found by the plane's type code using Wikipedia's *List of aircraft type designators*, or by searching the model name |
 | Aircraft and owner info, routes | [adsbdb](https://www.adsbdb.com), [adsb.lol](https://adsb.lol) route data | |
 | Full US owner records | FAA Releasable Aircraft database | Optional, you download it yourself (see [Aircraft Details Popup](Aircraft-Details-Popup#turning-on-full-faa-data-optional)) |

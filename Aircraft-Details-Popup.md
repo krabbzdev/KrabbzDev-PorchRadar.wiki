@@ -68,3 +68,22 @@ Every number in a plane's **Right now** cards (and on the overhead close-up) has
 - **Altitude (pressure)** and **Altitude (GPS)**: two ways of measuring how high it is, from the air around it or from satellites.
 
 An explanation you've opened stays open while the numbers update. Click the **i** again to close it.
+
+## Planned route on the map
+
+When you click a plane, its route is drawn on the map (it stays while the plane is selected, and follows it):
+
+- a **faint solid line** from its departure airport (🛫) to where it is now,
+- a **dashed line** on to its destination (🛬), labelled with the **distance to go**.
+
+Both follow the curve of the earth, which is the shortest way and roughly how planes fly, so long routes look curved on the map. Zoom out to see the whole thing.
+
+The route is the one the airline publishes (from adsb.lol and adsbdb), or, for private flights, the one the app worked out from where the plane took off or is landing (marked **(likely)**). Full filed flight plans, with every waypoint, aren't available for free, so the line goes straight between the airports.
+
+## Where the photos come from
+
+1. **Planespotters.net**: a photo of this exact plane, by its tail number.
+2. **Airport-Data.com**: if Planespotters has none, another real photo of this exact plane.
+3. Otherwise a **stock photo** of the same model from Wikipedia, marked **Model photo**.
+
+Real photos credit the photographer and the site in the corner; click the credit to see the original.
