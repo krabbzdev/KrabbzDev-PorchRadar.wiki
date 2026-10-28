@@ -53,6 +53,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **FlightAware feeder stats** for your own ADS-B feeder
 - **Listen to ATC** for nearby airports through LiveATC.net
 - **Weather radar** overlay (US)
+- **Aeronautical charts**: the FAA's VFR Sectional, Terminal Area and IFR charts under the map
 - **Cruise ships and boats**, live (free, with your own AISStream.io key), with cruise line logos and ship details
 - **Explore anywhere**: scroll the map or use **Jump to** (places, airport codes) to see live traffic worldwide
 - **Cruise Finder**: type a ship's name to find it live

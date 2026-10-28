@@ -92,7 +92,7 @@ Click any airport, heliport (the purple **H**, mostly hospital pads) or seaplane
 | **📻 Radio** | Tower, ground, approach, ATIS and other frequencies |
 | **📡 Right now** | Planes on the map arriving there (or just landed), ones that left from there, and others low and close by |
 | **📖 About** | A short Wikipedia summary, when there is one |
-| **Links** | 🎧 Listen to ATC, AirNav (US), SkyVector chart, FlightAware, 🛰 satellite view on Google Maps, and the field's own website when it has one |
+| **Links** | 🎧 Listen to ATC, AOPA airport details (US), AirNav (US), SkyVector chart, FlightAware, 🛰 satellite view on Google Maps, and the field's own website when it has one |
 
 Runways, helipads, radio and codes come from OurAirports (downloaded once a month and kept in the app's folder). The weather comes from the US government's Aviation Weather Center and is checked when you click, at most every 10 minutes.
 
@@ -103,6 +103,19 @@ Scroll the map more than 30 miles from home and it shows the live planes (and sh
 ## Ships
 
 With [ship tracking](Ship-Tracking) set up, cruise ships (big, white, named) and other boats (small, coloured by type) appear on the map too. Hover or click one for details. Toggle them with **🚢 Show Ships**.
+
+## Aeronautical charts
+
+Pick a chart from **🗺 Chart** in the top bar to show the FAA's own aeronautical charts under the planes (US only):
+
+| Chart | What it is | Clearest at |
+|---|---|---|
+| **VFR Sectional** | The standard pilot's map for flying by sight: airports, airspace (the blue and magenta rings), towers, terrain, landmarks | Most zoom levels around home |
+| **VFR Terminal Area** | A close-up version for busy airspace around big airports like Tampa, with more detail | Zoomed in |
+| **IFR Low Enroute** | The "roads in the sky" (airways) that planes flying on instruments use below 18,000 ft | Zoomed in to mid-zoom |
+| **IFR High Enroute** | Jet routes above 18,000 ft, covering big areas | Zoomed out |
+
+Each chart is drawn for certain zoom levels; outside them the nearest one is stretched or shrunk to fit, so it may look blurry. The map's own place names are hidden while a chart shows (the chart has its own). Pick **None** to go back. The charts come from the **FAA's Aeronautical Information Services** (public domain) and are for interest only: **not for navigation**.
 
 ## Weather radar
 
