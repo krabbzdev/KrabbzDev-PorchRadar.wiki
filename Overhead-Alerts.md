@@ -70,9 +70,9 @@ It uses the most upbeat-sounding US English voice on your PC, a little higher an
 
 Web browsers don't let a page play any sound (the chime **or** the voice) until it has been clicked at least once, and that resets every time the page reloads, including after an automatic update.
 
-**The app's own window gets around this.** Since build 51, the dashboard opens in **its own window** (Microsoft Edge, or Google Chrome if there's no Edge, without an address bar), where the chime and voice work straight away, with no click needed, even after updates. It opens when the app starts and when you click the ✈ tray icon. It has its own browser settings (kept in the app's folder), so things like the overhead distance and what the voice says are set separately from a normal browser tab.
+While that's the case, a bar at the top says **"🔇 Sound is off until you click this page"**. Click it (or anywhere on the page) and it plays a test chime and disappears.
 
-In a **normal browser tab** the rule still applies: a bar at the top says **"🔇 Sound is off until you click this page"**. Click it (or anywhere on the page) and it plays a test chime and disappears.
+**Optional: the app's own window.** Tick **⚙ Settings → Display → Dashboard window** and the dashboard opens in its own Edge (or Chrome) window, without an address bar, where sound works with no click at all. The catch: Edge's natural, upbeat voices don't work in that window, so it uses Windows' plainer built-in voice (Zira). That's why it's off unless you turn it on.
 
 ## Once per visit, no repeats
 

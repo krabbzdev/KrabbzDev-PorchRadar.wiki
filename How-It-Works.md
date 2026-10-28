@@ -112,13 +112,15 @@ When the app starts, it unpacks the helper next to itself and runs it, telling i
 
 ### The dashboard window
 
-Browsers block sound until a page is clicked. To get around that, the app starts **Microsoft Edge** (or Chrome) as a small app window with three settings:
+Browsers block sound until a page is clicked. If you turn on **Settings → Display → Dashboard window** (it's off by default), the app starts **Microsoft Edge** (or Chrome) as a small app window with three settings:
 
 - `--app=http://localhost:8090/`: a window with no address bar or tabs
 - `--autoplay-policy=no-user-gesture-required`: lets the page play sound without a click first
 - `--user-data-dir=…\browser-window`: its own browser profile in the app's folder. The sound setting only applies to a browser that isn't already running with your normal profile, so this keeps it separate from your everyday browser
 
 The page notices it's allowed to play sound (its sound player starts "running" instead of "suspended") and hides the "click to turn on sound" bar.
+
+It's off by default because Edge's natural online voices fail in a window with its own profile ("synthesis-failed"), leaving only Windows' built-in voices. In a normal tab, the natural voices work.
 
 ## Self-updating
 

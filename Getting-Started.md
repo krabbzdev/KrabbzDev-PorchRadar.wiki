@@ -27,7 +27,7 @@ The installer:
 
 It starts when the installer finishes (leave **Start Krabbz9999 - Look A Plane! now** ticked), or from the Start menu any time.
 
-A small black console window opens (that's the app running), and the dashboard opens in **its own window** (Microsoft Edge, or Google Chrome if there's no Edge, without an address bar), where the chime and voice work straight away. (It's the page at **http://localhost:8090**, which you can also open in any browser on this PC.) A ✈ icon also appears in your Windows system tray, next to the clock.
+A small black console window opens (that's the app running), and your web browser opens the dashboard at **http://localhost:8090**. A ✈ icon also appears in your Windows system tray, next to the clock.
 
 ## 3. Tell it where home is
 
