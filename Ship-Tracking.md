@@ -82,3 +82,11 @@ Arrival times are what the ship's crew entered, shown in your local time. Destin
 ## Privacy
 
 Only if you add a key: AISStream receives the **area around your home** so it can send the ships there. The key is saved in `settings.json` next to the app and is never shown in the dashboard (only its last 4 characters).
+
+## Ship specifications
+
+Click a cruise ship for its card. Under the summary there's a **Specifications** table from the ship's Wikipedia article: year built (and age), flag, builder, class, building cost, speed, length, beam (width), gross tonnage, passengers, crew, decks, last refurbishment, who christened it, owner and operator. Ships without a Wikipedia article don't have one.
+
+## Where is it now?
+
+AISStream only hears ships near a coast. For a cruise ship out at sea, the card (and the Cruise Finder, when a ship can't be heard) has a **CruiseMapper ↗** link that opens CruiseMapper's live map straight on that ship by its IMO number. CruiseMapper uses satellite tracking, so it can see ships in the middle of the ocean. (The app links to it rather than copying its data, which CruiseMapper's terms don't allow.)

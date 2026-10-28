@@ -58,3 +58,13 @@ The caption it copies looks like:
 Facebook doesn't let apps fill in your post text, so paste it in yourself.
 
 Next: [Today's Log and Feeder Stats](Todays-Log-and-Feeder-Stats)
+
+## What do the numbers mean? (the ⓘ buttons)
+
+Every number in a plane's **Right now** cards (and on the overhead close-up) has a small **i** beside it. Hover it for a quick explanation, or **click** it to show the explanation inside the card in simple words, for example:
+
+- **Squawk**: a 4-number code the plane's radio box sends out, like a name tag, so air traffic controllers can tell which dot on their screen is which plane.
+- **Vertical speed**: how fast it's going up (a plus number) or down (a minus number).
+- **Altitude (pressure)** and **Altitude (GPS)**: two ways of measuring how high it is, from the air around it or from satellites.
+
+An explanation you've opened stays open while the numbers update. Click the **i** again to close it.
