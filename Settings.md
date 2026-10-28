@@ -37,6 +37,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 ## Alerts
 
+- **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): ¼ mile to 5 miles (1 mile to start). It's the red dashed circle on the map, and changes as you drag.
 - **Voice type**: what kind of voice announces planes overhead.
   - **Built-in voices**: instant, nothing to download. "TikTok style (upbeat)" (default) picks the most upbeat voice on your PC. Microsoft Edge has the most natural-sounding ones (Jenny, Aria, Ava).
   - **Kokoro**: the most natural. Downloads once (about 300 MB on PCs with a graphics card, 90 MB without).
@@ -62,7 +63,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 | Setting | Stored |
 |---|---|
 | Home, home pin name, second place, FlightAware username, photo contact, ship tracking key, auto-update | In the app (`settings.json`), the same for every browser viewing it |
-| Tracker Radius, all top-bar checkboxes, display size, voice, ATC pick, "already announced" planes | In each browser |
+| Tracker Radius, overhead distance, all top-bar checkboxes, display size, voice, ATC pick, "already announced" planes | In each browser |
 
 ## First run
 

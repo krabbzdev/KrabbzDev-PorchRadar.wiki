@@ -12,7 +12,7 @@ The app isn't code-signed (that needs a paid certificate). Click **More info** �
 - At night or in quiet areas there may simply be few planes.
 
 **I don't hear the alert.**
-- Click anywhere on the page once: browsers block sound until you interact with the page.
+- If there's a **"🔇 Sound is off until you click this page"** bar at the top, click it: browsers block sound (and the voice) until the page has been clicked, and that resets whenever the page reloads, for example after an update.
 - Check **🔔 Sound** is ticked and your PC volume is up.
 - Each plane is only announced once per visit (see [Overhead Alerts](Overhead-Alerts#once-per-visit-no-repeats)).
 - Press **▶ Test** in Settings → Overhead voice.
@@ -71,7 +71,7 @@ No. See [Data Sources and Privacy](Data-Sources-and-Privacy).
 Right-click the ✈ tray icon → **Quit**, or close the black console window.
 
 **How do I uninstall it?**
-Windows **Settings → Apps → Installed apps → Krabbz9999 - FlightTracker → Uninstall** (no admin needed). It stops the app, removes it and its shortcuts, and leaves your settings, log and cruise sightings in `C:\Users\Public\Apps\Krabbz9999-FlightTracker` in case you reinstall. Delete that folder to remove them too.
+Windows **Settings → Apps → Installed apps → Krabbz9999 - Look A Plane! → Uninstall** (no admin needed). It stops the app, removes it and its shortcuts, and leaves your settings, log and cruise sightings in `C:\Users\Public\Apps\Krabbz9999-FlightTracker` in case you reinstall. Delete that folder to remove them too.
 
 **Do I need admin rights?**
 No. The installer installs just for you, into the shared Public folder, and the app updates itself there.

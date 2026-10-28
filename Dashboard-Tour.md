@@ -6,7 +6,7 @@ A walk through everything on the screen, top to bottom.
 
 | Control | What it does |
 |---|---|
-| **✈ Krabbz9999 - FlightTracker** | The title. |
+| **✈ Krabbz9999 - Look A Plane!** | The title. |
 | **● Live via adsb.fi · time** | Shows the data is live and when it last updated. adsb.fi is the free public data source (see [Data Sources and Privacy](Data-Sources-and-Privacy)). |
 | **Tracker Radius** slider | How far from home to track, 1 to 25 miles (20 by default). Planes inside it get listed, coloured, labelled and logged. |
 | **Show outside radius** | Off by default. Turn on to also show planes beyond your radius, greyed out. |

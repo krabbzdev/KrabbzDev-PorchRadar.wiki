@@ -1,6 +1,8 @@
 # Overhead Alerts
 
-The headline feature: when a plane flies **within 1 mile of home** (inside the red dashed circle on the map), the app lets you know three ways.
+The headline feature: when a plane flies **inside the overhead circle** around home (the red dashed circle on the map, **1 mile** to start), the app lets you know three ways.
+
+**Change the distance** in **⚙ Settings → Alerts → Overhead distance**: anything from ¼ mile to 5 miles. Drag the slider and the circle on the map changes as you go; each browser remembers its own setting.
 
 ## 1. Scrolling banner
 
@@ -47,9 +49,9 @@ Kokoro, Piper and eSpeak NG run **entirely inside your browser**: their files do
 
 (The real TikTok voice belongs to TikTok and isn't available to other apps.)
 
-### "Sound is blocked"
+### "Sound is off until you click this page"
 
-Web browsers don't let a page play sound until you've clicked or typed on it at least once. If an alert comes in before that, you'll see a **"🔇 Sound is blocked"** note. Just click anywhere on the page once.
+Web browsers don't let a page play any sound (the chime **or** the voice) until it has been clicked at least once, and that resets every time the page reloads, including after an automatic update. While that's the case, a bar at the top of the page says **"🔇 Sound is off until you click this page"**. Click it (or anywhere on the page) and it plays a test chime and disappears.
 
 ## Once per visit, no repeats
 

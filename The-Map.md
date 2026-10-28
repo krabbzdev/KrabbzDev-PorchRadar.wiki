@@ -2,6 +2,10 @@
 
 The map shows the sky around your home on a dark street map. It refreshes every **2 seconds**.
 
+## Legend
+
+Click **🗺 Legend** at the bottom left of the map for a key to everything below: the altitude colours, helicopters, special aircraft, the circles, airport types and ship types. It stays open or closed the way you left it.
+
 ## Planes
 
 Each aircraft is a small icon **pointing the way it's flying**: a plane, or a **helicopter** (rotor blades crossed over the body, with a tail boom). Helicopters are recognised from the aircraft category they broadcast, or from their type.
@@ -57,7 +61,7 @@ Special aircraft stay visible and in colour **even outside your radius**.
 |---|---|
 | **Solid blue circle** with a "20 mi" label | Your **Tracker Radius** |
 | Faint **dashed blue rings** | Distance rings (every 1, 2 or 5 miles depending on the radius) |
-| **Red dashed circle** labelled "Overhead 1 mi" | The **overhead zone**: planes inside it trigger the [overhead alerts](Overhead-Alerts) |
+| **Red dashed circle** labelled "Overhead 1 mi" | The **overhead zone**: planes inside it trigger the [overhead alerts](Overhead-Alerts). Change its size in ⚙ Settings → Alerts |
 
 ## Places (POIs)
 
