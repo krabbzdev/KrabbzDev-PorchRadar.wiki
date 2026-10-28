@@ -30,7 +30,7 @@ If several planes are inside the zone, the closest one is shown.
 
 A three-note "ding-dong-ding" **chime**, then an upbeat, TikTok-style voice says something like:
 
-> "Look, a Plane! Spirit Airlines Airbus A321, traveling at 543 miles per hour, and is flying at 3,500 feet, going to Fort Lauderdale."
+> "Look, a Plane! Spirit Airlines Airbus A321, traveling at 543 miles per hour, and is flying at 3,500 feet, going to Fort Lauderdale from Tampa."
 
 - **Airline**: when it's an airline flight.
 - **Type**: the plane's maker and model.
@@ -55,7 +55,7 @@ In [⚙ Settings → Alerts](Settings#alerts), the **What it says** box holds th
 | `{distance}` | 0.4 miles away |
 | `{direction}` | to the north east |
 
-The default is `Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination}.` When every fill-in between two commas is unknown, that whole phrase is left out ("traveling at {speed}" goes completely). Otherwise a missing fill-in takes the word right before it ("at", "from", "to", "near"…) with it. Hanging commas and dashes are tidied away, and a new sentence always starts with a capital.
+The default is `Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination} from {from}.` When every fill-in between two commas is unknown, that whole phrase is left out ("traveling at {speed}" goes completely). Otherwise a missing fill-in takes the word right before it ("at", "from", "to", "near"…) with it. Hanging commas and dashes are tidied away, and a new sentence always starts with a capital.
 
 For example: `Look up! A {type} is flying {destination} at {altitude}.` Press **▶ Test the voice** to hear it, or **Reset to default** to go back. Each browser keeps its own.
 

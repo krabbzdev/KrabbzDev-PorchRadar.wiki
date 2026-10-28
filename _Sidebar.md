@@ -13,6 +13,7 @@
 - [Ship Tracking](Ship-Tracking)
 - [Exploring and Jump To](Exploring-and-Jump-To)
 - [Favorite Planes](Favorite-Planes)
+- [Pilot Tools](Pilot-Tools)
 - [Settings](Settings)
 
 **Background**

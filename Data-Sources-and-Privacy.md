@@ -18,6 +18,8 @@ Everything comes from free, public sources. No account or API key is needed.
 | Address search | [OpenStreetMap Nominatim](https://nominatim.org) | Only when you search an address in Settings |
 | Feeder stats | [FlightAware](https://www.flightaware.com) public stats page | Only if you enter a username |
 | Aeronautical charts | [FAA Aeronautical Information Services](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/) | US government, public domain. Only when you pick a chart. Not for navigation |
+| Airport weather dots (METARs) | [Aviation Weather Center](https://aviationweather.gov) (NOAA) | US government, public domain. For the area the map is showing |
+| Temporary flight restrictions | [FAA TFR list](https://tfr.faa.gov) | US government, public domain |
 | Weather radar | NWS NEXRAD via [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu) | US only |
 | Ships | [AISStream.io](https://aisstream.io) live AIS data | Optional, with your own free key. See [Ship Tracking](Ship-Tracking) |
 | Cruise ship details and radio IDs | [Wikipedia](https://www.wikipedia.org) | Photo, summary and MMSI from the ship's article |

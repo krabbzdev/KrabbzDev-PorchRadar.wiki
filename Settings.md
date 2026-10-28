@@ -40,13 +40,14 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 - **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): ¼ mile to 5 miles (1 mile to start). It's the red dashed circle on the map, and changes as you drag.
 - **Voice**: which voice speaks. **Kokoro** voices (top of the list) sound the most natural and are made on your PC after a one-time download; the browser's own voices are instant. "TikTok style (automatic)" picks the most upbeat browser voice. Picking one plays it, and the line under **▶ Test** says which voice actually spoke (voices that don't work in your browser are marked **⚠ not working here**).
 - **Upbeat**: a little higher and faster, TikTok style (on by default).
-- **What it says**: the sentence the upbeat voice says when a plane passes overhead. It starts as "Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination}." Rewrite it however you like; click the fill-in words (`{type}`, `{speed}`, `{altitude}`, `{destination}`, `{from}`, `{airline}`, `{distance}`, `{direction}`) to add them. Anything the app doesn't know for a plane is left out, with its lead-in word. It saves as you type.
+- **What it says**: the sentence the upbeat voice says when a plane passes overhead. It starts as "Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination} from {from}." Rewrite it however you like; click the fill-in words (`{type}`, `{speed}`, `{altitude}`, `{destination}`, `{from}`, `{airline}`, `{distance}`, `{direction}`) to add them. Anything the app doesn't know for a plane is left out, with its lead-in word. It saves as you type.
 - **▶ Test the voice** says it with an example plane; **Reset to default** puts the starting sentence back.
 - See [Overhead Alerts](Overhead-Alerts#change-what-it-says) for examples.
 - To turn the alerts themselves **on or off**, use **Overhead Plane Alert** and **🔔 Sound** in the top bar.
 
 ## Display
 
+- **Units**: tick **Pilot units** for knots and nautical miles instead of mph and miles (see [Pilot Tools](Pilot-Tools#pilot-units)).
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
 - **Dashboard window** (off by default): open the dashboard in its own window, with sound on from the start, instead of a normal browser tab. The natural, upbeat Edge voice doesn't work in that window, only Windows' built-in voice (Zira). Needs Microsoft Edge or Google Chrome.
 
