@@ -104,6 +104,20 @@ Scroll the map more than 30 miles from home and it shows the live planes (and sh
 
 With [ship tracking](Ship-Tracking) set up, cruise ships (big, white, named) and other boats (small, coloured by type) appear on the map too. Hover or click one for details. Toggle them with **🚢 Show Ships**.
 
+## Map style
+
+Pick how the map looks with **🌍 Map** in the top bar (each browser remembers its choice):
+
+| Style | Looks like |
+|---|---|
+| **Dark** (default) | Dark grey, so the coloured planes stand out |
+| **Light** | Light grey |
+| **Streets** | A normal road map |
+| **Topographic** | Terrain, parks and contours |
+| **Satellite** | Aerial photos, with place names on top |
+
+All come from Esri's free maps. A [chart](#aeronautical-charts) shows on top of whichever style you pick.
+
 ## Aeronautical charts
 
 Pick a chart from **🗺 Chart** in the top bar to show the FAA's own aeronautical charts under the planes (US only):

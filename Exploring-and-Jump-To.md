@@ -25,7 +25,7 @@ The search box at the **top right of the map**. Type and press **Enter**:
 | A city or place: `Miami`, `NYC`, `Nassau`, `London` | That place (if there are several matches, pick one from the list) |
 | An airport code: `MIA`, `JFK`, `KTPA`, `NAS`, `LHR` | That airport |
 | A tail number: `N1932K`, `G-EUPT` (or a 6-character ICAO code) | That plane, live or where it was last seen (see [Favorite Planes](Favorite-Planes#finding-a-plane-by-tail-number)) |
-| A ship name: `Carnival Breeze`, `Wonder of the Seas` | That ship, live or where it was last seen (see Cruise Finder below) |
+| A ship name, any capitals: `Carnival Breeze`, `carnival pride`, `Wonder of the Seas` | That ship, live or where it was last seen (see Cruise Finder below) |
 | A cruise line: `Carnival`, `MSC`, `NCL`, `Royal Caribbean`, `Disney`… | A list of that line's ships: the ones on the map now first, then the rest of the fleet |
 | `home` | Back to home |
 
