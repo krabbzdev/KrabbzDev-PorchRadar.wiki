@@ -14,8 +14,8 @@ The C# compiler for the tray helper comes with Windows already (part of .NET Fra
 ## Get the code
 
 ```bash
-git clone https://github.com/krabbzdev/krabbz9999-flighttracker.git
-cd krabbz9999-flighttracker
+git clone https://github.com/krabbzdev/KrabbzDev-PlaneTracker1.git
+cd KrabbzDev-PlaneTracker1
 ```
 
 ## Run it while developing

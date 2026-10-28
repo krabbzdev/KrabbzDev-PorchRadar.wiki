@@ -9,8 +9,8 @@ Krabbz9999 - Look A Plane! is a free Windows app. Double-click it, tell it where
 ![Dashboard](https://flighttracker.loves3d.com/dashboard.png)
 
 - **Website and download:** https://flighttracker.loves3d.com
-- **Latest release:** https://github.com/krabbzdev/krabbz9999-flighttracker/releases/latest
-- **Source code:** https://github.com/krabbzdev/krabbz9999-flighttracker
+- **Latest release:** https://github.com/krabbzdev/KrabbzDev-PlaneTracker1/releases/latest
+- **Source code:** https://github.com/krabbzdev/KrabbzDev-PlaneTracker1
 
 ---
 
