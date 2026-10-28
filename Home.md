@@ -46,7 +46,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **Live map** of aircraft around your home, coloured by altitude, with airline logos and hover cards
 - **Aircraft list** beside the map, closest first, with photos, model, owner, route and live stats
 - **Tracker Radius** you choose (1 to 25 miles, 20 by default)
-- **Overhead alerts** within 1 mile: scrolling banner, full-screen takeover with the flight path, chime and spoken announcement
+- **Overhead alerts** inside the overhead circle (1 mile to start, adjustable): scrolling banner, full-screen takeover with the flight path, chime and spoken announcement
 - **Special aircraft** highlighting: military, "interesting" and emergency squawks
 - **Aircraft details popup**: photo, age, live stats, flight path, owner, FAA registry data, ADS-B Exchange viewer, Share to Facebook
 - **Today's log** with leaderboards (closest, lowest, fastest, highest, airlines, aircraft types)
@@ -56,6 +56,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **Cruise ships and boats**, live (free, with your own AISStream.io key), with cruise line logos and ship details
 - **Explore anywhere**: scroll the map or use **Jump to** (places, airport codes) to see live traffic worldwide
 - **Cruise Finder**: type a ship's name to find it live
+- **Favorite planes** and the **plane finder**: star planes to watch them worldwide; type a tail number to find any plane, live or where it was last seen
 - **Airports**, your **home** and an optional **office** on the map
 - **Settings**: home, office, accounts, UI scale, what the voice says, updates
 - **Airport details**: click any airport or helipad for runways, radio, weather and the planes there right now

@@ -12,6 +12,7 @@
 - [Listen to ATC](Listen-to-ATC)
 - [Ship Tracking](Ship-Tracking)
 - [Exploring and Jump To](Exploring-and-Jump-To)
+- [Favorite Planes](Favorite-Planes)
 - [Settings](Settings)
 
 **Background**

@@ -34,6 +34,7 @@ Everything comes from free, public sources. No account or API key is needed.
 - A **ZIP code or address** you search for in Settings goes to Zippopotam.us or OpenStreetMap, only when you click **Search**.
 - Your **FlightAware username** goes to FlightAware only if you entered one.
 - If you add a ship tracking key, **AISStream.io** receives your key and the **area around your home** (about 40 miles), so it can send the ships there. While you're exploring, it also receives the area you're looking at, and the cruise watch asks it for the cruise fleet's radio IDs worldwide.
+- **Tail numbers** you search for, and your [favorite planes](Favorite-Planes)' codes, go to adsb.fi (live position) and adsbdb (type and owner).
 - **Jump to** searches go to OpenStreetMap (places) or Wikipedia (ship names), only when you search.
 - Map and radar tiles, logos and photos are loaded from their providers like any web page.
 - When you click an airport, its **code or position** goes to the Aviation Weather Center for its weather report, and its Wikipedia article name (if it has one) to Wikipedia.
@@ -47,7 +48,8 @@ Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\Kra
 
 | File | Holds |
 |---|---|
-| `settings.json` | Home, home pin name, office, FlightAware username, photo contact, auto-update setting |
+| `settings.json` | Home, home pin name, office, FlightAware username, photo contact, auto-update setting, favorite planes |
+| `planes-last-seen.json` | Where each plane the app has heard was last seen, and when (30 days; favorites kept longer) |
 | `daily-log.json` | Today's log and past days' totals |
 | `airports-cache.json` | The airport list (rebuilt automatically if deleted) |
 | `cruise-fleet.json` | The cruise lines' ships and their radio IDs (built from Wikipedia, refreshed weekly) |

@@ -55,6 +55,7 @@ The big map in the middle. Everything about it is on [The Map](The-Map).
 
 - **FlightAware feeder stats**: a collapsible panel with your ADS-B feeder's stats from FlightAware.
 - **Today's log**: today's count, busiest hour, a by-hour chart and leaderboards.
+- **⭐ Favorite planes**: the planes you've starred, flying now or where they were last seen. See [Favorite Planes](Favorite-Planes).
 - **🎧 Listen to ATC**: pick a nearby airport and listen to its air traffic control.
 - **🚢 Cruise ships**: cruise ships within about 40 miles, nearest first (see [Ship Tracking](Ship-Tracking)).
 
