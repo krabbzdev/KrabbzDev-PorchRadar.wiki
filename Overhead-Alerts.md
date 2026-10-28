@@ -26,7 +26,7 @@ If several planes are inside the zone, the closest one is shown.
 
 ## 3. Chime and announcement
 
-(Turn on/off with **🔔 Sound**.)
+(Turn on/off with **🔔 Sound**; set how loud with the **🔉 volume slider** beside it. Letting go of the slider plays the chime at the new volume. Each browser remembers its own.)
 
 A three-note "ding-dong-ding" **chime**, then an upbeat, TikTok-style voice says something like:
 

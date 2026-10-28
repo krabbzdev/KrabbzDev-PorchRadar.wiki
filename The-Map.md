@@ -147,6 +147,7 @@ Tick **🌧 Show Weather** to show live **rain radar** over the map:
 - The **percentage** beside the buttons shows the zoom level:
   - **100%** = your whole Tracker Radius fits on screen
   - each **+** doubles it (200%, 400%, 800%), each **−** halves it (50%, 25%)
+- Zoom with the **mouse wheel** over the map, or the **+ / −** buttons.
 - The map opens at **100%**, centred on home, showing your whole Tracker Radius.
 - **Click the percentage** to jump back to 100% on home.
 
