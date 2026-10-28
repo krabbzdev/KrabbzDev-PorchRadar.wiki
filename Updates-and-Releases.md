@@ -1,5 +1,9 @@
 # Updates and Releases
 
+## Checking by hand
+
+Right-click the ✈ tray icon and choose **Check for updates**, or use **⚙ Settings → More → Updates → Check now**. If there's a newer build it installs it and restarts; a notification says so, or that you're up to date.
+
 ## Version numbers
 
 Every version has a **version** and a **build number**, shown in the bottom-right corner, for example **v1.0 · build 28**.

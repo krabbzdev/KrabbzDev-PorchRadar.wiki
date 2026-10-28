@@ -62,7 +62,12 @@ For example: `Look up! A {type} is flying {destination} at {altitude}.` Press **
 
 ### The voice
 
-It uses the most upbeat-sounding US English voice on your PC, a little higher and faster than normal, so it sounds lively. It's instant and nothing is downloaded. **Microsoft Edge** has the most natural-sounding voices (Jenny, Aria, Ava), so the dashboard sounds best there.
+Pick it in **⚙ Settings → Alerts → Voice**. The list has every English voice your browser offers, with the natural-sounding ones first; picking one says a test sentence straight away.
+
+- **TikTok style (automatic)** (the default) picks the most upbeat-sounding US voice: in **Microsoft Edge**, one of its natural online voices (Ava, Emma, Jenny, Aria…); elsewhere, Windows' Zira.
+- **Upbeat** (on by default) makes any voice a little higher and faster, for that lively TikTok-style delivery. Untick it for the voice's normal pitch and speed.
+
+Voices are instant and nothing is downloaded. Each browser remembers its own choice.
 
 (The real TikTok voice belongs to TikTok and isn't available to other apps.)
 

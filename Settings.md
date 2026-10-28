@@ -38,6 +38,8 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 ## Alerts
 
 - **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): ¼ mile to 5 miles (1 mile to start). It's the red dashed circle on the map, and changes as you drag.
+- **Voice**: which voice speaks. "TikTok style (automatic)" picks the most upbeat one; or choose any voice your browser has (Edge's "Natural" ones sound best). Picking one plays it.
+- **Upbeat**: a little higher and faster, TikTok style (on by default).
 - **What it says**: the sentence the upbeat voice says when a plane passes overhead. It starts as "Overhead now! {airline} - {type}, going {speed}, at {altitude}, {destination} from {from}." Rewrite it however you like; click the fill-in words (`{type}`, `{speed}`, `{altitude}`, `{destination}`, `{from}`, `{airline}`, `{distance}`, `{direction}`) to add them. Anything the app doesn't know for a plane is left out, with its lead-in word. It saves as you type.
 - **▶ Test the voice** says it with an example plane; **Reset to default** puts the starting sentence back.
 - See [Overhead Alerts](Overhead-Alerts#change-what-it-says) for examples.

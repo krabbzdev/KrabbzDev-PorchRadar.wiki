@@ -106,7 +106,8 @@ Node.js can't put an icon in the Windows system tray, so there's a tiny separate
 When the app starts, it unpacks the helper next to itself and runs it, telling it the port and the app's process number. The helper:
 
 - shows the ✈ icon (drawn by code, so there's no image file to ship)
-- opens the dashboard on click, by asking the app to open its window (`/api/open`)
+- opens the dashboard on click, by asking the app to open it (`/api/open`)
+- **Check for updates** in its right-click menu: asks the app to check GitHub (`/api/update`) and, if there's a newer build, install it; a Windows notification says what happened
 - on **Quit**, asks the app to save and stop (`/api/quit`)
 - watches the app and removes itself when the app stops
 
