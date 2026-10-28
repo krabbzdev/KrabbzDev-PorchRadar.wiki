@@ -57,5 +57,6 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **Explore anywhere**: scroll the map or use **Jump to** (places, airport codes) to see live traffic worldwide
 - **Cruise Finder**: type a ship's name to find it live
 - **Airports**, your **home** and an optional **office** on the map
-- **Settings**: home, office, accounts, UI scale, announcement voice, updates
+- **Settings**: home, office, accounts, UI scale, what the voice says, updates
+- **Airport details**: click any airport or helipad for runways, radio, weather and the planes there right now
 - **System tray icon**, **self-updating** from GitHub Releases

@@ -67,7 +67,7 @@ Special aircraft stay visible and in colour **even outside your radius**.
 
 - **🏠 Home pin**: your home, labelled "Our Home" by default. Rename it in [Settings](Settings). Click it to change your home location.
 - **🏢 Office pin** (optional): a second place you add in Settings. Hover it to see how far it is from home.
-- **Airports** (toggle with **Show Airports**): click one for its name, city, elevation, distance from home and a **🎧 Listen to ATC** link.
+- **Airports** (toggle with **Show Airports**): hover one for its name and distance from home. **Click** one (airport, heliport or seaplane base) for its details card; see [Airport and heliport details](#airport-and-heliport-details) below.
 
   | Marker | Type |
   |---|---|
@@ -78,6 +78,23 @@ Special aircraft stay visible and in colour **even outside your radius**.
   | Purple **H** | Heliport (mostly hospital pads), appears once you zoom in |
 
   Names of smaller fields appear as you zoom in.
+
+## Airport and heliport details
+
+Click any airport, heliport (the purple **H**, mostly hospital pads) or seaplane base and a card opens with everything the app can find:
+
+| Section | What's in it |
+|---|---|
+| **Top** | A photo (for airports with a Wikipedia article), the kind of field, its name, city and state |
+| **Basics** | Its codes (IATA like TPA, ICAO like KTPA, FAA like FL38), elevation, distance and direction from home, whether airlines fly from it, exact position |
+| **🌤 Weather** | The latest pilot weather report: a good / marginal / poor flying weather badge, temperature, wind and gusts, visibility, clouds and pressure, plus the raw report pilots read (METAR). Fields without a weather station of their own (most heliports) show the closest one and how far away it is |
+| **🛬 Runways / 🅷 Helipads** | Each runway's name, length and width (helipads: their size), surface (asphalt, concrete, grass, rooftop...), whether it's lit, and any that are closed |
+| **📻 Radio** | Tower, ground, approach, ATIS and other frequencies |
+| **📡 Right now** | Planes on the map arriving there (or just landed), ones that left from there, and others low and close by |
+| **📖 About** | A short Wikipedia summary, when there is one |
+| **Links** | 🎧 Listen to ATC, AirNav (US), SkyVector chart, FlightAware, 🛰 satellite view on Google Maps, and the field's own website when it has one |
+
+Runways, helipads, radio and codes come from OurAirports (downloaded once a month and kept in the app's folder). The weather comes from the US government's Aviation Weather Center and is checked when you click, at most every 10 minutes.
 
 ## Exploring and Jump to
 

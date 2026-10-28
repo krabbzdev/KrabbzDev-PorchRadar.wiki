@@ -5,7 +5,7 @@ Open with **⚙ Settings** in the top bar (or click your home pin on the map). S
 | Tab | What's in it |
 |---|---|
 | 📍 **Location** | Your home, and an optional second place such as work |
-| 🔔 **Alerts** | The voice that announces planes overhead |
+| 🔔 **Alerts** | How close counts as overhead, and what the voice says |
 | 🖥 **Display** | Make everything bigger or smaller |
 | ⚙ **More** | Updates, ship tracking and your FlightAware feeder (all but updates optional) |
 
@@ -38,13 +38,9 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 ## Alerts
 
 - **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): ¼ mile to 5 miles (1 mile to start). It's the red dashed circle on the map, and changes as you drag.
-- **Voice type**: what kind of voice announces planes overhead.
-  - **Built-in voices**: instant, nothing to download. "TikTok style (upbeat)" (default) picks the most upbeat voice on your PC. Microsoft Edge has the most natural-sounding ones (Jenny, Aria, Ava).
-  - **Kokoro**: the most natural. Downloads once (about 300 MB on PCs with a graphics card, 90 MB without).
-  - **Piper**: natural. Each voice downloads once (about 60 MB).
-  - **eSpeak NG**: the classic robot voice. Tiny and instant.
-- **Voice**: pick one of that type's voices, then press **▶ Test** to hear it. The first test of Kokoro or Piper can take a minute while it downloads; a message shows the progress, then "✓ Ready".
-- See [Overhead Alerts](Overhead-Alerts#3-chime-and-announcement) for how each one performs.
+- **What it says**: the sentence the upbeat voice says when a plane passes overhead. It starts as "Overhead now! {type}, {speed}, {altitude}, {destination}." Rewrite it however you like; click the fill-in words (`{type}`, `{speed}`, `{altitude}`, `{destination}`, `{from}`, `{airline}`, `{distance}`, `{direction}`) to add them. Anything the app doesn't know for a plane is left out. It saves as you type.
+- **▶ Test the voice** says it with an example plane; **Reset to default** puts the starting sentence back.
+- See [Overhead Alerts](Overhead-Alerts#change-what-it-says) for examples.
 - To turn the alerts themselves **on or off**, use **Overhead Plane Alert** and **🔔 Sound** in the top bar.
 
 ## Display
@@ -63,7 +59,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 | Setting | Stored |
 |---|---|
 | Home, home pin name, second place, FlightAware username, photo contact, ship tracking key, auto-update | In the app (`settings.json`), the same for every browser viewing it |
-| Tracker Radius, overhead distance, all top-bar checkboxes, display size, voice, ATC pick, "already announced" planes | In each browser |
+| Tracker Radius, overhead distance, all top-bar checkboxes, display size, what the voice says, ATC pick, "already announced" planes | In each browser |
 
 ## First run
 

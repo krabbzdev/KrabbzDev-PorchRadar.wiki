@@ -11,7 +11,9 @@ Everything comes from free, public sources. No account or API key is needed.
 | Stock model photos | [Wikipedia](https://www.wikipedia.org) | Used when there's no photo of the actual plane. Found by the plane's type code using Wikipedia's *List of aircraft type designators*, or by searching the model name |
 | Aircraft and owner info, routes | [adsbdb](https://www.adsbdb.com), [adsb.lol](https://adsb.lol) route data | |
 | Full US owner records | FAA Releasable Aircraft database | Optional, you download it yourself (see [Aircraft Details Popup](Aircraft-Details-Popup#turning-on-full-faa-data-optional)) |
-| Airports | [OurAirports](https://ourairports.com) | Public domain, downloaded once and cached |
+| Airports, runways, helipads, radio frequencies | [OurAirports](https://ourairports.com) | Public domain, downloaded once and cached (details refreshed monthly) |
+| Airport weather | [Aviation Weather Center](https://aviationweather.gov) (NOAA) | US government, public domain. Only when you click an airport |
+| Airport photos and summaries | [Wikipedia](https://www.wikipedia.org) | Only when you click an airport that has an article |
 | ZIP code search | [Zippopotam.us](https://www.zippopotam.us) | Only when you search a ZIP code in Settings |
 | Address search | [OpenStreetMap Nominatim](https://nominatim.org) | Only when you search an address in Settings |
 | Feeder stats | [FlightAware](https://www.flightaware.com) public stats page | Only if you enter a username |
@@ -20,7 +22,6 @@ Everything comes from free, public sources. No account or API key is needed.
 | Cruise ship details and radio IDs | [Wikipedia](https://www.wikipedia.org) | Photo, summary and MMSI from the ship's article |
 | Cruise line logos | Google's website icon service | Logos are trademarks of their cruise lines |
 | Jump to (places) | [OpenStreetMap Nominatim](https://nominatim.org) worldwide | Only when you search |
-| Announcement voices | [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), [Piper](https://github.com/rhasspy/piper) voices (public domain / CC0), [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL) | Optional. Downloaded once from jsDelivr and Hugging Face when you pick one; they run in your browser |
 | Airline logos | [sexym0nk3y/airline-logos](https://github.com/sexym0nk3y/airline-logos) via jsDelivr | Logos are trademarks of their airlines |
 | Map | Esri World Dark Gray tiles, [Leaflet](https://leafletjs.com) | |
 | ATC audio | [LiveATC.net](https://www.liveatc.net) | Opens on their site |
@@ -35,7 +36,8 @@ Everything comes from free, public sources. No account or API key is needed.
 - If you add a ship tracking key, **AISStream.io** receives your key and the **area around your home** (about 40 miles), so it can send the ships there. While you're exploring, it also receives the area you're looking at, and the cruise watch asks it for the cruise fleet's radio IDs worldwide.
 - **Jump to** searches go to OpenStreetMap (places) or Wikipedia (ship names), only when you search.
 - Map and radar tiles, logos and photos are loaded from their providers like any web page.
-- If you choose a Kokoro, Piper or eSpeak NG voice, its files are downloaded once from jsDelivr and Hugging Face. The **words being spoken are made on your PC** and never sent anywhere.
+- When you click an airport, its **code or position** goes to the Aviation Weather Center for its weather report, and its Wikipedia article name (if it has one) to Wikipedia.
+- The announcement voice is your PC's own, so the **words being spoken never leave your PC**.
 
 Nothing is sent to the app's author, and there's no tracking, analytics or account.
 
@@ -56,7 +58,7 @@ Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\Kra
 | `Krabbz9999-FlightTracker.exe.old` | The previous version, briefly, after an update (safe to delete) |
 | `settings.json.bad` | Only if settings ever got damaged: a copy of the unreadable file |
 
-Your **browser** also stores its own preferences (checkboxes, radius, UI scale, voice and so on) in its local storage.
+Your **browser** also stores its own preferences (checkboxes, radius, UI scale, what the voice says and so on) in its local storage.
 
 Photos, routes and live positions are **not saved to disk**: they're kept in memory while the app runs.
 

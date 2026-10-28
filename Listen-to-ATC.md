@@ -8,7 +8,7 @@ Hear the real radio conversations between pilots and **air traffic control (ATC)
    - A drop-down of the **25 nearest airports** with their distance from home. Pick one and click **Listen**.
    - **Quick buttons** for the 4 nearest larger airports (for example PIE, TPA).
    - It remembers your last pick.
-2. **Airport markers on the map**: click an airport, then **🎧 Listen to ATC**.
+2. **Airport markers on the map**: click an airport, then **🎧 Listen to ATC** at the bottom of its [details card](The-Map#airport-and-heliport-details), which also lists its radio frequencies.
 3. **In a plane's details popup**: **🎧 ATC** links for the plane's **origin and destination** airports.
 
 ## What happens when you click

@@ -15,13 +15,16 @@ The app isn't code-signed (that needs a paid certificate). Click **More info** �
 - If there's a **"🔇 Sound is off until you click this page"** bar at the top, click it: browsers block sound (and the voice) until the page has been clicked, and that resets whenever the page reloads, for example after an update.
 - Check **🔔 Sound** is ticked and your PC volume is up.
 - Each plane is only announced once per visit (see [Overhead Alerts](Overhead-Alerts#once-per-visit-no-repeats)).
-- Press **▶ Test** in Settings → Overhead voice.
+- Press **▶ Test the voice** in ⚙ Settings → Alerts.
 
 **The voice doesn't sound like TikTok.**
-The real TikTok voice isn't available to other apps. For the most natural, lively voice, pick **Kokoro** in ⚙ Settings → Alerts (try Heart, Bella or Nova). Or, with the built-in voices, open the dashboard in **Microsoft Edge**.
+The real TikTok voice isn't available to other apps. The app uses the most upbeat voice your PC has; open the dashboard in **Microsoft Edge** for the most natural-sounding ones.
 
-**A new voice (Kokoro or Piper) is slow the first time.**
-It's downloading the voice once (up to a few hundred MB for Kokoro). After that it's kept by your browser. If a voice can't load, the built-in voice is used automatically.
+**Where did Kokoro, Piper and eSpeak NG go?**
+They were removed in build 48 to go back to the one upbeat voice. You can still change what it says in ⚙ Settings → Alerts.
+
+**An airport shows no weather, runways or radio.**
+Not every field has them: many private strips and helipads have no frequencies, and the weather comes from the closest station within about 25 miles. The details download the first time the app starts (a few MB), so give it a minute after a fresh install.
 
 **A plane has no photo, or shows "Model photo".**
 Not every plane has been photographed and uploaded to Planespotters. The app then shows a stock photo of the model. Some rare models have no stock photo either.
