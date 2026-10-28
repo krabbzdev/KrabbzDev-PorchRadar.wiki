@@ -19,6 +19,15 @@ A walk through everything on the screen, top to bottom.
 
 All the checkboxes except **Show outside radius** start **on**. Your choices are remembered by each browser.
 
+### 🗺 Map layers menu
+
+To keep the top bar short, everything about what the map shows is in the **🗺 Map layers ▾** menu (it says how many layers are on, for example "· 6 on"). Click it to open:
+
+- **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 🚢 Show Ships
+- **Look**: 🌍 Map style and 🗺 Chart
+
+Click anywhere else, or press **Esc**, to close it. Tracker Radius, Overhead Plane Alert, 🔔 Sound, the volume slider and ⚙ Settings stay in the top bar.
+
 ## The overhead banner
 
 When a plane is **within 1 mile** of home, a red-and-orange banner scrolls across the top with its details. Click it to open that plane's popup. See [Overhead Alerts](Overhead-Alerts).
