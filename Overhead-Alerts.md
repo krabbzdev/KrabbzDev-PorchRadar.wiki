@@ -30,14 +30,16 @@ If several planes are inside the zone, the closest one is shown.
 
 A three-note "ding-dong-ding" **chime**, then an upbeat, TikTok-style voice says something like:
 
-> "Overhead now! Airbus A321, 543 miles per hour, 3,500 feet, going to Fort Lauderdale."
+> "Overhead now! Spirit Airlines - Airbus A321, going 543 miles per hour, at 3,500 feet, going to Fort Lauderdale from Tampa."
 
+- **Airline**: when it's an airline flight.
 - **Type**: the plane's maker and model.
 - **Speed**: the current ground speed in mph.
 - **Altitude**: how high it is, in feet.
 - **Destination**: said when the route is known. The app waits up to about 6 extra seconds for the route lookup so it can include it. Private flights usually don't have a published route, so they skip it.
+- **From**: where it took off, when known.
 
-Anything the app doesn't know for a plane is simply left out.
+Anything the app doesn't know for a plane is simply left out, along with its lead-in word: a private Cessna with no route just gets "Overhead now! Cessna 172, going 120 miles per hour, at 1,500 feet."
 
 ### Change what it says
 
@@ -49,10 +51,12 @@ In [⚙ Settings → Alerts](Settings#alerts), the **What it says** box holds th
 | `{speed}` | 280 miles per hour |
 | `{altitude}` | 3,500 feet |
 | `{destination}` | going to Orlando |
-| `{from}` | from Tampa |
+| `{from}` | Tampa (write "from {from}") |
 | `{airline}` | Southwest Airlines |
 | `{distance}` | 0.4 miles away |
 | `{direction}` | to the north east |
+
+The default is `Overhead now! {airline} - {type}, going {speed}, at {altitude}, {destination} from {from}.` When a piece is unknown, the word right before it ("going", "at", "from", "to", "near"…) is dropped too, and so is a dash left with nothing beside it.
 
 For example: `Look up! A {type} is flying {destination} at {altitude}.` Press **▶ Test the voice** to hear it, or **Reset to default** to go back. Each browser keeps its own.
 
