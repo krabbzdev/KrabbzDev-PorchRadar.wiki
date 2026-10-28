@@ -67,7 +67,15 @@ Pick it in **⚙ Settings → Alerts → Voice**. The list has every English voi
 - **TikTok style (automatic)** (the default) picks the most upbeat-sounding US voice: in **Microsoft Edge**, one of its natural online voices (Ava, Emma, Jenny, Aria…); elsewhere, Windows' Zira.
 - **Upbeat** (on by default) makes any voice a little higher and faster, for that lively TikTok-style delivery. Untick it for the voice's normal pitch and speed.
 
-Voices are instant and nothing is downloaded. Each browser remembers its own choice.
+| Voices | Sound | Needs |
+|---|---|---|
+| **Kokoro** (Heart, Bella, Nova, Sky, Nicole, Sarah, Aoede, Kore, Michael, Adam, Puck, Eric, Liam, Onyx, Echo) | The most natural. Made right on your PC | A one-time download the first time you pick one: about 300 MB on PCs with a graphics card (then about ½ second per sentence) or 90 MB without (10 to 15 seconds per sentence) |
+| **Edge "Natural"** (Ava, Emma, Jenny, Aria…) | Natural | Microsoft's speech service. They don't work on every PC or network; if one fails, the app says so and marks it **⚠ not working here** |
+| **Windows** (Zira, David, Mark) | Plainer, robotic | Nothing. Always work |
+
+Because Kokoro can be slow without a graphics card, the app **makes the announcement ahead of time** for any plane it predicts will pass overhead, so it plays the moment the plane arrives. If Kokoro can't load (for example you're offline), the browser's voice says it instead. Kokoro runs inside your browser, so the words being spoken never leave your PC.
+
+After **▶ Test the voice**, a line underneath says which voice actually spoke. Each browser remembers its own choice.
 
 (The real TikTok voice belongs to TikTok and isn't available to other apps.)
 

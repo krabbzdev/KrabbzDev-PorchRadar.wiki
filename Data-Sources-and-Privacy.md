@@ -22,6 +22,7 @@ Everything comes from free, public sources. No account or API key is needed.
 | Cruise ship details and radio IDs | [Wikipedia](https://www.wikipedia.org) | Photo, summary and MMSI from the ship's article |
 | Cruise line logos | Google's website icon service | Logos are trademarks of their cruise lines |
 | Jump to (places) | [OpenStreetMap Nominatim](https://nominatim.org) worldwide | Only when you search |
+| Kokoro voices | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) via kokoro-js (Apache 2.0) | Optional. Downloaded once from jsDelivr and Hugging Face when you pick one; runs in your browser |
 | Airline logos | [sexym0nk3y/airline-logos](https://github.com/sexym0nk3y/airline-logos) via jsDelivr | Logos are trademarks of their airlines |
 | Map | Esri World Dark Gray tiles, [Leaflet](https://leafletjs.com) | |
 | ATC audio | [LiveATC.net](https://www.liveatc.net) | Opens on their site |
@@ -38,7 +39,7 @@ Everything comes from free, public sources. No account or API key is needed.
 - **Jump to** searches go to OpenStreetMap (places) or Wikipedia (ship names), only when you search.
 - Map and radar tiles, logos and photos are loaded from their providers like any web page.
 - When you click an airport, its **code or position** goes to the Aviation Weather Center for its weather report, and its Wikipedia article name (if it has one) to Wikipedia.
-- The announcement voice is your PC's own, so the **words being spoken never leave your PC**.
+- If you pick a **Kokoro** voice, its files are downloaded once from jsDelivr and Hugging Face; the speech is made on your PC, so the words never leave it. Edge's "Natural" voices are made by Microsoft's speech service, so with those the words go to Microsoft. Windows' own voices (Zira, David, Mark) stay on your PC.
 
 Nothing is sent to the app's author, and there's no tracking, analytics or account.
 
