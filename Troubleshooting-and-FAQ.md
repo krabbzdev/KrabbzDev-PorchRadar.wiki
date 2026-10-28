@@ -26,6 +26,8 @@ Some online voices (Chrome's "Google US English", for example) occasionally stay
 **Why is sound off until I click the page?**
 It's a rule of every modern browser (Chrome, Edge, Firefox): a web page can't make any sound, chime or voice, until you've clicked or typed on it, so websites can't blast audio at you. The dashboard is a web page, so it has to follow it too. The rule resets each time the page reloads, including after an automatic update. One click anywhere (or on the bar) is enough until the next reload.
 
+The easy fix: open the dashboard from the ✈ **tray icon** (or by starting the app). It opens in the app's own window, which is allowed to play sound straight away. If it opens in a normal tab instead, check **⚙ Settings → Display → Dashboard window** is ticked, and that Microsoft Edge or Google Chrome is installed.
+
 **Where did Kokoro, Piper and eSpeak NG go?**
 They were removed in build 48 to go back to the one upbeat voice. You can still change what it says in ⚙ Settings → Alerts.
 

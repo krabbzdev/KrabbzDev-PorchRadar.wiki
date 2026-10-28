@@ -46,6 +46,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 ## Display
 
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
+- **Dashboard window**: open the dashboard in its own window, with sound on from the start (on by default). Untick it to open in a normal browser tab instead, where sound needs a click first. Needs Microsoft Edge or Google Chrome.
 
 ## More
 
