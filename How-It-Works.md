@@ -109,6 +109,8 @@ When the app starts, it unpacks the helper next to itself and runs it, telling i
 - opens the dashboard on click, by asking the app to open it (`/api/open`)
 - **Email debug log...** in its right-click menu: asks the app to gather its log; the app then starts the helper again with `--email <file>`, which opens a new email with the file attached using Windows' Simple MAPI (the same way as the BusyLightz app)
 - **☕ Buy me a coffee** in its right-click menu
+- **Settings** in its right-click menu: every setting, grouped like the dashboard (Map, Map options, Alerts and sound, Display, App). The dashboard sends the app its list of settings (anything on the page marked with a `data-pref` label), the helper builds the menu from it each time it opens, and what you pick goes back through the app to any open dashboard, so a new setting only needs that label to appear in the tray too. The app's own settings (updates, network access, own window) are listed directly. Open the dashboard once after installing so the list is complete.
+- **Build details** at the bottom of its right-click menu: the build number, build code and date; click it to open that build on GitHub
 - **Check for updates** in its right-click menu: asks the app to check GitHub (`/api/update`) and, if there's a newer build, install it; a Windows notification says what happened
 - on **Quit**, asks the app to save and stop (`/api/quit`)
 - watches the app and removes itself when the app stops

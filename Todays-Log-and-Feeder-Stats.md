@@ -6,10 +6,7 @@ A running record of every aircraft heard today, in the right-hand panel.
 
 ### Top numbers
 
-- **Aircraft today**: how many different aircraft have been in range since midnight
-- **Military**: how many of those were military
-- **Busiest hour**: the hour with the most aircraft
-- a small **by-hour chart** of the day
+Aircraft today, Military today, Busiest hour, **Top type today** and **Fastest today** are now cards along the top of the page (see [Dashboard Tour](Dashboard-Tour#cards-along-the-top)). This panel keeps the small **by-hour chart** of the day.
 
 ### Leaderboards
 

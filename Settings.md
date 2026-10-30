@@ -53,6 +53,18 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 ## More
 
+### ↺ Reset settings to default
+
+Puts every option back to how a fresh install starts (map options, alerts, sound, voice, display, network and window settings). Your **home, office, accounts, ship tracking key and favorite planes are kept**, unless you tick **Also forget those, like a brand-new install**. It asks before doing anything.
+
+### 🙏 Credits
+
+Links to the list of everyone whose free data and tools the app uses (on GitHub), and to [Data Sources and Privacy](Data-Sources-and-Privacy).
+
+### 💡 Feedback and help
+
+The blue **Have an idea or found an issue?** button at the bottom left of the dashboard opens a small form with **Bug** and **Feature request** tabs. **Send** opens a pre-filled issue on the project's GitHub page (with the build, your browser and which map options are on, but never your home address or any key); nothing is sent until you press **Submit** there. **Copy** puts the same text on the clipboard, for emailing instead. A free GitHub account is needed to submit there. For something that's broken, **✉ Email debug log…** (above) is better, because it attaches the app's log.
+
 ### 🌐 Network
 
 **Let other devices on my home network open the dashboard** (off by default). When it's on, phones, tablets and smart TVs on the same Wi-Fi can open the dashboard in their browser at the address shown (like `http://192.168.1.20:8090`). They can **watch**, but only the PC running the app can change settings, favorites or updates, or get the debug log, and your ship tracking key never leaves the PC. The first time, Windows may ask whether to allow the app on your network: choose **Private networks**. Only use it at home, not on public Wi-Fi.

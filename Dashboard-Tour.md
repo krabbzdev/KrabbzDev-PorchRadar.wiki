@@ -8,20 +8,18 @@ A walk through everything on the screen, top to bottom.
 |---|---|
 | **✈ Krabbz9999 - Look A Plane!** | The title. |
 | **● Live via adsb.fi · time** | Shows the data is live and when it last updated. adsb.fi is the free public data source (see [Data Sources and Privacy](Data-Sources-and-Privacy)). |
-| **Tracker Radius** slider | How far from home to track, 1 to 25 miles (20 by default). Planes inside it get listed, coloured, labelled and logged. |
-| **Show outside radius** | Off by default. Turn on to also show planes beyond your radius, greyed out. |
-| **Show Airports** | Show or hide airport markers on the map. |
-| **🌧 Show Weather** | Show or hide the rain radar overlay. |
-| **🚢 Show Ships** | Show or hide ships and boats (once [ship tracking](Ship-Tracking) is set up). |
+| **🌐 address** | When this PC has a network address, it's shown here (like `10.3.40.188:8090`). Greyed with "(network access off)" until you turn on [Settings → More → Network](Settings#-network); then it's a link other devices can open. |
+| **Tracker Radius** slider | How far from home to track, 1 to 25 miles (21 miles, shown as 18 nm, by default). Planes inside it get listed, coloured, labelled and logged. |
+| **🗺 Map Options** | A menu of everything about what the map shows (below). |
 | **Overhead Plane Alert** | Turn the full-screen overhead alert on or off. |
 | **🔔 Sound** | Turn the chime and spoken announcement on or off. |
 | **⚙ Settings** | Open all [settings](Settings). |
 
-All the checkboxes except **Show outside radius** start **on**. Your choices are remembered by each browser.
+Your choices are remembered by each browser.
 
-### 🗺 Map layers menu
+### 🗺 Map Options menu
 
-To keep the top bar short, everything about what the map shows is in the **🗺 Map layers ▾** menu (it says how many layers are on, for example "· 6 on"). Click it to open:
+To keep the top bar short, everything about what the map shows is in the **🗺 Map Options ▾** menu (it says how many are on, for example "· 1 on"). Click it to open. Everything except **Show Airports** starts **off**:
 
 - **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 🚢 Show Ships
 - **Look**: 🌍 Map style and 🗺 Chart
@@ -60,11 +58,21 @@ Click a card to open the [Aircraft Details Popup](Aircraft-Details-Popup).
 
 The big map in the middle. Everything about it is on [The Map](The-Map).
 
+## Cards along the top
+
+Nine cards sum up what's happening: **Overhead now**, **Closest**, **Lowest**, **Fastest** (right now), then today's **Aircraft today** (with yesterday's count), **Military today**, **Busiest hour**, **Top type today** (the most-seen aircraft type, with how many and the runner-up) and **Fastest today** (the fastest plane seen, with its flight and type). Speeds follow your [units](Pilot-Tools#pilot-units).
+
+## Left column
+
+The aircraft list, closest first, with **⭐ Favorite planes** under it (see [Favorite Planes](Favorite-Planes)). The **◀** button at its top right hides the whole column to give the map more room; click **▶ Aircraft** to bring it back.
+
 ## Right-hand panels
 
+The **▶** button at the top right of this column hides it the same way.
+
+
 - **FlightAware feeder stats**: a collapsible panel with your ADS-B feeder's stats from FlightAware.
-- **Today's log**: today's count, busiest hour, a by-hour chart and leaderboards.
-- **⭐ Favorite planes**: the planes you've starred, flying now or where they were last seen. See [Favorite Planes](Favorite-Planes).
+- **Today's log**: a by-hour chart and leaderboards.
 - **🎧 Listen to ATC**: pick a nearby airport and listen to its air traffic control.
 - **🚢 Cruise ships**: cruise ships within about 40 miles, nearest first (see [Ship Tracking](Ship-Tracking)).
 
@@ -76,6 +84,8 @@ Small cards that slide in at the bottom right, for example when a **military** o
 
 ## Bottom-right corner
 
-The **version and build number** (for example `v1.0 · build 28 · 2026-10-25`) and a **GitHub ↗** link to the project.
+The **version and build number** (for example `v1.0 · build 67 · 2026-10-30 · 244ce3b`), the **build code** (a link to the exact code it was built from on GitHub), **⬆ Update now**, and links to the website, wiki and GitHub. See [Updates and Releases](Updates-and-Releases).
+
+At the **bottom left** is the blue **Have an idea or found an issue?** button: see [Feedback](Settings#-feedback-and-help).
 
 Next: [The Map](The-Map)

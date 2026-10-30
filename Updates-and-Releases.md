@@ -6,10 +6,12 @@ Right-click the ✈ tray icon and choose **Check for updates**, or use **⚙ Set
 
 ## Version numbers
 
-Every version has a **version** and a **build number**, shown in the bottom-right corner, for example **v1.0 · build 28**.
+Every version has a **version** and a **build number**, shown in the bottom-right corner, for example **v1.0 · build 67**.
 
-- The **build number** goes up by one with every release.
-- Each release is tagged on GitHub as `v1.0.<build>` (for example `v1.0.28`).
+- Builds go **by day**: the first release of a day gets the next whole number (**67**), and any more the same day add a number: **67.1**, **67.2**. The next day starts again at the next whole number (68). So 67.5 means "the fifth change on day 67".
+- Each release is tagged on GitHub as `v1.0.<build>` (for example `v1.0.67` or `v1.0.67.2`).
+- The **build code** next to it (like `244ce3b`) is the exact version of the code the build was made from. Click it to see that code on GitHub. GitHub stamps it in when it builds.
+- **⬆ Update now** (bottom right) checks GitHub and installs a newer build straight away if there is one. The tray menu has **Check for updates** too, and its right-click menu shows the build details.
 
 ## How the app updates itself
 
@@ -41,9 +43,9 @@ This is the maintainer's side: what happens when I publish a new version.
 
 1. Make and test the change.
 2. Run **`release.cmd "What changed"`**. It:
-   - adds 1 to the build number in `version.json`,
+   - works out the build number (the next whole number, or a `.1`, `.2`... if there was already a release today) in `version.json`,
    - commits the change with Git,
-   - creates a version tag (like `v1.0.29`) with the notes,
+   - creates a version tag (like `v1.0.67`) with the notes,
    - pushes it to GitHub.
 3. The tag starts **GitHub Actions** (GitHub's free build computers), which follows `.github/workflows/release.yml` to:
    - compile the tray helper,
