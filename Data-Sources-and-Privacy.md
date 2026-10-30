@@ -54,6 +54,7 @@ Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\Kra
 | File | Holds |
 |---|---|
 | `settings.json` | Home, home pin name, office, FlightAware username, photo contact, auto-update setting, favorite planes |
+| `app.log`, `app.old.log` | The debug log: what the app has been doing, for **Email debug log** |
 | `planes-last-seen.json` | Where each plane the app has heard was last seen, and when (30 days; favorites kept longer) |
 | `daily-log.json` | Today's log and past days' totals |
 | `airports-cache.json` | The airport list (rebuilt automatically if deleted) |

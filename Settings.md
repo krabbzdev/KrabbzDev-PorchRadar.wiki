@@ -53,6 +53,22 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 ## More
 
+### 🌐 Network
+
+**Let other devices on my home network open the dashboard** (off by default). When it's on, phones, tablets and smart TVs on the same Wi-Fi can open the dashboard in their browser at the address shown (like `http://192.168.1.20:8090`). They can **watch**, but only the PC running the app can change settings, favorites or updates, or get the debug log, and your ship tracking key never leaves the PC. The first time, Windows may ask whether to allow the app on your network: choose **Private networks**. Only use it at home, not on public Wi-Fi.
+
+### 🐞 Help and debugging
+
+- **✉ Email debug log…** gathers the app's log into one text file and opens a new email with it attached (in Outlook and most desktop mail apps). If your mail app can't take attachments that way (the new Outlook, webmail), the file's folder opens and a plain email starts, ready for you to drag the file in. Also in the ✈ tray icon's right-click menu.
+- **⬇ Download it instead** saves the same file through your browser.
+
+The log (`app.log` in the app's folder, the previous one kept as `app.old.log`) records what the app does: starting, updates, connection problems, errors, crashes, and errors from the dashboard page itself. The report starts with the app's version, Windows version and a summary of your settings (yes/no only: no addresses, usernames or keys).
+
+### ☕ Buy me a coffee
+
+The yellow button at the bottom left of Settings (also in the tray menu) opens KrabbzDev's Buy Me a Coffee page, if you'd like to say thanks.
+
+
 - **Updates**: shows your version, **Install updates automatically** (on by default), and **Check for updates** / **Install now** buttons. See [Updates and Releases](Updates-and-Releases).
 - **🚢 Ship tracking** (optional, free): paste your AISStream.io API key to see cruise ships and boats. Below the key, tick the **cruise lines to watch worldwide** (all by default). The steps to get a key are right there, and on the [Ship Tracking](Ship-Tracking) page. The box shows whether it's connected and how many ships are in range. **Remove** then **Save** turns it off.
 - **FlightAware feeder** (optional): only if you run your own ADS-B receiver that feeds FlightAware. Enter your username to see its stats in the [right-hand panel](Todays-Log-and-Feeder-Stats#flightaware-feeder-stats).
