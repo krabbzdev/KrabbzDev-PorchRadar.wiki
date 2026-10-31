@@ -37,6 +37,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 ## Alerts
 
+- **Emergency bar distance**: how close to home a plane with an emergency has to be to set off the red [emergency bar](Dashboard-Tour#-the-emergency-bar) at the top of the page: 5 to 40 nautical miles (20 to start).
 - **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): ¼ mile to 5 miles (1 mile to start). It's the red dashed circle on the map, and changes as you drag.
 - **Voice**: which voice speaks. **Kokoro** voices (top of the list) sound the most natural and are made on your PC after a one-time download; the browser's own voices are instant. "TikTok style (automatic)" picks the most upbeat browser voice. Picking one plays it, and the line under **▶ Test** says which voice actually spoke (voices that don't work in your browser are marked **⚠ not working here**).
 - **Upbeat**: a little higher and faster, TikTok style (on by default).
