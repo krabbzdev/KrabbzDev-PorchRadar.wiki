@@ -45,8 +45,8 @@ In [⚙ Settings → Alerts](Settings#alerts), the **What it says** box holds th
 | `{type}` | Boeing 737 |
 | `{speed}` | 280 miles per hour |
 | `{altitude}` | 3,500 feet |
-| `{destination}` | going to Orlando |
-| `{from}` | Tampa (write "from {from}") |
+| `{destination}` | going to Orlando, M C O (the city, then the airport code spelled out so the voice doesn't read it as a word) |
+| `{from}` | Tampa, T P A (write "from {from}") |
 | `{airline}` | Southwest Airlines |
 | `{distance}` | 0.4 miles away |
 | `{direction}` | to the north east |
