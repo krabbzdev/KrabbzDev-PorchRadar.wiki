@@ -1,14 +1,10 @@
 # Overhead Alerts
 
-The headline feature: when a plane flies **inside the overhead circle** around home (the red dashed circle on the map, **1 mile** to start), the app lets you know three ways.
+The headline feature: when a plane flies **inside the overhead circle** around home (the red dashed circle on the map, **1 mile** to start), the app lets you know two ways.
 
 **Change the distance** in **⚙ Settings → Alerts → Overhead distance**: anything from ¼ mile to 5 miles. Drag the slider and the circle on the map changes as you go; each browser remembers its own setting.
 
-## 1. Scrolling banner
-
-A red-and-orange banner scrolls across the top of the page with the plane's details: callsign, model, airline, route, altitude, speed and distance. If several planes are within a mile, they all scroll by. Click one to open its [details popup](Aircraft-Details-Popup).
-
-## 2. Full-screen takeover
+## 1. Full-screen takeover
 
 (Turn on/off with **Overhead Plane Alert** in the top bar.)
 
@@ -24,7 +20,7 @@ It closes by itself a few seconds after the plane leaves the zone (it stays up a
 
 If several planes are inside the zone, the closest one is shown.
 
-## 3. Chime and announcement
+## 2. Chime and announcement
 
 (Turn on/off with **🔔 Sound**; set how loud with the **🔉 volume slider** beside it. Letting go of the slider plays the chime at the new volume. Each browser remembers its own.)
 

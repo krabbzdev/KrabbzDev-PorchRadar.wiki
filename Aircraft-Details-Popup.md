@@ -1,6 +1,6 @@
 # Aircraft Details Popup
 
-Click any plane (on the map, in the list, in the banner, in a notification or in a leaderboard) to open its details window. Close it with **×** in the corner, the **Close** button at the bottom, or by clicking outside it. The window scrolls if it's taller than your screen.
+Click any plane (on the map, in the list, in a notification or in a leaderboard) to open its details window. Close it with **×** in the corner, the **Close** button at the bottom, or by clicking outside it. The window scrolls if it's taller than your screen.
 
 ## Photo
 

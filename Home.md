@@ -46,7 +46,7 @@ This wiki explains every feature, what it does, and how it works under the hood,
 - **Live map** of aircraft around your home, coloured by altitude, with airline logos and hover cards
 - **Aircraft list** beside the map, closest first, with photos, model, owner, route and live stats
 - **Tracker Radius** you choose (1 to 25 miles, 20 by default)
-- **Overhead alerts** inside the overhead circle (1 mile to start, adjustable): scrolling banner, full-screen takeover with the flight path, chime and spoken announcement
+- **Overhead alerts** inside the overhead circle (1 mile to start, adjustable): full-screen takeover with the flight path, chime and spoken announcement
 - **Special aircraft** highlighting: military, "interesting" and emergency squawks
 - **Aircraft details popup**: photo, age, live stats, flight path, owner, FAA registry data, ADS-B Exchange viewer, Share to Facebook
 - **Today's log** with leaderboards (closest, lowest, fastest, highest, airlines, aircraft types)
