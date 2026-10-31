@@ -8,7 +8,9 @@ The **altitude colour bar** (0 to 40,000 ft) always shows at the bottom left of 
 
 ## Planes
 
-Each aircraft is a small icon **pointing the way it's flying**: a plane, or a **helicopter** (rotor blades crossed over the body, with a tail boom). Helicopters are recognised from the aircraft category they broadcast, or from their type.
+Each aircraft is a small icon **pointing the way it's flying**: an **airliner** (a swept-wing jet), a **private or small plane** (a smaller straight-wing propeller plane), or a **helicopter** (rotor blades crossed over the body, with a tail boom). Helicopters are recognised from the aircraft category they broadcast, or from their type.
+
+Airliners are flights with an airline callsign (like SWA1809) or an ADS-B size category of large or bigger. Light planes always count as private, as do the fractional and charter jet operators (NetJets, Flexjet and similar). Military aircraft keep the jet shape and are marked with their green MIL halo.
 
 ### Colour = altitude
 
