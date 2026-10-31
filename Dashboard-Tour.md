@@ -26,6 +26,17 @@ To keep the top bar short, everything about what the map shows is in the **🗺 
 
 Click anywhere else, or press **Esc**, to close it. Tracker Radius, Overhead Plane Alert, 🔔 Sound, the volume slider and ⚙ Settings stay in the top bar.
 
+## 🚨 The emergency bar
+
+If any plane the app is tracking squawks an emergency code, a **red bar pulses across the very top of the page**, above everything else, with one entry per plane:
+
+- **7700**: general emergency (the bar says EMERGENCY)
+- **7600**: radio failure
+- **7500**: hijack
+- or an emergency status the data feed reports: medical emergency (lifeguard), minimum fuel, radio failure, hijack, downed aircraft
+
+Each entry shows the flight (or tail number), the aircraft type, its altitude, speed, how far it is from home and which way, and the squawk. **Click an entry** to open that plane. The bar covers every tracked plane (about 46 miles around home), not just those inside your Tracker Radius, and it disappears when the emergency ends. Most 7700 squawks are brief and turn out fine: it doesn't mean a crash.
+
 ## The overhead banner
 
 When a plane is **within 1 mile** of home, a red-and-orange banner scrolls across the top with its details. Click it to open that plane's popup. See [Overhead Alerts](Overhead-Alerts).
