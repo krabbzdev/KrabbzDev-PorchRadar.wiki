@@ -60,7 +60,9 @@ The big map in the middle. Everything about it is on [The Map](The-Map).
 
 ## Cards along the top
 
-Nine cards sum up what's happening: **Overhead now**, **Closest**, **Lowest**, **Fastest** (right now), then today's **Aircraft today** (with yesterday's count), **Military today**, **Busiest hour**, **Top type today** (the most-seen aircraft type, with how many and the runner-up) and **Fastest today** (the fastest plane seen, with its flight and type). Speeds follow your [units](Pilot-Tools#pilot-units).
+Eight cards sum up what's happening, each with an icon and centered text: 👀 **Overhead now**, 🎯 **Closest**, 🪂 **Lowest**, ⚡ **Fastest** (right now), then today's 🛫 **Aircraft today** (with yesterday's count), 🔥 **Busiest hour**, 🏆 **Top type today** (the most-seen aircraft type, with how many and the runner-up) and 🚀 **Fastest today** (the fastest plane seen, with its flight and type). Speeds follow your [units](Pilot-Tools#pilot-units).
+
+**Click a card** to go to what it shows: Closest, Lowest and Fastest open that plane; Overhead now shows the aircraft list; Aircraft today and Busiest hour open Today's log; Top type today and Fastest today open it on the Types and Fastest tabs.
 
 ## Left column
 
@@ -86,6 +88,6 @@ Small cards that slide in at the bottom right, for example when a **military** o
 
 The **version and build number** (for example `v1.0 · build 67 · 2026-10-30 · 244ce3b`), the **build code** (a link to the exact code it was built from on GitHub), **⬆ Update now**, and links to the website, wiki and GitHub. See [Updates and Releases](Updates-and-Releases).
 
-At the **bottom left** is the blue **Have an idea or found an issue?** button: see [Feedback](Settings#-feedback-and-help).
+To send an idea or report a bug, use **💡 Send feedback…** in Settings → More, or in the tray icon's right-click menu: see [Feedback](Settings#-feedback-and-help).
 
 Next: [The Map](The-Map)
