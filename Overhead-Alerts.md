@@ -55,9 +55,9 @@ In [⚙ Settings → Alerts](Settings#alerts), the **What it says** box holds th
 | `{vertical}` | climbing at 1,200 feet per minute (or descending; left out when it's level) |
 | `{owner}` | owned by NetJets |
 | `{age}` | 3 years old |
-| `{arrival}` | arriving in about 12 minutes (needs a known destination; left out on the ground) |
+| `{arrival}` | arriving in about 12 minutes (needs a known destination; left out on the ground). It already says "arriving in about", so a "to" written just before it is dropped |
 
-The default is `Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination} from {from}.` When every fill-in between two commas is unknown, that whole phrase is left out ("traveling at {speed}" goes completely). Otherwise a missing fill-in takes the word right before it ("at", "from", "to", "near"…) with it. Hanging commas and dashes are tidied away, and a new sentence always starts with a capital.
+The default is `Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination} from {from} to {arrival}.` When every fill-in between two commas is unknown, that whole phrase is left out ("traveling at {speed}" goes completely). Otherwise a missing fill-in takes the word right before it ("at", "from", "to", "near"…) with it. Hanging commas and dashes are tidied away, and a new sentence always starts with a capital.
 
 For example: `Look up! A {type} is flying {destination} at {altitude}.` Press **▶ Test the voice** to hear it, or **Reset to default** to go back. Each browser keeps its own.
 
