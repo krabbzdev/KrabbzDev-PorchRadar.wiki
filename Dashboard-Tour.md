@@ -35,7 +35,7 @@ If any plane the app is tracking squawks an emergency code, a **red bar pulses a
 - **7500**: hijack
 - or an emergency status the data feed reports: medical emergency (lifeguard), minimum fuel, radio failure, hijack, downed aircraft
 
-Each entry shows the flight (or tail number), the aircraft type, its altitude, speed, how far it is from home and which way, and the squawk. **Click an entry** to open that plane. The bar only shows planes within **20 nautical miles** of home (change it in **⚙ Settings → Alerts → Emergency bar distance**, from 5 to 40 nm; it doesn't need to be inside your Tracker Radius). It disappears when the emergency ends or the plane flies out of range. Most 7700 squawks are brief and turn out fine: it doesn't mean a crash.
+Each entry shows the flight (or tail number), the aircraft type, its altitude, speed, how far it is from home and which way, and the squawk. **Click an entry** to open that plane. The bar only shows planes within **40 nautical miles** (the default) of home (change it in **⚙ Settings → Alerts → Emergency bar distance**, from 5 to 40 nm; it doesn't need to be inside your Tracker Radius). It disappears when the emergency ends or the plane flies out of range. Most 7700 squawks are brief and turn out fine: it doesn't mean a crash.
 
 ## Stat tiles
 

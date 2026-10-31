@@ -30,7 +30,7 @@
 | **JavaScript, HTML, CSS** | The languages of the web: behaviour, structure and style. |
 | **C#** | A Microsoft programming language, used for the small tray icon helper. |
 | **localhost** | "This computer". `http://localhost:8090` means the app running on your own PC. |
-| **Port** | A numbered "door" a program listens on. The app uses 8090. |
+| **Port** | A numbered "door" a program listens on. The app uses 8090, or the next free one if another program already has it (it remembers the one it picked). |
 | **JSON** | A simple text format for data, like `{"build": 28}`. The settings and log files use it. |
 | **Leaflet** | A free JavaScript library for interactive maps. |
 | **Haversine formula** | The standard formula for the distance between two points on a globe. |

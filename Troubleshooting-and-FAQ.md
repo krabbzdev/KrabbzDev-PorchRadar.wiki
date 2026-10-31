@@ -2,6 +2,10 @@
 
 ## Problems
 
+### The dashboard opens on a different address than 8090
+
+If another program is already using port 8090, the app moves to the next free port (8091, 8092 and so on) and remembers it, so the address in your browser may end in a different number. The ✈ tray icon and the address shown at the top of the page always use the right one. Starting the app a second time just opens the copy that is already running.
+
 **Windows says "Windows protected your PC".**
 The app isn't code-signed (that needs a paid certificate). Click **More info** → **Run anyway**. The full source code is public on GitHub, and every release is built there from that code (see [Updates and Releases](Updates-and-Releases#why-windows-shows-a-warning)).
 
