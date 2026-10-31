@@ -1,10 +1,10 @@
-# Krabbz9999 - Look A Plane!
+# KrabbzDev's Porch Radar
 
 *(Formerly "Krabbz9999 - FlightTracker". The program file, install folder, GitHub repo and website address still use "FlightTracker", so existing copies keep updating.)*
 
 **See every plane flying over your home, live, with photos, routes and alerts when one passes right overhead.**
 
-Krabbz9999 - Look A Plane! is a free Windows app. Double-click it, tell it where you live, and it opens a live dashboard in your web browser: a map of the sky around your home, a list of every aircraft nearby, and a full-screen alert (with a chime and a spoken announcement) whenever a plane flies within a mile of you.
+KrabbzDev's Porch Radar is a free Windows app. Double-click it, tell it where you live, and it opens a live dashboard in your web browser: a map of the sky around your home, a list of every aircraft nearby, and a full-screen alert (with a chime and a spoken announcement) whenever a plane flies within a mile of you.
 
 ![Dashboard](https://flighttracker.loves3d.com/dashboard.png)
 

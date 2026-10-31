@@ -6,7 +6,7 @@ A walk through everything on the screen, top to bottom.
 
 | Control | What it does |
 |---|---|
-| **✈ Krabbz9999 - Look A Plane!** | The title. |
+| **✈ KrabbzDev's Porch Radar** | The title. |
 | **● Live via adsb.fi · time** | Shows the data is live and when it last updated. adsb.fi is the free public data source (see [Data Sources and Privacy](Data-Sources-and-Privacy)). |
 | **🌐 address** | When this PC has a network address, it's shown here as a link (like `http://10.3.40.188:8090`). With [network access](Settings#-network) on, it opens the dashboard at that address, the one to type on a phone or tablet. While it's off the address is greyed with "(network access off)", and clicking it takes you to the switch in Settings → More. |
 | **Tracker Radius** slider | How far from home to track, 1 to 25 miles (21 miles, shown as 18 nm, by default). Planes inside it get listed, coloured, labelled and logged. |
@@ -21,7 +21,7 @@ Your choices are remembered by each browser.
 
 To keep the top bar short, everything about what the map shows is in the **🗺 Map Options ▾** menu (it says how many are on, for example "· 1 on"). Click it to open. Everything except **Show outside radius**, **Show Airports** and **🚢 Show Ships** starts **off**:
 
-- **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 📡 Radar sweep, 🚢 Show Ships
+- **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 📡 Radar sweep, 🚢 Show Ships
 
 **📡 Radar sweep** draws a radar beam that turns round your Tracker Radius, with a fading trail behind it. It is off to start, follows your theme's colour, and is in the tray Settings menu too.
 - **Look**: 🌍 Map style and 🗺 Chart

@@ -52,7 +52,7 @@ The first time it reads the zip and builds a fast lookup file (`faa-index.json`)
 
 The caption it copies looks like:
 
-> ✈ Overhead now: Boeing 737-800 (SWA4489 / N8642E) · Southwest Airlines, Tampa → Denver. Tracked with Krabbz9999 - Look A Plane! 🛩️ flighttracker.loves3d.com
+> ✈ Overhead now: Boeing 737-800 (SWA4489 / N8642E) · Southwest Airlines, Tampa → Denver. Tracked with KrabbzDev's Porch Radar 🛩️ flighttracker.loves3d.com
 
 ("Overhead now" when the plane is within a mile, otherwise "Flying near home".)
 

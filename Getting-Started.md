@@ -20,12 +20,12 @@ Download **Krabbz9999-FlightTracker-Setup.exe** from the website or the latest G
 The installer:
 
 - installs **just for you, with no admin password**, into `C:\Users\Public\Apps\Krabbz9999-FlightTracker`
-- adds **Krabbz9999 - Look A Plane!** to your Start menu
+- adds **KrabbzDev's Porch Radar** to your Start menu
 - can also add a **desktop shortcut** and **start it when you sign in to Windows** (it then starts quietly in the tray, without opening the browser)
 
 ## 2. Run it
 
-It starts when the installer finishes (leave **Start Krabbz9999 - Look A Plane! now** ticked), or from the Start menu any time.
+It starts when the installer finishes (leave **Start KrabbzDev's Porch Radar now** ticked), or from the Start menu any time.
 
 A small black console window opens (that's the app running), and your web browser opens the dashboard at **http://localhost:8090**. A ✈ icon also appears in your Windows system tray, next to the clock.
 
@@ -55,7 +55,7 @@ Within a few seconds planes appear on the map and in the list. Try:
 - **Open the dashboard again:** left-click the ✈ tray icon, or go to http://localhost:8090 in your browser.
 - **Stop the app:** right-click the ✈ tray icon and choose **Quit**, or close the black console window.
 - **Run it again:** from the Start menu. If it's already running, it just opens the dashboard.
-- **Uninstall:** Windows **Settings → Apps → Installed apps → Krabbz9999 - Look A Plane! → Uninstall**. No admin needed. Your settings and log stay in the install folder; delete the folder to remove them too.
+- **Uninstall:** Windows **Settings → Apps → Installed apps → KrabbzDev's Porch Radar → Uninstall**. No admin needed. Your settings and log stay in the install folder; delete the folder to remove them too.
 
 ## Only on this PC
 

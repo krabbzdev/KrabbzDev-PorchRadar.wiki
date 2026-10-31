@@ -89,7 +89,7 @@ No. See [Data Sources and Privacy](Data-Sources-and-Privacy).
 Right-click the ✈ tray icon → **Quit**, or close the black console window.
 
 **How do I uninstall it?**
-Windows **Settings → Apps → Installed apps → Krabbz9999 - Look A Plane! → Uninstall** (no admin needed). It stops the app, removes it and its shortcuts, and leaves your settings, log and cruise sightings in `C:\Users\Public\Apps\Krabbz9999-FlightTracker` in case you reinstall. Delete that folder to remove them too.
+Windows **Settings → Apps → Installed apps → KrabbzDev's Porch Radar → Uninstall** (no admin needed). It stops the app, removes it and its shortcuts, and leaves your settings, log and cruise sightings in `C:\Users\Public\Apps\Krabbz9999-FlightTracker` in case you reinstall. Delete that folder to remove them too.
 
 **Do I need admin rights?**
 No. The installer installs just for you, into the shared Public folder, and the app updates itself there.
