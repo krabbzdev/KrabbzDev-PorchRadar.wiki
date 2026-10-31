@@ -104,7 +104,7 @@ At the top of the Route section a big **from → to** header shows both airport 
 
 ### Real flight plans with your own FlightAware key (optional)
 
-Paste a FlightAware **AeroAPI** key in **Settings → More → Flight plans** (get one at flightaware.com/aeroapi; it is separate from a FlightAware website membership). The Route section then uses FlightAware's real plan and adds the **departure** and **arrival** times (actual, estimated or scheduled) and the **flight status**. AeroAPI bills per request, so the app asks about a flight only when you open its card, at most once every 10 minutes. The key stays on your PC in settings.json and is never shown to other computers on your network.
+Paste a FlightAware **AeroAPI** key in **Settings → Flights** (get one at flightaware.com/aeroapi; it is separate from a FlightAware website membership). The Route section then uses FlightAware's real plan and adds the **departure** and **arrival** times (actual, estimated or scheduled) and the **flight status**. AeroAPI bills per request, so the app asks about a flight only when you open its card, at most once every 10 minutes. The key stays on your PC in settings.json and is never shown to other computers on your network.
 
 ## More data
 

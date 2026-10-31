@@ -7,7 +7,8 @@ Open with **⚙ Settings** in the top bar (or click your home pin on the map). S
 | 📍 **Location** | Your home, and an optional second place such as work |
 | 🔔 **Alerts** | How close counts as overhead, and what the voice says |
 | 🖥 **Display** | Make everything bigger or smaller |
-| ⚙ **More** | Updates, ship tracking and your FlightAware feeder (all but updates optional) |
+| 🚢 **Ships**, ✈️ **Flights**, 📡 **Feeder** | Ship tracking, real flight plans (your own FlightAware key) and your FlightAware feeder (all optional) |
+| 🌐 **Network**, ⬆ **Updates**, 🆕 **What's new**, 🐞 **Help**, 🙏 **Credits**, ↺ **Reset** | Network access, updates, release notes, feedback and debugging, credits, and putting everything back to default |
 
 ## Location
 
@@ -53,7 +54,9 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
 - **Dashboard window** (off by default): open the dashboard in its own window, with sound on from the start, instead of a normal browser tab. The natural, upbeat Edge voice doesn't work in that window, only Windows' built-in voice (Zira). Needs Microsoft Edge or Google Chrome.
 
-## More
+## Ships, Flights, Feeder, Network, Updates, What's new, Help, Credits and Reset
+
+Each of these is its own tab in Settings.
 
 ### ↺ Reset settings to default
 
@@ -68,7 +71,7 @@ Links to the list of everyone whose free data and tools the app uses (on GitHub)
 
 ### 💡 Feedback and help
 
-**💡 Send feedback…** (here in Settings → More, and in the ✈ tray icon's right-click menu) opens a small form with **Bug** and **Feature request** tabs. **Send** opens a pre-filled issue on the project's GitHub page (with the build, your browser and which map options are on, but never your home address or any key); nothing is sent until you press **Submit** there. **Copy** puts the same text on the clipboard, for emailing instead. A free GitHub account is needed to submit there. For something that's broken, **✉ Email debug log…** (above) is better, because it attaches the app's log.
+**💡 Send feedback…** (here in Settings → Help, and in the ✈ tray icon's right-click menu) opens a small form with **Bug** and **Feature request** tabs. **Send** opens a pre-filled issue on the project's GitHub page (with the build, your browser and which map options are on, but never your home address or any key); nothing is sent until you press **Submit** there. **Copy** puts the same text on the clipboard, for emailing instead. A free GitHub account is needed to submit there. For something that's broken, **✉ Email debug log…** (above) is better, because it attaches the app's log.
 
 ### 🌐 Network
 

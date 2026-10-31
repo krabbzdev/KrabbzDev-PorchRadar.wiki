@@ -12,7 +12,7 @@ AISStream only lets a **server** connect to it (never a web page directly), so t
 
 1. Go to **[aisstream.io](https://aisstream.io)** and click **Sign in**. It uses your **GitHub** account (free to create at github.com if you don't have one).
 2. Open **API Keys** and click **Create**. Copy the key it shows. It's only shown once, so paste it somewhere safe too.
-3. In the dashboard, open **⚙ Settings → More → 🚢 Ship tracking**, paste the key, and click **Save**.
+3. In the dashboard, open **⚙ Settings → 🚢 Ships**, paste the key, and click **Save**.
 
 Within a minute or so ships start appearing. The Settings box then shows **"✓ Connected: N ships in range"**.
 
@@ -41,7 +41,7 @@ Ships point the way they're heading. Bigger ships (over 100 m) are drawn a bit b
 
 ## Choosing cruise lines
 
-In **⚙ Settings → More → 🚢 Ship tracking**, tick the cruise lines you care about (all are ticked to start; **Select all** / **Clear all** help). It decides:
+In **⚙ Settings → 🚢 Ships**, tick the cruise lines you care about (all are ticked to start; **Select all** / **Clear all** help). It decides:
 
 - which lines' ships the app watches worldwide and remembers (see [the cruise watch](Exploring-and-Jump-To#the-cruise-watch)), and
 - which cruise ships the **Cruise ships** panel lists.
@@ -76,7 +76,7 @@ Arrival times are what the ship's crew entered, shown in your local time. Destin
 
 - **"AISStream closed the connection right away. Check that the API key is correct."**: the key is wrong or disabled. Copy it again from aisstream.io → API Keys (create a new one if needed), paste it in Settings and Save.
 - **Connected, but no ships**: AIS coverage depends on volunteers' receivers near you, and it can take a minute after connecting. Ports and shipping channels show the most.
-- **To turn it off**: untick **🚢 Show Ships** (hides them), or Settings → More → **Remove** → Save (stops the connection).
+- **To turn it off**: untick **🚢 Show Ships** (hides them), or Settings → Ships → **Remove** → Save (stops the connection).
 - AISStream allows up to 3 connections per account, so you can run the app on up to 3 PCs with the same key.
 
 ## Privacy
@@ -93,7 +93,7 @@ AISStream only hears ships near a coast. For a cruise ship out at sea, the card 
 
 ## Cruise lines watched
 
-The cruise watch follows the big lines' ships worldwide (see [Settings → More](Settings)): Carnival, Royal Caribbean, Norwegian, MSC, Celebrity, Disney, Princess, Holland America, Virgin Voyages, Cunard, Azamara, Costa, AIDA, Seabourn and **Margaritaville at Sea** (its two ships, Paradise and Islander).
+The cruise watch follows the big lines' ships worldwide (see [Settings → Ships](Settings)): Carnival, Royal Caribbean, Norwegian, MSC, Celebrity, Disney, Princess, Holland America, Virgin Voyages, Cunard, Azamara, Costa, AIDA, Seabourn and **Margaritaville at Sea** (its two ships, Paradise and Islander).
 
 ## Typing a ship's name
 

@@ -2,7 +2,7 @@
 
 ## Checking by hand
 
-Right-click the ✈ tray icon and choose **Check for updates**, or use **⚙ Settings → More → Updates → Check now**. If there's a newer build it installs it and restarts; a notification says so, or that you're up to date.
+Right-click the ✈ tray icon and choose **Check for updates**, or use **⚙ Settings → Updates → Check now**. If there's a newer build it installs it and restarts; a notification says so, or that you're up to date.
 
 ## Version numbers
 

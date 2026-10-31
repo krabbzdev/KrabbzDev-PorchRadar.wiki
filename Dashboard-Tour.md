@@ -95,6 +95,6 @@ Small cards that slide in at the bottom right, for example when a **military** o
 
 The **version and build number** (for example `v1.0 · build 67 · 2026-10-30 · 244ce3b`), the **build code** (a link to the exact code it was built from on GitHub), **⬆ Update now**, and links to the website, wiki and GitHub. See [Updates and Releases](Updates-and-Releases).
 
-To send an idea or report a bug, use **💡 Send feedback…** in Settings → More, or in the tray icon's right-click menu: see [Feedback](Settings#-feedback-and-help).
+To send an idea or report a bug, use **💡 Send feedback…** in Settings → Help, or in the tray icon's right-click menu: see [Feedback](Settings#-feedback-and-help).
 
 Next: [The Map](The-Map)
