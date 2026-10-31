@@ -21,7 +21,9 @@ Your choices are remembered by each browser.
 
 To keep the top bar short, everything about what the map shows is in the **🗺 Map Options ▾** menu (it says how many are on, for example "· 1 on"). Click it to open. Everything except **Show outside radius**, **Show Airports** and **🚢 Show Ships** starts **off**:
 
-- **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 🚢 Show Ships
+- **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 📡 Radar sweep, 🚢 Show Ships
+
+**📡 Radar sweep** draws a radar beam that turns round your Tracker Radius, with a fading trail behind it. It is off to start, follows your theme's colour, and is in the tray Settings menu too.
 - **Look**: 🌍 Map style and 🗺 Chart
 
 Click anywhere else, or press **Esc**, to close it. Tracker Radius, Overhead Plane Alert, 🔔 Sound, the volume slider and ⚙ Settings stay in the top bar.

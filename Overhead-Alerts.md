@@ -50,6 +50,12 @@ In [⚙ Settings → Alerts](Settings#alerts), the **What it says** box holds th
 | `{airline}` | Southwest Airlines |
 | `{distance}` | 0.4 miles away |
 | `{direction}` | to the north east |
+| `{tail}` | N 2 1 9 N V (spelled out, one character at a time) |
+| `{heading}` | flying south east (the way the plane is heading) |
+| `{vertical}` | climbing at 1,200 feet per minute (or descending; left out when it's level) |
+| `{owner}` | owned by NetJets |
+| `{age}` | 3 years old |
+| `{arrival}` | arriving in about 12 minutes (needs a known destination; left out on the ground) |
 
 The default is `Look, a Plane! {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination} from {from}.` When every fill-in between two commas is unknown, that whole phrase is left out ("traveling at {speed}" goes completely). Otherwise a missing fill-in takes the word right before it ("at", "from", "to", "near"…) with it. Hanging commas and dashes are tidied away, and a new sentence always starts with a capital.
 
