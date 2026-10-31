@@ -9,8 +9,8 @@ KrabbzDev's Porch Radar is a free Windows app. Double-click it, tell it where yo
 ![Dashboard](https://flighttracker.loves3d.com/dashboard.png)
 
 - **Website and download:** https://flighttracker.loves3d.com
-- **Latest release:** https://github.com/krabbzdev/KrabbzDev-PlaneTracker1/releases/latest
-- **Source code:** https://github.com/krabbzdev/KrabbzDev-PlaneTracker1
+- **Latest release:** https://github.com/krabbzdev/KrabbzDev-PorchRadar/releases/latest
+- **Source code:** https://github.com/krabbzdev/KrabbzDev-PorchRadar
 
 ---
 

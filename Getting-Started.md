@@ -13,7 +13,7 @@ That's it. You **don't need admin rights** to install it.
 Download **Krabbz9999-FlightTracker-Setup.exe** from the website or the latest GitHub release, and run it:
 
 - https://flighttracker.loves3d.com
-- https://github.com/krabbzdev/KrabbzDev-PlaneTracker1/releases/latest
+- https://github.com/krabbzdev/KrabbzDev-PorchRadar/releases/latest
 
 > **"Windows protected your PC"?** The app isn't code-signed, so Windows SmartScreen may warn you the first time. Click **More info** then **Run anyway**. (See [why Windows shows a warning](Updates-and-Releases#why-windows-shows-a-warning).)
 

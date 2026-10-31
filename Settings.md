@@ -53,7 +53,6 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 - **Radar sweep strength**: 10% to 100% (100% to start). Makes the 📡 Radar sweep beam fainter or stronger. Changes straight away, and it is in the tray Settings menu too.
 - **Theme**: the dashboard's colours. **Midnight** (the default), **Daylight** (light), **Radar** (green on black) or **Dusk** (warm plum and amber). Changes straight away and is remembered per browser; it is in the tray Settings menu too. Daylight switches the map to the Light style (and the others back to Dark) when the map is on one of those two; any other map style stays as you set it.
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
-- **Dashboard window** (off by default): open the dashboard in its own window, with sound on from the start, instead of a normal browser tab. The natural, upbeat Edge voice doesn't work in that window, only Windows' built-in voice (Zira). Needs Microsoft Edge or Google Chrome.
 
 ## Ships, Flights, Feeder, Network, Updates, What's new, Help, Credits and Reset
 

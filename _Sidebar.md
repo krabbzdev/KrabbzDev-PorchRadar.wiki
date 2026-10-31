@@ -27,4 +27,4 @@
 - [Building from Source](Building-from-Source)
 
 ---
-[⬇ Download](https://github.com/krabbzdev/KrabbzDev-PlaneTracker1/releases/latest) · [Website](https://flighttracker.loves3d.com)
+[⬇ Download](https://github.com/krabbzdev/KrabbzDev-PorchRadar/releases/latest) · [Website](https://flighttracker.loves3d.com)

@@ -86,7 +86,7 @@ Web browsers don't let a page play any sound (the chime **or** the voice) until 
 
 While that's the case, a bar at the top says **"🔇 Sound is off until you click this page"**. Click it (or anywhere on the page) and it plays a test chime and disappears.
 
-**Optional: the app's own window.** Tick **⚙ Settings → Display → Dashboard window** and the dashboard opens in its own Edge (or Chrome) window, without an address bar, where sound works with no click at all. The catch: Edge's natural, upbeat voices don't work in that window, so it uses Windows' plainer built-in voice (Zira). That's why it's off unless you turn it on.
+**The app's own window.** The dashboard always opens in its own Edge (or Chrome) window, without an address bar, where sound works with no click at all. The catch: Edge's natural, upbeat voices don't work in that window, so it uses Windows' plainer built-in voice (Zira).
 
 ## Once per visit, no repeats
 
