@@ -56,7 +56,7 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 ## Ships, Flights, Feeder, Network, Updates, What's new, Help, Credits and Reset
 
-Each of these is its own tab in Settings.
+Each of these is its own tab in Settings. The tabs run down the left side in three groups (Location, Alerts, Display; then Ships, Flights, Feeder, Network; then Updates, What's new, Help, Credits, Reset). On a narrow screen they run across the top instead.
 
 ### ↺ Reset settings to default
 
