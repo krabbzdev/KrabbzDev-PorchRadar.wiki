@@ -87,3 +87,14 @@ The route is the one the airline publishes (from adsb.lol and adsbdb), or, for p
 3. Otherwise a **stock photo** of the same model from Wikipedia, marked **Model photo**.
 
 Real photos credit the photographer and the site in the corner; click the credit to see the original.
+
+## Route: where it's going
+
+At the top of a plane's card, above **Right now**, the **Route** section shows:
+
+- **From**: the airport it took off from
+- **Going to**: where it's flying, from the route the airline publishes (marked **(likely)** when the app is only guessing, for example for a private plane, from where it took off or where it's heading)
+- **Distance to go**: how far it still has to fly, in a straight line
+- **Arrives in about**: a rough guess from that distance and its current speed (winds and slowing down to land change it)
+
+Private planes and some flights don't share a flight plan, so the card says **Not published for this flight**. The route is also drawn on the map while the plane is selected. Full filed flight plans, with every waypoint, aren't available for free.

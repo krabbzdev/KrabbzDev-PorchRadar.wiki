@@ -90,3 +90,11 @@ Click a cruise ship for its card. Under the summary there's a **Specifications**
 ## Where is it now?
 
 AISStream only hears ships near a coast. For a cruise ship out at sea, the card (and the Cruise Finder, when a ship can't be heard) has a **CruiseMapper ↗** link that opens CruiseMapper's live map straight on that ship by its IMO number. CruiseMapper uses satellite tracking, so it can see ships in the middle of the ocean. (The app links to it rather than copying its data, which CruiseMapper's terms don't allow.)
+
+## Cruise lines watched
+
+The cruise watch follows the big lines' ships worldwide (see [Settings → More](Settings)): Carnival, Royal Caribbean, Norwegian, MSC, Celebrity, Disney, Princess, Holland America, Virgin Voyages, Cunard, Azamara, Costa, AIDA, Seabourn and **Margaritaville at Sea** (its two ships, Paradise and Islander).
+
+## Typing a ship's name
+
+The search box forgives small typos: "Canival breeze" still finds **Carnival Breeze**. Capitals don't matter either.
