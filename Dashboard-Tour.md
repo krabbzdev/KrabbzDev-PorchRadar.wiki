@@ -71,7 +71,7 @@ The big map in the middle. Everything about it is on [The Map](The-Map).
 
 ## Cards along the top
 
-Eight cards sum up what's happening, each with an icon and centered text: 👀 **Overhead now**, 🎯 **Closest**, 🪂 **Lowest**, ⚡ **Fastest** (right now), then today's 🛫 **Aircraft today** (with yesterday's count), 🔥 **Busiest hour**, 🏆 **Top type today** (the most-seen aircraft type, with how many and the runner-up) and 🚀 **Fastest today** (the fastest plane seen, with its flight and type). Speeds follow your [units](Pilot-Tools#pilot-units).
+Eight cards sum up what's happening, each with an icon and centered text: the four live ones, which end in **Now**: 👀 **Overhead Now**, 🎯 **Closest Now**, 🪂 **Lowest Now** and ⚡ **Fastest Now**; then today's 🛫 **Aircraft today** (with yesterday's count), 🔥 **Busiest hour**, 🏆 **Top type today** (the most-seen aircraft type, with how many and the runner-up) and 🚀 **Fastest today** (the fastest plane seen, with its flight and type). Speeds follow your [units](Pilot-Tools#pilot-units).
 
 **Click a card** to go to what it shows: Closest, Lowest and Fastest open that plane; Overhead now shows the aircraft list; Aircraft today and Busiest hour open Today's log; Top type today and Fastest today open it on the Types and Fastest tabs.
 
