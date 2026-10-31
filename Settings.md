@@ -58,6 +58,9 @@ Click **🏢 Second place** to open it. It works the same way as home: search by
 
 Puts every option back to how a fresh install starts (map options, alerts, sound, voice, display, network and window settings). Your **home, office, accounts, ship tracking key and favorite planes are kept**, unless you tick **Also forget those, like a brand-new install**. It asks before doing anything.
 
+### 🆕 What's new
+**Show what's new** lists the notes of the latest releases (about the last eight), read from GitHub. It needs an internet connection.
+
 ### 🙏 Credits
 
 Links to the list of everyone whose free data and tools the app uses (on GitHub), and to [Data Sources and Privacy](Data-Sources-and-Privacy).
