@@ -19,7 +19,7 @@ Your choices are remembered by each browser.
 
 ### 🗺 Map Options menu
 
-To keep the top bar short, everything about what the map shows is in the **🗺 Map Options ▾** menu (it says how many are on, for example "· 1 on"). Click it to open. Everything except **Show Airports** starts **off**:
+To keep the top bar short, everything about what the map shows is in the **🗺 Map Options ▾** menu (it says how many are on, for example "· 1 on"). Click it to open. Everything except **Show Airports** and **🚢 Show Ships** starts **off**:
 
 - **Show on the map**: Show outside radius, Show Airports, ⛅ Airport Weather, ⛔ TFRs, 🌙 Day/Night, 🌧 Show Weather, 🚢 Show Ships
 - **Look**: 🌍 Map style and 🗺 Chart
