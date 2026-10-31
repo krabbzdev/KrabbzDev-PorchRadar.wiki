@@ -15,6 +15,7 @@ The app checks that a photo really matches (tail numbers get reused, so a regist
 |---|---|
 | **FAA Registry ↗** | The official FAA record for US (N-number) planes |
 | **FlightAware ↗** | The flight's page on FlightAware |
+| **Flightradar24 ↗** | The plane's page on Flightradar24 (opens in your browser; the app does not pull data from Flightradar24)  |
 | **Planespotters ↗** | More photos of the plane |
 | **ADS-B Exchange** | A live map of just this plane, opened inside the app |
 | **🎧 ATC** | Air traffic control for its origin and destination airports (see [Listen to ATC](Listen-to-ATC)) |
@@ -98,3 +99,13 @@ At the top of a plane's card, above **Right now**, the **Route** section shows:
 - **Arrives in about**: a rough guess from that distance and its current speed (winds and slowing down to land change it)
 
 Private planes and some flights don't share a flight plan, so the card says **Not published for this flight**. The route is also drawn on the map while the plane is selected. Full filed flight plans, with every waypoint, aren't available for free.
+
+At the top of the Route section a big **from → to** header shows both airport codes with a progress bar for how far along the flight is.
+
+### Real flight plans with your own FlightAware key (optional)
+
+Paste a FlightAware **AeroAPI** key in **Settings → More → Flight plans** (get one at flightaware.com/aeroapi; it is separate from a FlightAware website membership). The Route section then uses FlightAware's real plan and adds the **departure** and **arrival** times (actual, estimated or scheduled) and the **flight status**. AeroAPI bills per request, so the app asks about a flight only when you open its card, at most once every 10 minutes. The key stays on your PC in settings.json and is never shown to other computers on your network.
+
+## More data
+
+Under **Right now** the **More data** section shows: **Control center** (the FAA air traffic control center over the plane, low or high altitudes), **Selected altitude** (what the autopilot is set to), **Altimeter setting**, **Data source** (how the plane was heard), **ICAO address** and **Position**. Each only appears when the plane sends it. Ground speed is shown; true and indicated airspeed, Mach, wind and temperature aren't in the free feed.
