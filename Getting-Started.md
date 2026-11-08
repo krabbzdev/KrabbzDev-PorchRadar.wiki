@@ -27,7 +27,7 @@ The installer:
 
 It starts when the installer finishes (leave **Start KrabbzDev's Porch Radar now** ticked), or from the Start menu any time.
 
-A small black console window opens (that's the app running), and your web browser opens the dashboard at **http://localhost:8090**. A ✈ icon also appears in your Windows system tray, next to the clock.
+The dashboard opens in its own window (no address bar), and a ✈ icon appears in your Windows system tray, next to the clock. There is no black console window: the app runs quietly in the background.
 
 ## 3. Tell it where home is
 
@@ -53,7 +53,7 @@ Within a few seconds planes appear on the map and in the list. Try:
 ## Opening and closing it
 
 - **Open the dashboard again:** left-click the ✈ tray icon, or go to http://localhost:8090 in your browser.
-- **Stop the app:** right-click the ✈ tray icon and choose **Quit**, or close the black console window.
+- **Stop the app:** right-click the ✈ tray icon and choose **Quit**.
 - **Run it again:** from the Start menu. If it's already running, it just opens the dashboard.
 - **Uninstall:** Windows **Settings → Apps → Installed apps → KrabbzDev's Porch Radar → Uninstall**. No admin needed. Your settings and log stay in the install folder; delete the folder to remove them too.
 

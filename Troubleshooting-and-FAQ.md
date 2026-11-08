@@ -86,7 +86,7 @@ Yes, free and open source (MIT License).
 No. See [Data Sources and Privacy](Data-Sources-and-Privacy).
 
 **How do I stop it?**
-Right-click the ✈ tray icon → **Quit**, or close the black console window.
+Right-click the ✈ tray icon → **Quit**.
 
 **How do I uninstall it?**
 Windows **Settings → Apps → Installed apps → KrabbzDev's Porch Radar → Uninstall** (no admin needed). It stops the app, removes it and its shortcuts, and leaves your settings, log and cruise sightings in `C:\Users\Public\Apps\Krabbz9999-FlightTracker` in case you reinstall. Delete that folder to remove them too.
