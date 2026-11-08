@@ -30,7 +30,7 @@ Some online voices (Chrome's "Google US English", for example) occasionally stay
 **Why is sound off until I click the page?**
 It's a rule of every modern browser (Chrome, Edge, Firefox): a web page can't make any sound, chime or voice, until you've clicked or typed on it, so websites can't blast audio at you. The dashboard is a web page, so it has to follow it too. The rule resets each time the page reloads, including after an automatic update. One click anywhere (or on the bar) is enough until the next reload.
 
-The dashboard opens in its own window, which may play sound straight away. The natural Edge voices do not work there, so pick Kokoro or a Windows voice in Settings → Alerts.
+Click the page once and sound works; your browser can't allow it sooner. For the most natural voice, pick a **Kokoro** voice in Settings → Alerts: it is made on your PC and works in any browser.
 
 **The voices all sound the same.**
 Press **▶ Test the voice** and read the line underneath. If it says a voice "doesn't work in this browser… so Zira spoke instead", that voice (usually one of Edge's "Natural" ones) can't reach Microsoft's speech service from your PC. Pick a **Kokoro** voice instead: they're made on your PC. Unticking **Upbeat** also makes the voices sound more different from each other.

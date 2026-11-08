@@ -27,7 +27,7 @@ The installer:
 
 It starts when the installer finishes (leave **Start KrabbzDev's Porch Radar now** ticked), or from the Start menu any time.
 
-The dashboard opens in its own window (no address bar), and a ✈ icon appears in your Windows system tray, next to the clock. There is no black console window: the app runs quietly in the background.
+Your normal web browser opens the dashboard at **http://localhost:8090**, and a ✈ icon appears in your Windows system tray, next to the clock. There is no black console window: the app runs quietly in the background.
 
 ## 3. Tell it where home is
 
