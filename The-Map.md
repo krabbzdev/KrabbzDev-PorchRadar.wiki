@@ -59,7 +59,7 @@ Special aircraft stay visible and in colour **even outside your radius**.
 
 ## 〰 Trails and ⏪ Replay
 
-- **Trails** (🗺 Map Options): faint lines showing where every plane flew in the last hour, coloured by altitude. The arrival and departure paths show up clearly.
+- **Trails** (🗺 Map Options): faint lines showing where every plane has flown recently (15 minutes to 3 hours, 1 hour to start, set in Settings → Display), coloured by altitude. The arrival and departure paths show up clearly.
 - **Replay** (button at the bottom right of the map): a slider to scrub back through the last 3 hours of traffic. Each dot is a plane; hover for its flight and altitude. **✕ Live** goes back to now.
 
 Both start counting when the app starts, so right after a restart there is little to show.
