@@ -35,6 +35,9 @@ Click the page once and sound works; your browser can't allow it sooner. For the
 **The voices all sound the same.**
 Press **▶ Test the voice** and read the line underneath. If it says a voice "doesn't work in this browser… so Zira spoke instead", that voice (usually one of Edge's "Natural" ones) can't reach Microsoft's speech service from your PC. Pick a **Kokoro** voice instead: they're made on your PC. Unticking **Upbeat** also makes the voices sound more different from each other.
 
+**I hear every announcement twice.**
+You have more than one dashboard page open (another tab, another window, or a phone or TV with sound on), and each one used to speak. Now the app picks one page to make the sounds, a page you are looking at on this PC first, and the others stay silent. After an update, close old dashboard tabs or refresh them, because a tab still running the old version will speak on its own.
+
 **Kokoro is slow the first time.**
 It's downloading the voice once (up to a few hundred MB). After that the browser keeps it.
 
