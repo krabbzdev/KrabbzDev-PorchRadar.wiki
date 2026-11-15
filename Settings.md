@@ -1,7 +1,6 @@
-<!-- top -->
+# Settings
 
 The tabs on the left are in four groups: **You** (Home, Alerts), **Map and look** (Map lines, Look), **Extra data** (Ships, Flights, Feeder) and **The app** (Network, Updates, What's new, Help, Credits, Reset). **Map lines** holds the radar sweep strength, line strength and flight history length; **Look** holds the size of everything, the theme and the units.
-﻿# Settings
 
 Open with **âš™ Settings** in the top bar (or click your home pin on the map). Settings has four tabs. Make your changes, then click **Save** at the bottom (or **Cancel** / **âœ•** to close without saving).
 
