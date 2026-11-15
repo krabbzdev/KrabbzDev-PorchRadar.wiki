@@ -70,7 +70,7 @@ Both start counting when the app starts, so right after a restart there is littl
 |---|---|
 | **Solid blue circle** with a "20 mi" label | Your **Tracker Radius** |
 | Faint **dashed blue rings** | Distance rings (every 1, 2 or 5 miles depending on the radius) |
-| **Red dashed circle** labelled "Overhead 1 mi" | The **overhead zone**: planes inside it trigger the [overhead alerts](Overhead-Alerts). Change its size in ⚙ Settings → Alerts |
+| **Red dashed circle** labelled "Overhead 2.0 nm" | The **overhead zone**: planes inside it trigger the [overhead alerts](Overhead-Alerts). Change its size in ⚙ Settings → Alerts |
 
 ## Places (POIs)
 

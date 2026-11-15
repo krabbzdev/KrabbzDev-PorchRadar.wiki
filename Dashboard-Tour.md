@@ -11,7 +11,7 @@ On a computer or tablet the **map fills the screen** under the top bar. The stat
 | **✈ KrabbzDev's Porch Radar** | The title. |
 | **● Live via adsb.fi · time** | Shows the data is live and when it last updated. adsb.fi is the free public data source (see [Data Sources and Privacy](Data-Sources-and-Privacy)). |
 | **🌐 address** | When this PC has a network address, it's shown here as a link (like `http://10.3.40.188:8090`). With [network access](Settings#-network) on, it opens the dashboard at that address, the one to type on a phone or tablet. While it's off the address is greyed with "(network access off)", and clicking it takes you to the switch in Settings → More. |
-| **Tracker Radius** slider | How far from home to track, 1 to 25 miles (21 miles, shown as 18 nm, by default). Planes inside it get listed, coloured, labelled and logged. |
+| **Tracker Radius** slider | How far from home to track, 1 to 57 miles, shown as up to 50 nm (18 nm to start). Planes inside it get listed, coloured, labelled and logged. |
 | **🗺 Map Options** | A menu of everything about what the map shows (below). |
 | **Overhead Plane Alert** | Turn the full-screen overhead alert on or off. |
 | **🔔 Sound** | Turn the chime and spoken announcement on or off. |

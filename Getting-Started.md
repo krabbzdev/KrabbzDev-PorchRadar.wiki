@@ -48,7 +48,7 @@ Within a few seconds planes appear on the map and in the list. Try:
 - **Hover** over a plane on the map to see a details card.
 - **Click** a plane (on the map or in the list) to open its full [details popup](Aircraft-Details-Popup).
 - Move the **Tracker Radius** slider to see further or closer.
-- Click anywhere on the page once so your browser allows sound. Then when a plane passes within 1 mile you'll hear a chime and an announcement.
+- Click anywhere on the page once so your browser allows sound. Then when a plane passes within about 2 nautical miles you'll hear a chime and an announcement.
 
 ## Opening and closing it
 

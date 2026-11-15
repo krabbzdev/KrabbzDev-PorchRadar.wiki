@@ -1,6 +1,6 @@
 # Overhead Alerts
 
-The headline feature: when a plane flies **inside the overhead circle** around home (the red dashed circle on the map, **1 mile** to start), the app lets you know two ways.
+The headline feature: when a plane flies **inside the overhead circle** around home (the red dashed circle on the map, **2 nautical miles** to start), the app lets you know two ways.
 
 **Change the distance** in **⚙ Settings → Alerts → Overhead distance**: anything from ¼ mile to 5 miles. Drag the slider and the circle on the map changes as you go; each browser remembers its own setting.
 
@@ -99,6 +99,6 @@ Each plane is announced **once**. It won't trigger the takeover or announcement 
 
 ## How it works (for the curious)
 
-Every 2 seconds the page gets every aircraft's position, works out its **distance from home** using the haversine formula (the standard way to measure distance on a globe), and checks whether any are under 1 mile. For the takeover's predicted path and closest point, it projects the plane forward in a straight line from its current speed and heading. See [How It Works](How-It-Works).
+Every 2 seconds the page gets every aircraft's position, works out its **distance from home** using the haversine formula (the standard way to measure distance on a globe), and checks whether any are inside the overhead distance. For the takeover's predicted path and closest point, it projects the plane forward in a straight line from its current speed and heading. See [How It Works](How-It-Works).
 
 Next: [Aircraft Details Popup](Aircraft-Details-Popup)

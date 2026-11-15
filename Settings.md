@@ -26,7 +26,7 @@ The box at the top shows where home is set now (ðŸ“ with the place name). 
 4. The box at the top changes to the new place, with "click Save to keep it".
 5. Click **Save**.
 
-> **ZIP code or address?** A ZIP code is quickest, but it puts your home in the **middle of the ZIP area**, which can be a mile or more from your house. Overhead alerts fire within 1 mile, so for accurate alerts, search your **street address**.
+> **ZIP code or address?** A ZIP code is quickest, but it puts your home in the **middle of the ZIP area**, which can be a mile or more from your house. Overhead alerts fire within about 2 nautical miles, so for accurate alerts, search your **street address**.
 
 **Name on the map**: what the home pin is called (default "Our Home").
 
@@ -43,7 +43,7 @@ Click **ðŸ¢ Second place** to open it. It works the same way as home: searc
 ## Alerts
 
 - **Emergency bar distance**: how close to home a plane with an emergency has to be to set off the red [emergency bar](Dashboard-Tour#-the-emergency-bar) at the top of the page: 5 to 40 nautical miles (40 to start).
-- **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): Â¼ mile to 5 miles (1 mile to start). It's the red dashed circle on the map, and changes as you drag.
+- **Overhead distance**: how close a plane has to pass to set off the [overhead alerts](Overhead-Alerts): 0.2 mile to 5 miles (2.3 miles, shown as 2.0 nm, to start). It's the red dashed circle on the map, and changes as you drag.
 - **Voice**: which voice speaks. **Kokoro** voices (top of the list) sound the most natural and are made on your PC after a one-time download (Heart is the default, and it downloads by itself the first time the app opens); the browser's own voices are instant. "TikTok style (automatic)" picks the most upbeat browser voice. Picking one plays it, and the line under **â–¶ Test** says which voice actually spoke (voices that don't work in your browser are marked **âš  not working here**).
 - **Upbeat**: a little higher and faster, TikTok style (on by default).
 - **What it says**: the sentence the upbeat voice says when a plane passes overhead. It starts as "Look, a Plane!. {airline} {type}, traveling at {speed}, and is flying at {altitude}, {destination} from {from} to {arrival}." (the app tidies "!." into a single "!" when it speaks) Rewrite it however you like; click the fill-in words (`{type}`, `{speed}`, `{altitude}`, `{destination}`, `{from}`, `{airline}`, `{distance}`, `{direction}`) to add them. Anything the app doesn't know for a plane is left out, with its lead-in word. It saves as you type.
@@ -56,7 +56,8 @@ Click **ðŸ¢ Second place** to open it. It works the same way as home: searc
 - **Units**: tick **Pilot units** for knots and nautical miles instead of mph and miles (see [Pilot Tools](Pilot-Tools#pilot-units)).
 - **Radar sweep strength**: 10% to 100% (100% to start). Makes the ðŸ“¡ Radar sweep beam fainter or stronger. Changes straight away, and it is in the tray Settings menu too.
 - **Trail strength**: a slider (5% to 100%, 25% to start) for how strong the plane trails look on the map: the last-hour lines (**〰 Trails** in Map Options) and the short line behind each plane. Lower is fainter; it changes right away.
-- **Theme**: the dashboard's colours. **Midnight** (the default), **Daylight** (light), **Radar** (green on black) or **Dusk** (warm plum and amber). Changes straight away and is remembered per browser; it is in the tray Settings menu too. Daylight switches the map to the Light style (and the others back to Dark) when the map is on one of those two; any other map style stays as you set it.
+- **Starting choices** on a fresh install: Radar theme; ⛔ TFRs, 🌙 Day/Night, 📡 Radar sweep, 〰 Trails, Airports, Show outside radius and Ships on; Airport Weather and Show Weather off; Overhead Plane Alert and Sound on; the Cruise ships panel minimized. Anything you change is remembered and kept through updates.
+- **Theme**: the dashboard's colours. **Midnight**, **Daylight** (light), **Radar** (green on black, the default) or **Dusk** (warm plum and amber). Changes straight away and is remembered per browser; it is in the tray Settings menu too. Daylight switches the map to the Light style (and the others back to Dark) when the map is on one of those two; any other map style stays as you set it.
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
 
 ## Ships, Flights, Feeder, Network, Updates, What's new, Help, Credits and Reset
