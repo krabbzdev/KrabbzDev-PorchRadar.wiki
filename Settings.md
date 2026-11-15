@@ -55,9 +55,9 @@ Click **ðŸ¢ Second place** to open it. It works the same way as home: searc
 
 - **Units**: tick **Pilot units** for knots and nautical miles instead of mph and miles (see [Pilot Tools](Pilot-Tools#pilot-units)).
 - **Radar sweep strength**: 10% to 100% (100% to start). Makes the ðŸ“¡ Radar sweep beam fainter or stronger. Changes straight away, and it is in the tray Settings menu too.
-- **Trail strength**: a slider (5% to 100%, 25% to start) for how strong the plane trails look on the map: the last-hour lines (**〰 Trails** in Map Options) and the short line behind each plane. Lower is fainter; it changes right away.
-- **Trail length**: how far back the last-hour style lines go: 15 minutes, 30 minutes, **1 hour** (the default) or 3 hours. Changes right away. The app only remembers the last 3 hours, and starts counting again whenever it restarts (including after an update).
-- **Starting choices** on a fresh install: Radar theme; ⛔ TFRs, 🌙 Day/Night, 📡 Radar sweep, 〰 Trails, Airports, Show outside radius and Ships on; Airport Weather and Show Weather off; Overhead Plane Alert and Sound on; the Cruise ships panel minimized. Anything you change is remembered and kept through updates.
+- **Line strength**: a slider (5% to 100%, 25% to start) for how strong the plane trails look on the map: the last-hour lines (**〰 Flight history** in Map Options) and the short line behind each plane. Lower is fainter; it changes right away.
+- **Flight history length**: how far back the last-hour style lines go: 15 minutes, 30 minutes, **1 hour** (the default) or 3 hours. Changes right away. The app only remembers the last 3 hours, and starts counting again whenever it restarts (including after an update).
+- **Starting choices** on a fresh install: Radar theme; ⛔ TFRs, 🌙 Day/Night, 📡 Radar sweep, 〰 Flight history, ↝ Plane tails, Airports, Show planes outside the circle and Ships on; Airport Weather and Show Weather off; Overhead Plane Alert and Sound on; the Cruise ships panel minimized. Anything you change is remembered and kept through updates.
 - **Theme**: the dashboard's colours. **Midnight**, **Daylight** (light), **Radar** (green on black, the default) or **Dusk** (warm plum and amber). Changes straight away and is remembered per browser; it is in the tray Settings menu too. Daylight switches the map to the Light style (and the others back to Dark) when the map is on one of those two; any other map style stays as you set it.
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
 
@@ -114,3 +114,5 @@ The yellow button at the bottom left of Settings (also in the tray menu) opens K
 The first time the app runs with no home set, Settings opens by itself as **"ðŸ‘‹ Welcome! Where's home?"**, ready for you to type your ZIP code or address. It only does this once.
 
 Next: [Data Sources and Privacy](Data-Sources-and-Privacy)
+
+Every option, button and tab has a tooltip: hover it to read what it does.

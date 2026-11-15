@@ -57,9 +57,10 @@ The card stays live while it's open. **Click** the plane to open the full [Aircr
 
 Special aircraft stay visible and in colour **even outside your radius**.
 
-## 〰 Trails and ⏪ Replay
+## 〰 Flight history, ↝ Plane tails and ⏪ Replay
 
-- **Trails** (🗺 Map Options): faint lines showing where every plane has flown recently (15 minutes to 3 hours, 1 hour to start, set in Settings → Display), coloured by altitude. The arrival and departure paths show up clearly.
+- **Flight history** (🗺 Map Options): faint lines showing where every plane has flown recently (15 minutes to 3 hours, 1 hour to start, set in Settings → Display), coloured by altitude. The arrival and departure paths show up clearly.
+- **Plane tails** (🗺 Map Options): the short tail behind each plane inside your circle, showing where it has just been.
 - **Replay** (button at the bottom right of the map): a slider to scrub back through the last 3 hours of traffic. Each dot is a plane; hover for its flight and altitude. **✕ Live** goes back to now.
 
 Both start counting when the app starts, so right after a restart there is little to show.
