@@ -1,5 +1,7 @@
 # Getting Started
 
+The first time it opens, a welcome box lists the three steps: tell it where home is, click the page once for sound, then watch the map.
+
 ## What you need
 
 - A **Windows 10 or 11** PC

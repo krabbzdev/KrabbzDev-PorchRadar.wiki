@@ -1,5 +1,7 @@
 # Dashboard Tour
 
+**On a phone**, a bar at the bottom switches between four sections: **Map**, **Planes** (the list and your favorites), **Log** (the numbers and today's log) and **More** (feeder stats, ATC radio, Airport now and ships). Tapping a plane in the list jumps to the map.
+
 A walk through everything on the screen, top to bottom.
 
 On a computer or tablet the **map fills the screen** under the top bar. The stats are one slim strip, and the aircraft list (left) and the side panels (right) float over the map as see-through panels. On a phone the same parts are stacked: map, list, then panels.
@@ -79,6 +81,8 @@ Eight cards sum up what's happening, each with an icon and centered text: the fo
 **Click a card** to go to what it shows: Closest, Lowest and Fastest open that plane; Overhead now shows the aircraft list; Aircraft today and Busiest hour open Today's log; Top type today and Fastest today open it on the Types and Fastest tabs.
 
 ## Left column
+
+Each aircraft in the list has a **flight strip**: **ALT** (altitude, with an arrow when climbing or descending), **GS** (ground speed), **HDG** (heading, with a small arrow pointing the way it is flying) and **DIST** (distance and direction from home). The colored edge of each card shows its altitude, using the same colors as the map. The same strip is on the card that appears when you hover a plane on the map.
 
 The aircraft list, closest first, with **⭐ Favorite planes** under it (see [Favorite Planes](Favorite-Planes)). The **◀** button at its top right hides the whole column to give the map more room; click **▶ Aircraft** to bring it back.
 

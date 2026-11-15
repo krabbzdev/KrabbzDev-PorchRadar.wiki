@@ -105,6 +105,8 @@ Emergencies (squawk 7500, 7600, 7700 or an emergency status) are spoken too, as 
 
 ## Once per visit, no repeats
 
+Before that: **Quiet hours**. In **⚙ Settings → Alerts → Quiet hours** you can set two times (10 PM to 7 AM to start, off until you tick it). Between them there is no chime and no voice, including watch-list and emergency lines. The full-screen close-up and the pop-ups still show.
+
 Each plane is announced **once**. It won't trigger the takeover or announcement again until it has been **outside your Tracker Radius for 2 minutes** (so a helicopter circling nearby doesn't keep setting it off). The browser remembers this even if the page reloads (for example after an update).
 
 ## How it works (for the curious)
