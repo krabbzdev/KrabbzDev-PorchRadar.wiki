@@ -30,7 +30,7 @@ It refreshes every 5 minutes. It is for fun, not for flight planning.
 
 ## ⛔ TFRs (temporary flight restrictions)
 
-Tick **⛔ TFRs** to draw the FAA's current temporary flight restrictions as **red dashed areas**: VIP visits, stadiums during games, wildfires, space launches, disasters and more. Aircraft may not fly inside one without permission while it's active. Hover for its name; click for its type and a link to the full FAA notice (with its altitudes and times) on tfr.faa.gov. The list refreshes every 10 minutes.
+Tick **⛔ TFRs** to draw the FAA's current temporary flight restrictions as **red dashed areas**: VIP visits, stadiums during games, wildfires, space launches, disasters and more. Aircraft may not fly inside one without permission while it's active. Hover for its name, type and how far it is from home; click for the full card: type, state, control center, size, nearest edge from home, when the FAA list was last updated, and a link to the FAA's page, where the altitudes and times are (the FAA's map list doesn't include them).
 
 ## 🌙 Day/Night
 
