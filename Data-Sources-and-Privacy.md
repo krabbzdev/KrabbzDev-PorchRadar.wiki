@@ -73,3 +73,5 @@ Photos, routes and live positions are **not saved to disk**: they're kept in mem
 ### Moving or backing up
 
 Copy the .exe together with `settings.json` and `daily-log.json`. The cache files rebuild themselves (except `faa-index.json`, which needs the FAA zip again).
+
+The photo strip on the overhead close-up asks Airport-Data.com for up to five photos of the plane overhead, by tail number. Each photo shows its photographer and links back to their page.

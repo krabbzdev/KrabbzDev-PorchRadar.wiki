@@ -32,6 +32,16 @@ The close-up is headed **Traffic overhead** and has three cockpit-style dials:
 
 The exact numbers are written under each dial, with the distance from home, squawk and time tracked below.
 
+### More on the close-up
+
+Scroll the panel on the right for more:
+
+- **Route bar**: where it came from and where it is going, with how far along the flight is. An estimated route says so.
+- **More photos of this plane**: up to three more photos of that exact aircraft from Airport-Data.com, each with its photographer. Click one to open it there. Many small private planes have none.
+- **About this aircraft**: the year it was built and its age, its weight class, how many times it has visited in the last 30 days, and how it was heard.
+- **How big is it?**: its length and wingspan beside a 45 ft school bus. Sizes are approximate, and only the common types are covered.
+- **Wind and weather**: the wind and outside temperature at the plane, when it reports them (many airliners do, small planes usually do not), and the weather at the airport picked in **Airport now**.
+
 ## 2. Chime and announcement
 
 (Turn on/off with **🔔 Sound**; set how loud with the **🔉 volume slider** beside it. Letting go of the slider plays the chime at the new volume. Each browser remembers its own.)
