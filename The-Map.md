@@ -8,6 +8,8 @@ The **altitude colour bar** (0 to 40,000 ft) always shows at the bottom left of 
 
 ## Planes
 
+Planes outside your Tracker Radius circle are drawn smaller and dimmer, so the ones inside stand out. When the side panels are showing, the circle is centered in the space between them.
+
 Each aircraft is a small icon **pointing the way it's flying**: an **airliner** (a swept-wing jet), a **private or small plane** (a smaller straight-wing propeller plane), or a **helicopter** (rotor blades crossed over the body, with a tail boom). Helicopters are recognised from the aircraft category they broadcast, or from their type.
 
 Airliners are flights with an airline callsign (like SWA1809) or an ADS-B size category of large or bigger. Light planes always count as private, as do the fractional and charter jet operators (NetJets, Flexjet and similar). Military aircraft keep the jet shape and are marked with their green MIL halo.
@@ -129,6 +131,8 @@ Pick how the map looks with **🌍 Map** in the top bar (each browser remembers 
 All come from Esri's free maps. A [chart](#aeronautical-charts) shows on top of whichever style you pick.
 
 ## Aeronautical charts
+
+Charts are drawn from tiles one level more detailed than the map (four small tiles where one used to be), so the small print is sharper.
 
 Pick a chart from **🗺 Chart** in the top bar to show the FAA's own aeronautical charts under the planes (US only):
 
