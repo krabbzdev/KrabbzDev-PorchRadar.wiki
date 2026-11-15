@@ -87,6 +87,12 @@ Web browsers don't let a page play any sound (the chime **or** the voice) until 
 While that's the case, a bar at the top says **"🔇 Sound is off until you click this page"**. Click it (or anywhere on the page) and it plays a test chime and disappears.
 
 
+## 👀 Watch list
+
+In **⚙ Settings → Alerts → Watch list**, type words separated by commas: an aircraft type or code (`747`, `B52`, `blimp`), an owner or airline (`Coast Guard`, `NASA`), a flight or tail number, or the words `military` or `helicopter`. When a matching plane is anywhere in range you get a pop-up and, with 🔔 Sound on, a chime and a spoken "Watch list" line. Each plane alerts once an hour at most.
+
+Emergencies (squawk 7500, 7600, 7700 or an emergency status) are spoken too, as well as shown in the red bar.
+
 ## Once per visit, no repeats
 
 Each plane is announced **once**. It won't trigger the takeover or announcement again until it has been **outside your Tracker Radius for 2 minutes** (so a helicopter circling nearby doesn't keep setting it off). The browser remembers this even if the page reloads (for example after an update).

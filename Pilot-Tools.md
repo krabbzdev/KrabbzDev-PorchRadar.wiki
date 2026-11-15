@@ -16,6 +16,18 @@ Tick **⛅ Airport Weather** in the top bar to put a coloured dot on every airpo
 
 Hover a dot for the station and how old the report is; **click** it for temperature, wind, visibility, clouds, pressure and the raw report pilots read. Dots load for the area you're looking at (when zoomed in far enough to see a region) and refresh every 5 minutes. Source: NOAA's Aviation Weather Center.
 
+## 🛬 Airport now
+
+A panel on the right for one airport you pick (the 25 closest are in the list). It shows:
+
+- **Runway in use**, worked out from the wind (planes take off and land into the wind).
+- **Wind**, the flying conditions, and the **density altitude** (how high the air "feels" to a wing and engine once temperature and pressure are counted).
+- **Wind on each runway**: the headwind or tailwind and the crosswind, with which side it comes from.
+- **In the pattern**: every plane below 3,000 ft above the field and within 5 nautical miles. Click one to open it.
+- **Report and forecast**: the raw weather report (METAR) and, for larger airports, the raw forecast (TAF).
+
+It refreshes every 5 minutes. It is for fun, not for flight planning.
+
 ## ⛔ TFRs (temporary flight restrictions)
 
 Tick **⛔ TFRs** to draw the FAA's current temporary flight restrictions as **red dashed areas**: VIP visits, stadiums during games, wildfires, space launches, disasters and more. Aircraft may not fly inside one without permission while it's active. Hover for its name; click for its type and a link to the full FAA notice (with its altitudes and times) on tfr.faa.gov. The list refreshes every 10 minutes.

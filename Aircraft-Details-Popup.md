@@ -109,3 +109,5 @@ Paste a FlightAware **AeroAPI** key in **Settings → Flights** (get one at flig
 ## More data
 
 Under **Right now** the **More data** section shows: **Control center** (the FAA air traffic control center over the plane, low or high altitudes), **Selected altitude** (what the autopilot is set to), **Altimeter setting**, **Data source** (how the plane was heard), **ICAO address** and **Position**. Each only appears when the plane sends it. Ground speed is shown; true and indicated airspeed, Mach, wind and temperature aren't in the free feed.
+
+The links row of the tail-number panel also has **Photos** (this exact plane on JetPhotos) and **Flight history** (its recent flights on FlightAware).
