@@ -55,6 +55,7 @@ Click **ðŸ¢ Second place** to open it. It works the same way as home: searc
 
 - **Units**: tick **Pilot units** for knots and nautical miles instead of mph and miles (see [Pilot Tools](Pilot-Tools#pilot-units)).
 - **Radar sweep strength**: 10% to 100% (100% to start). Makes the ðŸ“¡ Radar sweep beam fainter or stronger. Changes straight away, and it is in the tray Settings menu too.
+- **Trail strength**: a slider (5% to 100%) for how strong the plane trails look on the map: the last-hour lines (**〰 Trails** in Map Options) and the short line behind each plane. Lower is fainter; it changes right away.
 - **Theme**: the dashboard's colours. **Midnight** (the default), **Daylight** (light), **Radar** (green on black) or **Dusk** (warm plum and amber). Changes straight away and is remembered per browser; it is in the tray Settings menu too. Daylight switches the map to the Light style (and the others back to Dark) when the map is on one of those two; any other map style stays as you set it.
 - **Size of everything**: 75% (smaller) to 200% (biggest). Changes straight away. Handy on a TV or wall screen.
 
