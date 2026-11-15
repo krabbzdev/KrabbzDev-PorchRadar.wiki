@@ -115,4 +115,4 @@ The first time the app runs with no home set, Settings opens by itself as **"Ã°Å
 
 Next: [Data Sources and Privacy](Data-Sources-and-Privacy)
 
-Every option, button and tab has a tooltip: hover it to read what it does.
+Every option, button and tab has a tooltip: hover it to read what it does. On a phone or tablet, tap the small **?** beside a switch.

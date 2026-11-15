@@ -20,6 +20,16 @@ It closes by itself a few seconds after the plane leaves the zone (it stays up a
 
 If several planes are inside the zone, the closest one is shown.
 
+### The dials
+
+The close-up is headed **Traffic overhead** and has three cockpit-style dials:
+
+- **Speed**: an airspeed dial in knots (the numbers are hundreds).
+- **Heading**: a compass card that turns so the plane's heading is at the top. The blue dot points toward your home.
+- **Altitude**: the altitude in a box, inside a dial whose needle shows climbing (up) or descending (down), up to 4,000 ft a minute.
+
+The exact numbers are written under each dial, with the distance from home, squawk and time tracked below.
+
 ## 2. Chime and announcement
 
 (Turn on/off with **🔔 Sound**; set how loud with the **🔉 volume slider** beside it. Letting go of the slider plays the chime at the new volume. Each browser remembers its own.)

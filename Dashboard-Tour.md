@@ -41,6 +41,8 @@ If any plane the app is tracking squawks an emergency code, a **red bar pulses a
 
 Each entry shows the flight (or tail number), the aircraft type, its altitude, speed, how far it is from home and which way, and the squawk. **Click an entry** to open that plane. The bar only shows planes within **40 nautical miles** (the default) of home (change it in **⚙ Settings → Alerts → Emergency bar distance**, from 5 to 40 nm; it doesn't need to be inside your Tracker Radius). It disappears when the emergency ends or the plane flies out of range. Most 7700 squawks are brief and turn out fine: it doesn't mean a crash.
 
+**🔔 Alerts menu** in the top bar holds the Overhead Plane Alert switch, the Sound switch and the volume. The panels on the right start minimized: click a heading to open one, and the app remembers.
+
 ## Stat strip
 nOne row of small pills under the top bar (on a phone they are larger tiles with a second line of detail). Click one to jump to what it describes.
 
