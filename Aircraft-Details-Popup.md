@@ -43,7 +43,7 @@ A small map of everywhere the plane has flown **since the app first heard it**, 
 ### Turning on full FAA data (optional)
 
 1. Download **ReleasableAircraft.zip** from the FAA: https://registry.faa.gov/database/ReleasableAircraft.zip (about 60 MB).
-2. Put it in the **same folder** as Krabbz9999-FlightTracker.exe.
+2. Put it in the **same folder** as KrabbzDev-PorchRadar.exe.
 3. Restart the app.
 
 The first time it reads the zip and builds a fast lookup file (`faa-index.json`). To refresh the data later, download a newer zip and drop it in; the app notices it's newer and rebuilds. For privacy, **street addresses are never shown**, only city and state.

@@ -46,6 +46,8 @@ Each entry shows the flight (or tail number), the aircraft type, its altitude, s
 **🔔 Alerts menu** in the top bar holds the Overhead Plane Alert switch, the Sound switch and the volume. The panels on the right start minimized: click a heading to open one, and the app remembers.
 
 ## Stat strip
+
+Hover a pill and it pops out bigger, with its detail line underneath.
 nOne row of small pills under the top bar (on a phone they are larger tiles with a second line of detail). Click one to jump to what it describes.
 
 | Tile | Meaning |

@@ -20,6 +20,8 @@ It closes by itself a few seconds after the plane leaves the zone (it stays up a
 
 If several planes are inside the zone, the closest one is shown.
 
+The close-up map is a **satellite picture**, and every airport on it has a bold gold name tag, so you can see at a glance where the plane is coming from or heading.
+
 ### The dials
 
 The close-up is headed **Traffic overhead** and has three cockpit-style dials:

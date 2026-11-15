@@ -1,5 +1,7 @@
 # Updates and Releases
 
+**File names.** Since build 72.8 the files are `KrabbzDev-PorchRadar.exe` and `KrabbzDev-PorchRadar-Setup.exe`, and new installs go in `C:UsersPublicAppsKrabbzDev-PorchRadar`. A copy installed earlier keeps its old folder and file name (`Krabbz9999-FlightTracker`) and keeps updating normally, because every release still carries the old file names too. Running the new installer over it upgrades it in place: same folder, same settings, new file names.
+
 Every release is checked automatically before it is published, on the developer's PC and again on GitHub: the app must start, its addresses must answer, and the dashboard must load in a real browser at computer and phone size with no errors, a working map, planes in the list and a tooltip on every control. If any check fails, nothing is released.
 
 ## Checking by hand
@@ -24,7 +26,7 @@ sequenceDiagram
   App->>GH: What's the latest release?
   GH-->>App: v1.0.28 + download link + checksum
   Note over App: Newer than mine?
-  App->>GH: Download Krabbz9999-FlightTracker.exe
+  App->>GH: Download KrabbzDev-PorchRadar.exe
   Note over App: Check size and SHA-256 checksum
   Note over App: Rename running .exe to .old,<br/>put the new one in place
   App->>App: Start the new version, then exit
@@ -52,7 +54,7 @@ This is the maintainer's side: what happens when I publish a new version.
 3. The tag starts **GitHub Actions** (GitHub's free build computers), which follows `.github/workflows/release.yml` to:
    - compile the tray helper,
    - bundle everything into the single .exe,
-   - build the installer (**Krabbz9999-FlightTracker-Setup.exe**) with [Inno Setup](https://jrsoftware.org/isinfo.php),
+   - build the installer (**KrabbzDev-PorchRadar-Setup.exe**) with [Inno Setup](https://jrsoftware.org/isinfo.php),
    - publish it as a new **GitHub Release** with the notes.
 4. Within about a minute, running copies everywhere see the new release and update.
 

@@ -12,7 +12,7 @@ That's it. You **don't need admin rights** to install it.
 
 ## 1. Download and install
 
-Download **Krabbz9999-FlightTracker-Setup.exe** from the website or the latest GitHub release, and run it:
+Download **KrabbzDev-PorchRadar-Setup.exe** from the website or the latest GitHub release, and run it:
 
 - https://flighttracker.loves3d.com
 - https://github.com/krabbzdev/KrabbzDev-PorchRadar/releases/latest
@@ -21,7 +21,7 @@ Download **Krabbz9999-FlightTracker-Setup.exe** from the website or the latest G
 
 The installer:
 
-- installs **just for you, with no admin password**, into `C:\Users\Public\Apps\Krabbz9999-FlightTracker`
+- installs **just for you, with no admin password**, into `C:\Users\Public\Apps\KrabbzDev-PorchRadar`
 - adds **KrabbzDev's Porch Radar** to your Start menu
 - can also add a **desktop shortcut** and **start it when you sign in to Windows** (it then starts quietly in the tray, without opening the browser)
 

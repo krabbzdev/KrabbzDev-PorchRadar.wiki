@@ -16,7 +16,7 @@ flowchart LR
     P[Planespotters / adsbdb /<br/>adsb.lol / Wikipedia]
     G[GitHub Releases<br/>updates]
   end
-  subgraph "Your PC - Krabbz9999-FlightTracker.exe"
+  subgraph "Your PC - KrabbzDev-PorchRadar.exe"
     S[server.js<br/>Node.js]
     F[(settings.json<br/>daily-log.json)]
     T[Tray icon helper]
@@ -90,7 +90,7 @@ The predicted path and "closest point" in the takeover come from projecting the 
 
 ## One file to run: the single executable
 
-Normally you'd need Node.js installed to run `server.js`. To avoid that, the app uses a Node.js feature called **Single Executable Applications (SEA)**: a copy of `node.exe` with the app's files baked inside it. So `Krabbz9999-FlightTracker.exe` contains:
+Normally you'd need Node.js installed to run `server.js`. To avoid that, the app uses a Node.js feature called **Single Executable Applications (SEA)**: a copy of `node.exe` with the app's files baked inside it. So `KrabbzDev-PorchRadar.exe` contains:
 
 - Node.js itself
 - `server.js`

@@ -49,7 +49,7 @@ Nothing is sent to the app's author, and there's no tracking, analytics or accou
 
 ## Where your data is stored
 
-Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\Krabbz9999-FlightTracker` when installed with the installer):
+Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\KrabbzDev-PorchRadar` when installed with the installer):
 
 | File | Holds |
 |---|---|
@@ -62,8 +62,8 @@ Everything is on **your PC**, in the **app's folder** (`C:\Users\Public\Apps\Kra
 | `cruise-last-seen.json` | Where each watched cruise ship was last heard, and when |
 | `aircraft-types-cache.json` | Which Wikipedia article matches each aircraft type code, for stock photos (refreshed weekly) |
 | `faa-index.json` | The FAA owner lookup, only if you added the FAA zip |
-| `Krabbz9999-FlightTracker-Tray.exe` | The tray icon helper (unpacked by the app) |
-| `Krabbz9999-FlightTracker.exe.old` | The previous version, briefly, after an update (safe to delete) |
+| `KrabbzDev-PorchRadar-Tray.exe` | The tray icon helper (unpacked by the app) |
+| `KrabbzDev-PorchRadar.exe.old` | The previous version, briefly, after an update (safe to delete) |
 | `settings.json.bad` | Only if settings ever got damaged: a copy of the unreadable file |
 
 Your **browser** also stores its own preferences (checkboxes, radius, UI scale, what the voice says and so on) in its local storage.
