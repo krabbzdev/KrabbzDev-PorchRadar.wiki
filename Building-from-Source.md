@@ -1,5 +1,7 @@
 # Building from Source
 
+To run the release checks yourself: `node test/smoke.js`. It needs Node.js, and Microsoft Edge or Google Chrome for the part that opens the page.
+
 How to run and change the code yourself.
 
 ## What you need

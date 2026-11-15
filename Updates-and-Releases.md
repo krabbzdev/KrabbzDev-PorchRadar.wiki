@@ -1,5 +1,7 @@
 # Updates and Releases
 
+Every release is checked automatically before it is published, on the developer's PC and again on GitHub: the app must start, its addresses must answer, and the dashboard must load in a real browser at computer and phone size with no errors, a working map, planes in the list and a tooltip on every control. If any check fails, nothing is released.
+
 ## Checking by hand
 
 Right-click the ✈ tray icon and choose **Check for updates**, or use **⚙ Settings → Updates → Check now**. If there's a newer build it installs it and restarts; a notification says so, or that you're up to date.
