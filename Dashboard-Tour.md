@@ -2,6 +2,8 @@
 
 A walk through everything on the screen, top to bottom.
 
+On a computer or tablet the **map fills the screen** under the top bar. The stats are one slim strip, and the aircraft list (left) and the side panels (right) float over the map as see-through panels. On a phone the same parts are stacked: map, list, then panels.
+
 ## Top bar
 
 | Control | What it does |
@@ -39,7 +41,8 @@ If any plane the app is tracking squawks an emergency code, a **red bar pulses a
 
 Each entry shows the flight (or tail number), the aircraft type, its altitude, speed, how far it is from home and which way, and the squawk. **Click an entry** to open that plane. The bar only shows planes within **40 nautical miles** (the default) of home (change it in **⚙ Settings → Alerts → Emergency bar distance**, from 5 to 40 nm; it doesn't need to be inside your Tracker Radius). It disappears when the emergency ends or the plane flies out of range. Most 7700 squawks are brief and turn out fine: it doesn't mean a crash.
 
-## Stat tiles
+## Stat strip
+nOne row of small pills under the top bar (on a phone they are larger tiles with a second line of detail). Click one to jump to what it describes.
 
 | Tile | Meaning |
 |---|---|
