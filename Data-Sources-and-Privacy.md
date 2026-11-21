@@ -79,3 +79,4 @@ The photo strip on the overhead close-up asks Airport-Data.com for up to five ph
 ## Who can talk to the app
 
 Since build 73 the app only takes commands from its own dashboard and its tray icon. Another website open in your browser cannot change your settings, and text that arrives from the outside data feeds is shown as plain text, never as page code. Other devices on your network can still watch when Network access is on, and still cannot change anything.
+Since build 73.1 it also only answers at `http://localhost`, at this PC's number address, or at this PC's name. If you reach the app through a custom name you set up yourself (for example in a hosts file or on your router), use the number address shown under Settings, Network.
