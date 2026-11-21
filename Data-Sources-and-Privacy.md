@@ -75,3 +75,7 @@ Photos, routes and live positions are **not saved to disk**: they're kept in mem
 Copy the .exe together with `settings.json` and `daily-log.json`. The cache files rebuild themselves (except `faa-index.json`, which needs the FAA zip again).
 
 The photo strip on the overhead close-up asks Airport-Data.com for up to five photos of the plane overhead, by tail number. Each photo shows its photographer and links back to their page.
+
+## Who can talk to the app
+
+Since build 73 the app only takes commands from its own dashboard and its tray icon. Another website open in your browser cannot change your settings, and text that arrives from the outside data feeds is shown as plain text, never as page code. Other devices on your network can still watch when Network access is on, and still cannot change anything.
